@@ -19,7 +19,7 @@ Examples use **D:** for MainOS. Confirm the actual volume with **Get-Volume**. U
 
 All four steps are optional. Take a fresh offline snapshot for each database change. Keep SQLite files with their matching WAL and SHM, and back up the entire ESE tile database directory. [SQLite WAL](https://sqlite.org/wal.html)
 
-## 1. Remove unused apps or hide Storage
+## 1. Remove unused apps or hide Storage (optional)
 
 Preinstalled apps vary by model and sales-region ROM. Identify the full package name, AUMID, installation location, and dependencies, then try a normal uninstall. Offline removal requires acting on the app files, package registration, and Start references together. In separate database copies, confirm the scope, update matching references and counts, and verify the resulting state before writing back.
 
@@ -27,15 +27,15 @@ Most removed apps can be installed again if a compatible package, dependencies, 
 
 To hide **Storage**, remove its reference from All apps and adjust its tile's reference count. Keep registration, other view references, and the **ms-settings-storagesense** protocol. Storage remains accessible under **Settings → System → Storage**, where it can also be pinned by long-pressing. This inherited Windows Phone 8.1 component may open without a page transition.
 
-## 2. Replace interface symbols
+## 2. Replace interface symbols (optional)
 
 The tested **segmdl2.ttf** candidate derives from Windows 11 Segoe Fluent Icons, with internal names matching Segoe MDL2 Assets. It covers all 1,433 private-use code points in the original device font. Back up the original TTF and verify names and code-point coverage before replacing it. Action Center, Settings, and app command bars change where they use this font. Some status indicators use separate resources. [Segoe Fluent Icons](https://learn.microsoft.com/en-us/windows/apps/design/iconography/segoe-fluent-icons-font)
 
-## 3. Replace Emoji artwork
+## 3. Replace Emoji artwork (optional)
 
 The tested flat **seguiemj.ttf** version **1.35** uses **COLRv0/CPALv0**, like the phone's original 1.15. Check the actual font tables and back up the TTF before replacing it. This changes the artwork. It does not add keyboard keys or upgrade system support for new Emoji sequences. The tested candidate lacks 13 code points present in the original. [DirectWrite color fonts](https://learn.microsoft.com/en-us/windows/win32/directwrite/color-fonts)
 
-## 4. Replace app icons and tile backgrounds
+## 4. Replace app icons and tile backgrounds (optional)
 
 Update apps to their latest compatible versions before customizing them. Updates and reinstallations may restore stock images. If Microsoft Store is unusable, keep a recovery package before removing it and use a compatible non-WebView build. Avoid updating Microsoft Store itself to a WebView build that the phone cannot run. Live Store is a separate community catalog for compatible apps. [Live Store for Windows 10 / Mobile](https://store.live.net.co/app/580)
 
