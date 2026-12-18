@@ -1,6 +1,6 @@
 # Manual guide
 
-[简体中文](手动操作.md) · **English** · [Project home](../README.en.md)
+[简体中文](手动操作.md) · **English** · [Project home](../README.md)
 
 Run the examples on a **Windows PC**. Back up MainOS, Data, and personal files before changing the phone. Confirm WPI can enter Mass Storage and return to normal boot. Change one group of files at a time.
 
