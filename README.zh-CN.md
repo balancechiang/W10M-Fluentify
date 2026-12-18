@@ -96,9 +96,9 @@ Word、Excel、PowerPoint 和 OneNote 保留原图标。它们的灰底来自 **
 
 ### 动态磁贴为何保留单色
 
-电话和 **Messaging** 实测能显示替换后的新轮廓，但动态状态仍为白色。Messaging 程序里有 **IconWithBadge** 通知模板。XML 没有写明白色，实测支持模板或 Shell 在渲染阶段统一着色。应用列表和重新缩放时出现的静态图可以走不同路径。普通图片模板能显示彩色，但系统电话和短信现有逻辑负责 SIM 入口、未读数和未接来电，本文不替换它们的通知模板。 [微软专用磁贴模板](https://learn.microsoft.com/en-us/windows/uwp/launch-resume/special-tile-templates-catalog)
+电话和 **短信** 实测能显示替换后的新轮廓，但动态状态仍为白色。短信应用里有 **IconWithBadge** 通知模板。XML 没有写明白色，实测支持模板或 Shell 在渲染阶段统一着色。应用列表和重新缩放时出现的静态图可以走不同路径。普通图片模板能显示彩色，但系统电话和短信现有逻辑负责 SIM 入口、未读数和未接来电，本文不替换它们的通知模板。 [微软专用磁贴模板](https://learn.microsoft.com/en-us/windows/uwp/launch-resume/special-tile-templates-catalog)
 
-Messaging 采用**白色完整气泡、透明镂空的原版表情字符和白色 SIM 1/2 编号**，去掉阴影。MessagingLite 是另一个包。电话保持系统原版图标，未纳入本项目的替换资源。
+短信图标采用**白色完整气泡、透明镂空的原版表情字符和白色 SIM 1/2 编号**，去掉阴影。电话保持系统原版图标，未纳入本项目的替换资源。
 
 ## 本地资源与只读验证
 
@@ -111,7 +111,7 @@ Messaging 采用**白色完整气泡、透明镂空的原版表情字符和白�
 | tools/check_assets.py | 在电脑上校验 PNG 与资源索引 |
 | tools/list_apps.py | 从电脑上的注册库副本只读列出包与图标信息 |
 
-资源覆盖 Edge、天气、News、播客、Messaging、人脉、照片、文件资源管理器、设置、闹钟、计算器、相机、录音机、商店、Groove 音乐、电影和电视、Continuum、邮件及日历。**本地首版按挂载手机只读复核**，565 张 PNG 和两份字体全部与手机哈希匹配，News 和四款 Office 的磁贴背景为 transparent，Storage 已移除应用列表视图引用，电话的 18 个资源与原版备份一致。本轮没有向手机写入。
+资源覆盖 Edge、天气、News、播客、短信、人脉、照片、文件资源管理器、设置、闹钟、计算器、相机、录音机、商店、Groove 音乐、电影和电视、Continuum、邮件及日历。**本地首版按挂载手机只读复核**，565 张 PNG 和两份字体全部与手机哈希匹配，News 和四款 Office 的磁贴背景为 transparent，Storage 已移除应用列表视图引用，电话的 18 个资源与原版备份一致。本轮没有向手机写入。
 
 **assets/local/** 和 **work/** 由 Git 忽略。后者存放设备数据库等工作副本，可能含用户数据。上传前只整理发布许可明确的素材，同时附上许可及署名。
 

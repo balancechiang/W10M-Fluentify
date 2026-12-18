@@ -41,7 +41,7 @@ Update apps to their latest compatible versions before customizing them. Updates
 
 - **Static icons**: Check the current package version and registered installation location. Locate the scale and target-size variants in the package or its resources. Keep filename, dimensions, and transparency, and verify each write against a backup. Phone and Cortana keep their stock artwork.
 - **Tile backgrounds**: News and Word, Excel, PowerPoint, and OneNote use transparent Shell backgrounds on the reference device. Office keeps its original artwork. Compare the target **Tile.VISUALPROPS** with a transparent entry on the same phone. Replace the complete background property block in an offline ESE copy and validate it before writing back.
-- **Dynamic tiles**: Messaging's **IconWithBadge** template was observed displaying the new silhouette in white. The replacement uses a complete white bubble with transparent emoticon cutouts and preserves the white SIM 1/2 numbers. The notification templates stay intact. **MessagingLite** is a different package. [Microsoft special tile templates](https://learn.microsoft.com/en-us/windows/uwp/launch-resume/special-tile-templates-catalog)
+- **Dynamic tiles**: Messaging's **IconWithBadge** template was observed displaying the new silhouette in white. The replacement uses a complete white bubble with transparent emoticon cutouts and preserves the white SIM 1/2 numbers. The notification templates stay intact. [Microsoft special tile templates](https://learn.microsoft.com/en-us/windows/uwp/launch-resume/special-tile-templates-catalog)
 
 ## Resources and credits
 
