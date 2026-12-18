@@ -47,11 +47,11 @@ SQLite 的 WAL 可能含有已提交的写入。保留完整的 TileDataLayer �
 
 **Gadgets（设备中心）**值得单独留意。卸载后可能影响某些已停售、在线服务已停止的诺基亚配件在本地使用。如果还有这类配件，可以保留 Gadgets。本项目暂未适配它的图标。卸载后可尝试重新安装来找回，微软目录中仍有商店条目，手机能否下载安装取决于设备及商店服务。 [Gadgets 商店页面](https://apps.microsoft.com/detail/9wzdncrfj3df)
 
-### 隐藏 Storage
+### 隐藏存储
 
-保留 Storage 的应用注册、**ms-settings-storagesense** 协议和系统 DLL。本机只移除了“所有应用”视图里指向其磁贴的那条引用，并把该磁贴的 **VIEWREFCOUNT** 相应减一。按本机 APPREF 和视图内容定位，别照搬他人设备的 GUID。
+保留存储的应用注册、**ms-settings-storagesense** 协议和系统 DLL。本机只移除了“所有应用”视图里指向其磁贴的那条引用，并把该磁贴的 **VIEWREFCOUNT** 相应减一。按本机 APPREF 和视图内容定位，别照搬他人设备的 GUID。
 
-开机后同时确认“所有应用”里没有 Storage，以及 **设置 → 系统 → 存储** 仍能打开。还可以在「设置」里长按「存储」，将它固定到开始屏幕。Storage 是从 Windows Phone 8.1 继承、在 Windows 10 Mobile 的 UWP 设置界面中接入的旧组件。从设置进入时本来就可能缺少页面过渡动画，系统里其他类似的旧组件也有这种表现。如果 Shell 重建了视图，入口可能再次出现。布局异常时离线恢复整套原磁贴数据库。
+开机后同时确认“所有应用”里没有存储，以及 **设置 → 系统 → 存储** 仍能打开。还可以在「设置」里长按「存储」，将它固定到开始屏幕。存储是从 Windows Phone 8.1 继承、在 Windows 10 Mobile 的 UWP 设置界面中接入的旧组件。从设置进入时本来就可能缺少页面过渡动画，系统里其他类似的旧组件也有这种表现。如果 Shell 重建了视图，入口可能再次出现。布局异常时离线恢复整套原磁贴数据库。
 
 ## 2. 更换 Fluent 界面符号（可选）
 
@@ -85,7 +85,7 @@ SQLite 的 WAL 可能含有已提交的写入。保留完整的 TileDataLayer �
 
 ### 去掉应用自己声明的磁贴底色
 
-Word、Excel、PowerPoint 和 OneNote 保留原图标。它们的灰底来自 **#404040**，News 原底色是 **#EB0000**。在清单中应把必填的 **VisualElements.BackgroundColor** 设为 **transparent**，保持启动画面的 **SplashScreen.BackgroundColor**。直接改已签名的清单可能影响以后的更新或重新注册。 [微软 VisualElements 清单规范](https://learn.microsoft.com/uwp/schemas/appxpackage/uapmanifestschema/element-uap-visualelements)
+Word、Excel、PowerPoint 和 OneNote 保留原图标。它们的灰底来自 **#404040**，MSN资讯的原底色是 **#EB0000**。在清单中应把必填的 **VisualElements.BackgroundColor** 设为 **transparent**，保持启动画面的 **SplashScreen.BackgroundColor**。直接改已签名的清单可能影响以后的更新或重新注册。 [微软 VisualElements 清单规范](https://learn.microsoft.com/uwp/schemas/appxpackage/uapmanifestschema/element-uap-visualelements)
 
 对现有的开始磁贴和应用列表，按以下步骤更新 **Shell 的磁贴背景记录**：
 
@@ -111,7 +111,7 @@ Word、Excel、PowerPoint 和 OneNote 保留原图标。它们的灰底来自 **
 | tools/check_assets.py | 在电脑上校验 PNG 与资源索引 |
 | tools/list_apps.py | 从电脑上的注册库副本只读列出包与图标信息 |
 
-资源覆盖 Edge、天气、News、播客、短信、人脉、照片、文件资源管理器、设置、闹钟、计算器、相机、录音机、商店、Groove 音乐、电影和电视、Continuum、邮件及日历。**本地首版按挂载手机只读复核**，565 张 PNG 和两份字体全部与手机哈希匹配，News 和四款 Office 的磁贴背景为 transparent，Storage 已移除应用列表视图引用，电话的 18 个资源与原版备份一致。本轮没有向手机写入。
+资源覆盖 Edge、天气、MSN资讯、播客、短信、人脉、照片、文件资源管理器、设置、闹钟、计算器、相机、录音机、商店、Groove 音乐、电影和电视、Continuum、邮件及日历。**本地首版按挂载手机只读复核**，565 张 PNG 和两份字体全部与手机哈希匹配，MSN资讯和四款 Office 的磁贴背景为透明，存储已从应用列表隐藏，电话的 18 个资源与原版备份一致。本轮没有向手机写入。
 
 **assets/local/** 和 **work/** 由 Git 忽略。后者存放设备数据库等工作副本，可能含用户数据。上传前只整理发布许可明确的素材，同时附上许可及署名。
 
