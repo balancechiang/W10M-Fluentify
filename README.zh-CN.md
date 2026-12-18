@@ -55,7 +55,7 @@ SQLite 的 WAL 可能含有已提交的写入。保留完整的 TileDataLayer �
 
 ## 2. 更换 Fluent 界面符号（可选）
 
-**D:\Windows\Fonts\segmdl2.ttf** 是 Segoe MDL2 Assets。测试候选取自 Windows 11 的 Segoe Fluent Icons，调整了内部字体名称。实际检查覆盖了本机原版的全部 **1,433 个私用区码位**。只给文件改名不会改变内部字体族。 [微软 Segoe Fluent Icons 文档](https://learn.microsoft.com/zh-cn/windows/apps/design/iconography/segoe-fluent-icons-font)
+**D:\Windows\Fonts\segmdl2.ttf** 是 Segoe MDL2 Assets。测试候选取自 Windows 11 的 Segoe Fluent Icons，调整了内部字体名称。实际检查覆盖了本机原版的全部 **1,433 个私用区码位**。只给文件改名不会改变内部字体族。 [微软 Segoe Fluent Icons 文档](https://learn.microsoft.com/zh-cn/windows/apps/design/iconography/segoe-fluent-icons-font) 原版字体可从[微软官方 Segoe Fluent Icons ZIP](https://aka.ms/SegoeFluentIcons)下载。独立下载版可能落后于 Windows 11 随附版。
 
 先比较原字体与候选的内部名称、cmap 和字形覆盖。离线备份原 TTF 后用同名候选替换，校验内容及权限。操作中心、设置、系统按钮和应用命令栏中，使用这套字体的符号会更新为 Fluent 字形。状态栏只有实际调用这套字体的符号才会受影响。使用独立资源的组件可能保持原样。异常时换回原 TTF。
 

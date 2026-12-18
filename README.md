@@ -55,7 +55,7 @@ After booting, verify that Storage is absent from All apps and still opens via *
 
 ## 2. Replace interface symbols with Fluent glyphs (optional)
 
-**D:\Windows\Fonts\segmdl2.ttf** is Segoe MDL2 Assets. The tested candidate was made from Windows 11 Segoe Fluent Icons with adjusted internal names. It covered all **1,433 private-use code points** in the phone's original font. Renaming the file alone leaves its internal font family unchanged. [Microsoft Segoe Fluent Icons documentation](https://learn.microsoft.com/en-us/windows/apps/design/iconography/segoe-fluent-icons-font)
+**D:\Windows\Fonts\segmdl2.ttf** is Segoe MDL2 Assets. The tested candidate was made from Windows 11 Segoe Fluent Icons with adjusted internal names. It covered all **1,433 private-use code points** in the phone's original font. Renaming the file alone leaves its internal font family unchanged. [Microsoft Segoe Fluent Icons documentation](https://learn.microsoft.com/en-us/windows/apps/design/iconography/segoe-fluent-icons-font) Download the original font from [Microsoft's official Segoe Fluent Icons ZIP](https://aka.ms/SegoeFluentIcons). The standalone download can lag behind the Windows 11 version.
 
 Compare internal names, cmap, and glyph coverage. Back up the original TTF offline, replace it with the candidate under the same filename, and check the file contents and permissions. Action Center, Settings, system buttons, and app command bars show Fluent glyphs wherever they use this font. Only status bar symbols that call it will change. Components with independent resources may look the same. Restore the original TTF if needed.
 
