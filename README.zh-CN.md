@@ -61,7 +61,7 @@ SQLite 的 WAL 可能含有已提交的写入。保留完整的 TileDataLayer �
 
 ## 3. 更换 Fluent Emoji 外观（可选）
 
-**D:\Windows\Fonts\seguiemj.ttf** 是 Segoe UI Emoji。本机原版为 **1.15**，实测候选为早期扁平风格的 **1.35**，均使用 **COLRv0/CPALv0**。对候选应读实际色表，较新 COLRv1 的完整颜色与渐变不应假定可在 Mobile 1709 上使用。 [微软 DirectWrite 彩色字体说明](https://learn.microsoft.com/en-us/windows/win32/directwrite/color-fonts)
+**D:\Windows\Fonts\seguiemj.ttf** 是 Segoe UI Emoji。本机原版为 **1.15**，实测候选为早期扁平风格的 **1.35**，均使用 **COLRv0/CPALv0**。对候选应读实际色表，较新 COLRv1 的完整颜色与渐变不应假定可在 Mobile 1709 上使用。 [微软 DirectWrite 彩色字体说明](https://learn.microsoft.com/en-us/windows/win32/directwrite/color-fonts) 实测文件与社区仓库中的 [seguiemj-1.35-flat.ttf](https://github.com/popemkt/segoe-ui-emoji/blob/main/seguiemj-1.35-flat.ttf) 一致。
 
 备份和替换方式同第 2 步。本项目只以**替换外观**为目标。换字体不会给系统键盘增加 Emoji 按键，也不会升级系统对新组合序列的支持。候选本身可能有新增码位，能否显示取决于应用和系统。实测 1.35 也缺少原版的 13 个码位。 [微软字体再分发说明](https://learn.microsoft.com/en-us/typography/fonts/font-faq)
 

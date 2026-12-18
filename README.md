@@ -61,7 +61,7 @@ Compare internal names, cmap, and glyph coverage. Back up the original TTF offli
 
 ## 3. Replace Emoji artwork with Fluent Emoji (optional)
 
-**D:\Windows\Fonts\seguiemj.ttf** is Segoe UI Emoji. The reference device had **1.15**, and the tested candidate was the early flat **1.35**. Both use **COLRv0/CPALv0**. Inspect the actual color tables. Do not assume the full colors and gradients of newer COLRv1 fonts work on Mobile 1709. [Microsoft DirectWrite color fonts](https://learn.microsoft.com/en-us/windows/win32/directwrite/color-fonts)
+**D:\Windows\Fonts\seguiemj.ttf** is Segoe UI Emoji. The reference device had **1.15**, and the tested candidate was the early flat **1.35**. Both use **COLRv0/CPALv0**. Inspect the actual color tables. Do not assume the full colors and gradients of newer COLRv1 fonts work on Mobile 1709. [Microsoft DirectWrite color fonts](https://learn.microsoft.com/en-us/windows/win32/directwrite/color-fonts) The tested file matches [seguiemj-1.35-flat.ttf](https://github.com/popemkt/segoe-ui-emoji/blob/main/seguiemj-1.35-flat.ttf) in the community repository.
 
 Use the same backup and replacement procedure as in section 2. This changes Emoji artwork. It does not add keyboard keys or extend OS support for new sequences. The candidate may contain additional code points, but display depends on the app and OS. The tested 1.35 also lacks 13 code points present in the original. [Microsoft font redistribution FAQ](https://learn.microsoft.com/en-us/typography/fonts/font-faq)
 
