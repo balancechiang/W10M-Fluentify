@@ -40,14 +40,14 @@ Record the package full name, AUMID, and registered installation location. Repla
 ## 3. Replace a PNG and roll it back
 
 1. Update the app to the latest compatible version and identify its actual installation path. In the manifest, **Square44x44Logo** usually supplies the app list and **Square150x150Logo** the medium tile. Small and wide tiles, target sizes, and high-contrast variants may use other files.
-2. Check the scale and target-size variants. For example, MSN News declares **Assets\AppTiles\News_LogoSmall.png**, but the reference phone uses **News_LogoSmall.scale-200.png**. Keep the original dimensions, format, alpha channel, filename, and directory. Use Pillow or another tool that preserves transparency to convert the largest ICO layer to PNG.
+2. Check the scale and target-size variants. For example, MSN News declares **Assets\AppTiles\News_LogoSmall.png**, but the reference phone uses **News_LogoSmall.scale-200.png**. Keep the original dimensions, format, alpha channel, filename, and directory. The bundled PNGs are ready to use with matching versions.
 3. Select a local PNG for the exact package version and relative path, or make your own PNG at the same size. The example changes one file. If your app is installed elsewhere, use the path returned by your query.
 4. Back up each file before writing. The command overwrites the contents of the existing file and preserves its ACL. Run replacement and rollback in Mass Storage mode.
 
 ```powershell
 $relative = 'Data\Programs\WindowsApps\Microsoft.BingNews_4.31.12124.0_arm__8wekyb3d8bbwe\Assets\AppTiles\News_LogoSmall.scale-200.png'
 $target = Join-Path $phone $relative
-$replacement = Join-Path (Join-Path $repo 'assets\local\icons') $relative
+$replacement = Join-Path (Join-Path $repo 'assets\icons') $relative
 $backup = Join-Path (Join-Path $work 'original') $relative
 
 if (!(Test-Path -LiteralPath $target -PathType Leaf) -or

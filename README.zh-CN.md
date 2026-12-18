@@ -79,7 +79,7 @@ SQLite 的 WAL 可能含有已提交的写入。保留完整的 TileDataLayer �
 
    > python tools/list_apps.py work/AppRepository/StateRepository-Machine.srd --contains BingNews
 
-2. 核对清单的 **VisualElements**、**DefaultTile**，再查实际的 **scale-***、**targetsize-***、资源子包和专用子目录。ICO 可以提取最大原生图层，再生成所需的透明 PNG。保持原尺寸、画布、文件名和目录结构。同一应用列表、小磁贴、中号磁贴、宽磁贴可能各读一张。
+2. 核对清单的 **VisualElements**、**DefaultTile**，再查实际的 **scale-***、**targetsize-***、资源子包和专用子目录。索引涵盖的版本可直接使用仓库提供的 PNG，无需转换 ICO。保持原尺寸、画布、文件名和目录结构。同一应用列表、小磁贴、中号磁贴、宽磁贴可能各读一张。
 3. 按当前包名和版本匹配本地 PNG。先备份将覆盖的每个文件和哈希，再仅覆盖对应资源。重读文件确认哈希，正常开机检查不同尺寸和应用启动。图标替换不会增加应用功能。不要把在用的启动画面、通知徽章和高对比度变体当作普通图标覆盖。
 4. Cortana 有单独的 **custom-Cortana** 路径。建议保留原图，以维持原有动态磁贴表现。手机使用的缩放资源以实际注册记录和包内候选为准。 [微软 UWP 资源管理](https://learn.microsoft.com/en-us/windows/uwp/app-resources/resource-management-system)
 
@@ -105,15 +105,14 @@ Word、Excel、PowerPoint 和 OneNote 保留原图标。它们的灰底来自 **
 | 路径 | 用途 |
 |---|---|
 | assets/icon-index.json | 565 张 PNG 的目标相对路径和 SHA-256 |
-| assets/local/icons/ | 按目标应用包和目录整理的 PNG |
-| assets/local/fonts/ | 本机验证过的两份字体候选 |
-| assets/local/source-ico/ | 本轮使用过的 WindowsIcons 源 ICO |
+| assets/icons/ | 按目标应用包和目录整理的 PNG |
+| assets/local/fonts/ | 可选的自备字体候选存放位置 |
 | tools/check_assets.py | 在电脑上校验 PNG 与资源索引 |
 | tools/list_apps.py | 从电脑上的注册库副本只读列出包与图标信息 |
 
 资源覆盖 Edge、天气、MSN资讯、播客、短信、人脉、照片、文件资源管理器、设置、闹钟、计算器、相机、录音机、商店、Groove 音乐、电影和电视、Continuum、邮件及日历。**本地首版按挂载手机只读复核**，565 张 PNG 和两份字体全部与手机哈希匹配，MSN资讯和四款 Office 的磁贴背景为透明，存储已从应用列表隐藏，电话的 18 个资源与原版备份一致。本轮没有向手机写入。
 
-**assets/local/** 和 **work/** 由 Git 忽略。后者存放设备数据库等工作副本，可能含用户数据。上传前只整理发布许可明确的素材，同时附上许可及署名。
+可直接替换的 PNG 已收录在 **assets/icons/**。本地字体、源 ICO 和设备备份可放在 Git 忽略的 **assets/local/** 或 **work/** 下。
 
 ## 来源与版权
 

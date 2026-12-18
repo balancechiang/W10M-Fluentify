@@ -6,7 +6,7 @@ from pathlib import Path
 
 def main():
     assets = Path(__file__).resolve().parents[1] / "assets"
-    source = assets / "local" / "icons"
+    source = assets / "icons"
     rows = json.loads((assets / "icon-index.json").read_text(encoding="utf-8"))
     paths = set()
     failures = []

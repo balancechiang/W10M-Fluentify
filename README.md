@@ -79,7 +79,7 @@ Once the compatible Store is installed, you can try updating some installed UWP 
 
    > python tools/list_apps.py work/AppRepository/StateRepository-Machine.srd --contains BingNews
 
-2. Check **VisualElements** and **DefaultTile** in the manifest, then locate the actual **scale-*** and **targetsize-*** variants, resource packages, and dedicated subdirectories. You can extract the largest native ICO layer to make transparent PNGs. Preserve canvas dimensions, filename, and directory structure. All apps and small, medium, and wide tiles can each use a different image.
+2. Check **VisualElements** and **DefaultTile** in the manifest, then locate the actual **scale-*** and **targetsize-*** variants, resource packages, and dedicated subdirectories. For the indexed app versions, use the supplied PNGs directly. Preserve canvas dimensions, filename, and directory structure. All apps and small, medium, and wide tiles can each use a different image.
 3. Match the local PNGs to the current package name and version. Back up each target and record its hash before overwriting it. Read the files back to verify the hashes. Boot normally, check the tile sizes, and launch the app. Replacing an icon adds no app features. Keep splash screens, notification badges, and high-contrast variants out of the standard icon replacement.
 4. Cortana has a separate **custom-Cortana** resource path. Keep its stock art to preserve the original dynamic tile behavior. Use the registration and package resources to determine the actual scale variant on your phone. [Microsoft UWP resource management](https://learn.microsoft.com/en-us/windows/uwp/app-resources/resource-management-system)
 
@@ -105,15 +105,14 @@ Messaging uses a **complete white speech bubble, transparent cutouts of the orig
 | Path | Purpose |
 |---|---|
 | assets/icon-index.json | Target relative paths and SHA-256 hashes for 565 PNGs |
-| assets/local/icons/ | PNGs organized by target package and directory |
-| assets/local/fonts/ | Two font candidates verified on the reference device |
-| assets/local/source-ico/ | WindowsIcons source ICOs used for this batch |
+| assets/icons/ | PNGs organized by target package and directory |
+| assets/local/fonts/ | Optional location for font candidates you supply |
 | tools/check_assets.py | Check PNGs against the resource index on the PC |
 | tools/list_apps.py | List package and icon details from a read-only PC copy of the registration database |
 
 The icon set covers Edge, Weather, MSN News, Podcasts, Messaging, People, Photos, File Explorer, Settings, Alarms & Clock, Calculator, Camera, Voice Recorder, Microsoft Store, Groove Music, Movies & TV, Continuum, Mail, and Calendar. **The first local version was checked against the mounted phone in read-only mode.** All 565 PNGs and both fonts matched the phone's hashes. MSN News and the four Office apps had transparent tile backgrounds, Storage was hidden from All apps, and the 18 Phone resources matched the original backup. The verification made no writes to the phone.
 
-Git ignores **assets/local/** and **work/**. The latter holds working copies such as device databases, which may contain user data. Upload only assets with clear redistribution rights, and include the relevant license and attribution.
+Ready-to-use PNGs are included in **assets/icons/**. Git ignores **assets/local/** and **work/**, where local fonts, source ICOs, and private device backups can be kept.
 
 ## Sources and credits
 
