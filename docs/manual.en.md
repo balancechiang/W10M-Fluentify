@@ -2,9 +2,11 @@
 
 [简体中文](手动操作.md) · **English** · [Project home](../README.md)
 
-Run the examples on a **Windows PC**. Back up MainOS, Data, and personal files before changing the phone. Confirm WPI can enter Mass Storage and return to normal boot. Make one change at a time and verify it before moving on.
+Run the examples on a **Windows PC**. Back up MainOS, Data, and personal files before changing the phone. Confirm WPI can enter Mass Storage and return to normal boot. Use a separate backup directory for each batch. The final reference installation keeps all components. App cleanup, hiding, and background adjustments are independent options.
 
-## 1. Identify the phone and create a backup directory
+## Preparation
+
+### Identify the phone and create a backup directory
 
 Open PowerShell in the project root. The example uses D. Confirm your drive letter each time you mount the phone. The timestamp identifies which operation a backup belongs to.
 
@@ -22,7 +24,9 @@ New-Item -ItemType Directory -Path $work | Out-Null
 
 The examples below reuse these variables. If you need a new administrator or TrustedInstaller PowerShell session, check the drive letter again and use the same recorded backup path. Try reading with regular permissions first. If access is denied, run the backup as administrator. Use PowerRun for trusted local writes only if a protected file still denies access. Keep the system directory ownership intact.
 
-## 2. Copy and query the app registration database
+### Copy and query the app registration database
+
+Use this section when removing apps or replacing app icons.
 
 Run the following in an administrator PowerShell session. Robocopy exit codes 0–7 are non-fatal. A code of 8 or higher indicates a copy failure. AppRepository snapshots can contain device and user information. Keep them on your PC.
 
@@ -37,12 +41,88 @@ python tools/list_apps.py (Join-Path $snapshot 'StateRepository-Machine.srd') --
 
 Record the package full name, AUMID, and registered installation location. Replace the phone's original C drive prefix with the MainOS root you confirmed above. Inspect separate resource packages when present. Keep the SQLite files and matching WAL and SHM together.
 
-## 3. Replace a PNG and roll it back
+### Back up and edit the tile database
 
-1. Update the app to the latest compatible version and identify its actual installation path. In the manifest, **Square44x44Logo** usually supplies the app list and **Square150x150Logo** the medium tile. Small and wide tiles, target sizes, and high-contrast variants may use other files.
-2. Check the scale and target-size variants. For example, MSN News declares **Assets\AppTiles\News_LogoSmall.png**, but the reference phone uses **News_LogoSmall.scale-200.png**. Keep the original dimensions, format, alpha channel, filename, and directory. The bundled PNGs are ready to use with matching versions.
-3. Select a local PNG for the exact package version and relative path, or make your own PNG at the same size. The example changes one file. If your app is installed elsewhere, use the path returned by your query.
-4. Back up each file before writing. The command overwrites the contents of the existing file and preserves its ACL. Run replacement and rollback in Mass Storage mode.
+```powershell
+$tileDir = Join-Path $phone 'Data\Users\DefApps\AppData\Local\TileDataLayer\Database'
+$tiles = Join-Path $work 'TileDatabase'
+robocopy $tileDir $tiles /E /B /COPY:DAT /R:0 /W:0
+if ($LASTEXITCODE -ge 8) { throw 'Tile database backup failed' }
+esentutl /mh (Join-Path $tiles 'vedatamodel.edb')
+```
+
+- **Validate the working copy**: Edit another copy through an ESE write interface. Read it back and compare the target fields and other rows before running **esentutl /g**. The trial copy must be cleanly closed and require no log replay. You need an ESE-capable write tool and must verify the record format. The SQLite listing tool cannot write to ESE.
+- **Trial and rollback**: Keep the phone in Mass Storage. Rename the original **Database** directory in place and preserve it as a rollback set. Put the verified candidate database and its matching files in the active directory with equivalent permissions. Keep old logs with their original database. After boot, check Start, All apps, and relevant app entry points. If necessary, return to Mass Storage, move the trial directory aside and rename the original directory back to **Database**.
+
+## 1. Replace interface symbols with Fluent glyphs
+
+For both font replacements, use the backup, verification, write, and rollback commands under “Replace one file and roll it back” in step 3. Set `$relative` and `$replacement` for the font, then recompute `$target` and `$backup`. Replace one font at a time. Store your own fonts in `assets/local/fonts/`.
+
+Set `$relative` to `Windows\Fonts\segmdl2.ttf` and `$replacement` to the full path of your adapted Segoe Fluent Icons TTF.
+
+## 2. Replace Emoji artwork with Fluent Emoji
+
+Set `$relative` to `Windows\Fonts\seguiemj.ttf` and `$replacement` to the full path of your Segoe UI Emoji 1.35 flat TTF. Use the same single-file backup and replacement procedure as in step 1.
+
+## 3. Replace system and Microsoft app icons
+
+The [icon comparison](package-logo-comparison.md) covers Start tiles, All apps, Apps & features, and monochrome notification badges. Preview canvases and padding are standardized. Use the original-sized PNGs from the resource folders for installation.
+
+### Find package logos, app icons, tiles, splash logos, and notification badges
+
+1. On a fresh, read-only copy of the phone's StateRepository, identify the full package name, installed location, and AUMID. In the installed manifest, read **Properties/Logo** for the package logo, **VisualElements/Square44x44Logo** for the application small icon, and **Square150x150Logo** and **DefaultTile** for the tile images. Some legacy entries, including Advanced info and the user PLMN list, declare a direct file path.
+2. For a startup image, check **SplashScreen@Image** or **Application.SplashScreenImage**. Look in the registered resource packages as well as the main package. For Voice Recorder on the reference phone, the matching file is **Assets/VoiceRecorderSplashScreen.scale-200.png** in the package whose full name ends in **neutral_split.scale-200_8wekyb3d8bbwe**. The main package supplies scale-100. A desktop Windows SDK includes MakePri, which can dump a copy of a supported PRI with the following command. If it rejects a standalone split PRI, check the split package identity and actual assets.
+3. Match the exact package version, existing relative filename, scale and dimensions. Use the corresponding PNG in **assets/icons/**. Match the destination paths in the asset index. Use the original transparent canvas and visible footprint when adapting assets. Size widescreen artwork against the shorter edge. Generate each variant from the high-resolution source. Mail and Calendar use distinct application and startup images. Handle the actual normal, contrast-black, and contrast-white variants separately. Weather uses all three 200% notification badge variants.
+
+```powershell
+makepri dump /if (Join-Path $work 'resources.pri') /of (Join-Path $work 'resources.xml') /dt detailed /o
+```
+
+### Check for hard links
+
+Run **fsutil hardlink list** on each target PNG before replacing it. For files with multiple paths, follow the optional shared icon procedure below. In the original Lumia backup, MiracastView, PrintDialog, and RingtoneApp shared the package **StoreLogo.png**. The three apps also shared a separate **Logo.png** group. RingtoneApp has an independent **SmallLogo.png**, whose bell artwork can appear in Apps & features. Use the results for your own device.
+
+### Use the shared Fluent icon (optional)
+
+`assets/shared-icons/` provides the same generic artwork at each original file size. List all paths with **fsutil hardlink list** and confirm that every path can use the same artwork. Skip the group if any path is unfamiliar or needs distinct artwork. Back up the shared file and record every path. Write the PNG in place through one path to preserve the links. To roll back, write the original back through one path.
+
+### Separate monochrome notification badges
+
+Locate each badge through **LockScreen/BadgeLogo** and registered resources, then inspect PRI aliases and hard links. Outlook uses **OutlookMailBadge** aliases in addition to **HxMailBadge** and **HxCalendarBadge**. PNG destinations are listed in **assets/optional-badges/icon-index.json**.
+
+When a link group serves both colored app icons and monochrome badges, back up the original file, every path, permissions, and link relationships. Move only the paths that need independent artwork out of the shared group, then install separate files with the original permissions at those paths. Preserve the other aliases on the original file. Record every separated path. Rollback restores both the original contents and link relationships. Use the actual paths on the mounted phone for each group.
+
+Messaging/MessagingLite tiles use the white cutout expression. Their app-list icons and notification badges use the simplified bubble. Outlook Mail and Calendar retain distinct artwork. Phone retains its stock badge.
+
+### Final notification badge results on the reference device
+
+These corrections were written, read back, and confirmed after reboot.
+
+| App | Resources and correction | Device result |
+| --- | --- | --- |
+| Alarms & Clock | Replaced three 200% AlarmsBadge variants covering normal, contrast-black, and contrast-white. Separated badge paths from the original six-path and three-path hard-link groups while preserving app-list artwork and other aliases. | Fluent monochrome badge confirmed. |
+| Outlook Calendar | Rendered 15 images from Calendar-2.svg across five scales and three color variants. | Revised size confirmed. |
+| Weather | Rendered three 200% monochrome variants from weather-mono-2.svg. | Revised size confirmed. |
+| Xbox Console Companion | Downscaled high-resolution transparent artwork for four 24 px badges, increasing the visible sphere from about 19 px to 23 px. | Revised size confirmed. |
+| Microsoft Store | Replaced three 200% StoreBadgeLogo variants covering normal, contrast-black, and contrast-white. The three files are independent on the reference installation. | Fluent monochrome badge confirmed after reboot. |
+
+Calendar and Weather increased from about 75% to about 96% of the canvas along the longest visible edge, using Phone, MessagingLite, and Outlook Mail as size references while retaining a small margin. Each variant keeps its original canvas and monochrome color, rendered down from SVG or high-resolution artwork. The Phone, MessagingLite, and Mail reference files retain their contents. Microsoft Store had been omitted from the earlier write lists and is now included.
+
+### Storage state artwork
+
+Back up the resolution-specific DLL used by the device. The Lumia 950 XL reference file is **Windows/System32/UIXMobileAssets1440x2560.dll**. Locate the six PNG resources in a local working copy, replace them by name, and preserve resource types, languages, and all other content. Use distinct artwork for the on/off states.
+
+| Surface | Resource names |
+| --- | --- |
+| All apps | `allapp.storagesense.off.png`, `allapp.storagesense.on.png` |
+| Small tile | `start.tile.storagesense.off.small.png`, `start.tile.storagesense.on.small.png` |
+| Medium tile | `start.tile.storagesense.off.png`, `start.tile.storagesense.on.png` |
+
+The medium artwork is centered against Calculator's vertical padding, with a visible height of approximately 32% of the reference canvas. PNG artwork is kept in the project and the DLL is built locally. Use resources matching the installed device and artwork. Restore the original DLL from the same batch to roll back.
+
+### Replace one file and roll it back
+
+Use the example below for a file with a single path. Back up the original before writing the replacement.
 
 ```powershell
 $relative = 'Data\Programs\WindowsApps\Microsoft.BingNews_4.31.12124.0_arm__8wekyb3d8bbwe\Assets\AppTiles\News_LogoSmall.scale-200.png'
@@ -83,44 +163,34 @@ if ((Get-FileHash -LiteralPath $target).Hash -ne (Get-FileHash -LiteralPath $bac
 }
 ```
 
-## 4. Replace a font
+Additional optional artwork is in **assets/optional-icons/**. Match the installed version and existing path, and back up each original file before replacement.
 
-Reuse the single-file backup, verification, write, and rollback commands from section 3. Change these two variables. Handle one font at a time after checking its internal names, cmap, or color tables as appropriate.
+### System rendering and legacy apps
 
-| Use | relative | replacement |
-|---|---|---|
-| Interface symbols | Windows\Fonts\segmdl2.ttf | Full path to your compatible Segoe MDL2 Assets candidate |
-| Emoji | Windows\Fonts\seguiemj.ttf | Full path to your Segoe UI Emoji COLRv0 candidate |
+Phone is a system component and retains its stock app icons, tiles, and notification badge. Special system templates render some dynamic Phone and Messaging tile states, so PNG replacement cannot control every state. Messaging uses the adapted static Fluent artwork while retaining system-rendered dynamic states.
 
-Set those variables for your font, then recompute target and backup. Git does not contain Windows fonts. If a locally assembled copy includes candidates, they are under assets/local/fonts.
+Transfer my Data retains its original icons and splash background. Its Windows Phone Silverlight legacy entry uses WM Iconic tiles, which render colored artwork as a monochrome mask. Repinned tiles continued to use those legacy resources after the Appx images were replaced. Color rendering would require changing the template and registration behavior, so the final scheme retains the original implementation.
 
-## 5. Uninstall apps or hide Storage
+## 4. Remove tile, app-list, and splash background declarations (optional)
 
-### Uninstall apps
-
-1. On the normally booted phone, try the system uninstall option first. Use section 2 to confirm the app's package identity. If its All apps entry and package registration are gone after boot, uninstall is complete.
-2. If forced offline removal is necessary, back up the app directory and data, then take fresh copies of the registration and tile databases. Identify the main package, resources, user registration, and dependencies. Edit working copies of the databases.
-3. Handle the app files, package registration, and tile records for the same target. Use the deployment interface for supported deregistration first. For manual database edits, check table relationships and scope the edits to the full package identity. Find the ESE tile by AUMID or actual APPREF, check all view references, remove the matching entries and update their counts, then remove any unreferenced target row. Do not reuse another phone's record IDs.
-4. Once you have verified the scope, isolate the app's own directory offline and retain the original. Follow section 6 to verify before writing back. This project has no forced-uninstall command that covers all package types and dependencies. If you cannot confirm the registration dependencies or ESE changes, stop at read-only inspection and keep the phone in its current state.
-
-### Storage
-
-Find Storage's Tile.APPREF and TILEHASH in an ESE working copy, and identify the TileView that corresponds to All apps. Remove only Storage's GUID from that view, then update its count and Storage's VIEWREFCOUNT. Keep the Tile row and references in other views, as well as app registration and the Settings protocol.
-
-In the verified layout, TILESINVIEWEX begins with a four-byte little-endian count and has 16 bytes per GUID. Confirm that its length equals four plus 16 times the count, and that the GUIDs match Tile rows. After boot, check both All apps and Settings → System → Storage.
-
-## 6. Tile backgrounds and ESE copies
-
-```powershell
-$tileDir = Join-Path $phone 'Data\Users\DefApps\AppData\Local\TileDataLayer\Database'
-$tiles = Join-Path $work 'TileDatabase'
-robocopy $tileDir $tiles /E /B /COPY:DAT /R:0 /W:0
-if ($LASTEXITCODE -ge 8) { throw 'Tile database backup failed' }
-esentutl /mh (Join-Path $tiles 'vedatamodel.edb')
-```
+Background adjustments are independent of uninstalling apps, hiding apps, and replacing icons. Back up the relevant manifests and databases before changing backgrounds.
 
 - **Transparent background**: On the offline ESE copy, find the target by AUMID. Compare its **Tile.VISUALPROPS** background property with an already transparent tile from the same phone, such as Edge. On the reference build the property ID was **0x000F003A**. Replace the entire property block, including its length. Keep unrelated properties and views intact.
-- **Validate the working copy**: Edit another copy through an ESE write interface. Read it back and compare the target fields and other rows before running **esentutl /g**. The trial copy must be cleanly closed and require no log replay. You need an ESE-capable write tool and must verify the record format. The SQLite listing tool cannot write to ESE.
-- **Trial and rollback**: Keep the phone in Mass Storage. Rename the original **Database** directory in place and preserve it as a rollback set. Put the verified candidate database and its matching files in the active directory with equivalent permissions. Keep old logs with their original database. After boot, check Start, All apps, and relevant app entry points. If necessary, return to Mass Storage, move the trial directory aside and rename the original directory back to **Database**.
+- **Startup background.** For Podcasts, MSN News, Edge, Outlook Mail, Outlook Calendar and Voice Recorder, remove the fixed **BackgroundColor** attribute from the relevant **SplashScreen** element in the backed-up manifest copy. In a fresh local SQLite working copy, set only the matching **Application.SplashScreenBackgroundColor** values to **0**, following the same convention as Calculator on the reference phone. Keep each startup PNG transparent around the artwork. Windows decides the fallback color.
+- **Edge background.** ContentProcess and BCHost can retain blue declarations after the main entry is transparent. Set their **VisualElements.BackgroundColor** to **transparent** and, in the database working copy, set **Application.BackgroundColor** to **16777215 (0x00FFFFFF)** by full AUMID. The final device result confirms that this removes the blue background in Apps & features.
+- **App-list background.** Connect, MiracastView, PrintDialog and RingtoneApp use the transparent **Application.BackgroundColor** value from the same phone. The two Microsoft account providers use **#FF464646** in that field. Identify the account entries as **Microsoft.CloudExperienceHost** and **Microsoft.AAD.BrokerPlugin**. The field for startup backgrounds is independent.
+- **Validate and roll back.** Save the current database together with any WAL and SHM files. Take a consistent SQLite backup and edit the copy by matching the full package identity and AUMID. Run **PRAGMA integrity_check** and verify the intended rows. Before installing, compare the mounted files with the original backup, including any sidecars. Stage the candidate with the original permissions, rename the original database and sidecars as a set, and install the candidate. Restore the original matching set and manifests together if rollback is needed. Keep the phone offline during the operation. Xbox Console Companion retains the selected black tile and splash backgrounds.
+## 5. Remove broken or unused apps
 
-The verification results in the README are for reference. Use the packages, tile records, and backups from your own phone.
+### Uninstall apps (optional)
+
+1. On the normally booted phone, try the system uninstall option first. Use the registration database query in Preparation to confirm the app's package identity. If its All apps entry and package registration are gone after boot, uninstall is complete.
+2. If forced offline removal is necessary, back up the app directory and data, then take fresh copies of the registration and tile databases. Identify the main package, resources, user registration, and dependencies. Edit working copies of the databases.
+3. Handle the app files, package registration, and tile records for the same target. Use the deployment interface for supported deregistration first. For manual database edits, check table relationships and scope the edits to the full package identity. Find the ESE tile by AUMID or actual APPREF, check all view references, remove the matching entries and update their counts, then remove any unreferenced target row. Do not reuse another phone's record IDs.
+4. Once you have verified the scope, isolate the app's own directory offline and retain the original. Follow the tile database procedure in Preparation before writing back. This project has no forced-uninstall command that covers all package types and dependencies. If you cannot confirm the registration dependencies or ESE changes, stop at read-only inspection and keep the phone in its current state.
+
+### Hide apps (optional)
+
+Back up the entire tile database directory. In an ESE working copy, find the target tile by AUMID or actual APPREF and identify the All apps TileView. Remove the target reference from that view, then update its count and the tile's VIEWREFCOUNT. Preserve app registration, files, protocols, and references in other views.
+
+A hidden app can still open through its retained Settings entry, protocol, or other entry point. Pinning it again depends on the entry points the app provides.

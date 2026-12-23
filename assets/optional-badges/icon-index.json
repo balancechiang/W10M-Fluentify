@@ -1,0 +1,651 @@
+[
+  {
+    "path": "Data/Programs/WindowsApps/Microsoft.BingWeather_4.31.11905.0_arm__8wekyb3d8bbwe/Assets/AppTiles/contrast-black/Weather_BadgeLogo.scale-200.png",
+    "sha256": "d084278dd4f6e2191ac66c20e364928ce02e97967e72beefa8560212260aa288",
+    "app": "Weather",
+    "source": "weather-mono-2.svg",
+    "size": [
+      48,
+      48
+    ],
+    "rgb": "#FFFFFF"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/Microsoft.BingWeather_4.31.11905.0_arm__8wekyb3d8bbwe/Assets/AppTiles/contrast-white/Weather_BadgeLogo.scale-200.png",
+    "sha256": "fbf40829f903a70f3a6a6c0a0e2057c7022bae26663bdcdec63ad0146122f566",
+    "app": "Weather",
+    "source": "weather-mono-2.svg",
+    "size": [
+      48,
+      48
+    ],
+    "rgb": "#000000"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/Microsoft.BingWeather_4.31.11905.0_arm__8wekyb3d8bbwe/Assets/AppTiles/Weather_BadgeLogo.scale-200.png",
+    "sha256": "d084278dd4f6e2191ac66c20e364928ce02e97967e72beefa8560212260aa288",
+    "app": "Weather",
+    "source": "weather-mono-2.svg",
+    "size": [
+      48,
+      48
+    ],
+    "rgb": "#FFFFFF"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/Microsoft.MessagingLite_3.26.24002.0_arm__8wekyb3d8bbwe/Assets/BadgeLogo.scale-200.png",
+    "sha256": "f47211a755b459955dd5638257f32667ddd279d03f97171d2bacc9a9879fbab8",
+    "app": "MessagingLite",
+    "source": "messaging.svg",
+    "size": [
+      48,
+      48
+    ],
+    "rgb": "#FFFFFF"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/Microsoft.WindowsAlarms_10.1702.333.0_arm__8wekyb3d8bbwe/Assets/AlarmsBadge.contrast-black_scale-200.png",
+    "sha256": "a0acfed3b0fcd2ed78ed35528b7c5ba97a4ddd22c0893df64679075cca508a69",
+    "app": "Alarms & Clock",
+    "source": "alarm.svg",
+    "size": [
+      48,
+      48
+    ],
+    "rgb": "#FFFFFF"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/Microsoft.WindowsAlarms_10.1702.333.0_arm__8wekyb3d8bbwe/Assets/AlarmsBadge.contrast-white_scale-200.png",
+    "sha256": "d965f279408243fb0a6e73402db74a578fcdc46178cc8d18eb68280d2266c1ec",
+    "app": "Alarms & Clock",
+    "source": "alarm.svg",
+    "size": [
+      48,
+      48
+    ],
+    "rgb": "#000000"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/Microsoft.WindowsAlarms_10.1702.333.0_arm__8wekyb3d8bbwe/Assets/AlarmsBadge.scale-200.png",
+    "sha256": "a0acfed3b0fcd2ed78ed35528b7c5ba97a4ddd22c0893df64679075cca508a69",
+    "app": "Alarms & Clock",
+    "source": "alarm.svg",
+    "size": [
+      48,
+      48
+    ],
+    "rgb": "#FFFFFF"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/microsoft.windowscommunicationsapps_16006.11001.20116.0_arm__8wekyb3d8bbwe/images/contrast-black/HxCalendarBadge.scale-100.png",
+    "sha256": "4d3dbd0bd7f7816b8aa554649502c2bdbd1bfddfa07f54416cd8981351375f04",
+    "app": "Outlook Calendar",
+    "source": "Calendar-2.svg",
+    "size": [
+      24,
+      24
+    ],
+    "rgb": "#FFFFFF"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/microsoft.windowscommunicationsapps_16006.11001.20116.0_arm__8wekyb3d8bbwe/images/contrast-black/HxCalendarBadge.scale-125.png",
+    "sha256": "912acdc9d9398f32f84bedbbae0815476678ef8e3ab358dc9531bfa2d7853d13",
+    "app": "Outlook Calendar",
+    "source": "Calendar-2.svg",
+    "size": [
+      30,
+      30
+    ],
+    "rgb": "#FFFFFF"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/microsoft.windowscommunicationsapps_16006.11001.20116.0_arm__8wekyb3d8bbwe/images/contrast-black/HxCalendarBadge.scale-150.png",
+    "sha256": "6aacd5ec3beb570c7bb091b7d1938fbd2069e58cbcc390f8412b9edf1322443e",
+    "app": "Outlook Calendar",
+    "source": "Calendar-2.svg",
+    "size": [
+      36,
+      36
+    ],
+    "rgb": "#FFFFFF"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/microsoft.windowscommunicationsapps_16006.11001.20116.0_arm__8wekyb3d8bbwe/images/contrast-black/HxCalendarBadge.scale-200.png",
+    "sha256": "4c30d02c1bbaca74c06f388c1306ba0a6e2f90ec4ea3bb90ce9f99da041e7354",
+    "app": "Outlook Calendar",
+    "source": "Calendar-2.svg",
+    "size": [
+      48,
+      48
+    ],
+    "rgb": "#FFFFFF"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/microsoft.windowscommunicationsapps_16006.11001.20116.0_arm__8wekyb3d8bbwe/images/contrast-black/HxCalendarBadge.scale-400.png",
+    "sha256": "66e6964b24068b33970a88e18f1f0adc11ea7bab1a1d6f828e0e44c8aaabcbe3",
+    "app": "Outlook Calendar",
+    "source": "Calendar-2.svg",
+    "size": [
+      96,
+      96
+    ],
+    "rgb": "#FFFFFF"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/microsoft.windowscommunicationsapps_16006.11001.20116.0_arm__8wekyb3d8bbwe/images/contrast-black/HxMailBadge.scale-100.png",
+    "sha256": "aa4506abe8d42edce2303070ffa22e61bc0ea5a3ee804416670e160c2e0f5545",
+    "app": "Outlook Mail",
+    "source": "mail.svg",
+    "size": [
+      24,
+      24
+    ],
+    "rgb": "#FFFFFF"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/microsoft.windowscommunicationsapps_16006.11001.20116.0_arm__8wekyb3d8bbwe/images/contrast-black/HxMailBadge.scale-125.png",
+    "sha256": "e33b2bcdbda53dabaedc4fd2ed34201869b4839a25f778310784fa3247fd7f7e",
+    "app": "Outlook Mail",
+    "source": "mail.svg",
+    "size": [
+      30,
+      30
+    ],
+    "rgb": "#FFFFFF"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/microsoft.windowscommunicationsapps_16006.11001.20116.0_arm__8wekyb3d8bbwe/images/contrast-black/HxMailBadge.scale-150.png",
+    "sha256": "dc2e64b4040b8f5754e1582fdee079499da45a9bde7de54409c1f5f5cba9b860",
+    "app": "Outlook Mail",
+    "source": "mail.svg",
+    "size": [
+      36,
+      36
+    ],
+    "rgb": "#FFFFFF"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/microsoft.windowscommunicationsapps_16006.11001.20116.0_arm__8wekyb3d8bbwe/images/contrast-black/HxMailBadge.scale-200.png",
+    "sha256": "2fe3d356226e238268ac4dc319ad55926b9d6d0c40c8ab850f6fc22b5d80c059",
+    "app": "Outlook Mail",
+    "source": "mail.svg",
+    "size": [
+      48,
+      48
+    ],
+    "rgb": "#FFFFFF"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/microsoft.windowscommunicationsapps_16006.11001.20116.0_arm__8wekyb3d8bbwe/images/contrast-black/HxMailBadge.scale-400.png",
+    "sha256": "ab2a7aa553b16f84a4345460ba1cc4995167b0c14c4fe9763a596341d568a372",
+    "app": "Outlook Mail",
+    "source": "mail.svg",
+    "size": [
+      96,
+      96
+    ],
+    "rgb": "#FFFFFF"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/microsoft.windowscommunicationsapps_16006.11001.20116.0_arm__8wekyb3d8bbwe/images/contrast-black/outlookmailbadge.scale-100.png",
+    "sha256": "aa4506abe8d42edce2303070ffa22e61bc0ea5a3ee804416670e160c2e0f5545",
+    "app": "Outlook Mail",
+    "source": "mail.svg",
+    "size": [
+      24,
+      24
+    ],
+    "rgb": "#FFFFFF"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/microsoft.windowscommunicationsapps_16006.11001.20116.0_arm__8wekyb3d8bbwe/images/contrast-black/outlookmailbadge.scale-125.png",
+    "sha256": "e33b2bcdbda53dabaedc4fd2ed34201869b4839a25f778310784fa3247fd7f7e",
+    "app": "Outlook Mail",
+    "source": "mail.svg",
+    "size": [
+      30,
+      30
+    ],
+    "rgb": "#FFFFFF"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/microsoft.windowscommunicationsapps_16006.11001.20116.0_arm__8wekyb3d8bbwe/images/contrast-black/outlookmailbadge.scale-150.png",
+    "sha256": "dc2e64b4040b8f5754e1582fdee079499da45a9bde7de54409c1f5f5cba9b860",
+    "app": "Outlook Mail",
+    "source": "mail.svg",
+    "size": [
+      36,
+      36
+    ],
+    "rgb": "#FFFFFF"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/microsoft.windowscommunicationsapps_16006.11001.20116.0_arm__8wekyb3d8bbwe/images/contrast-black/outlookmailbadge.scale-200.png",
+    "sha256": "2fe3d356226e238268ac4dc319ad55926b9d6d0c40c8ab850f6fc22b5d80c059",
+    "app": "Outlook Mail",
+    "source": "mail.svg",
+    "size": [
+      48,
+      48
+    ],
+    "rgb": "#FFFFFF"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/microsoft.windowscommunicationsapps_16006.11001.20116.0_arm__8wekyb3d8bbwe/images/contrast-black/outlookmailbadge.scale-400.png",
+    "sha256": "ab2a7aa553b16f84a4345460ba1cc4995167b0c14c4fe9763a596341d568a372",
+    "app": "Outlook Mail",
+    "source": "mail.svg",
+    "size": [
+      96,
+      96
+    ],
+    "rgb": "#FFFFFF"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/microsoft.windowscommunicationsapps_16006.11001.20116.0_arm__8wekyb3d8bbwe/images/contrast-white/HxCalendarBadge.scale-100.png",
+    "sha256": "5d3dadbe702f14cb2e7ff625e1c8a80ac7a04d4425d1da83aed4d127504f0039",
+    "app": "Outlook Calendar",
+    "source": "Calendar-2.svg",
+    "size": [
+      24,
+      24
+    ],
+    "rgb": "#000000"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/microsoft.windowscommunicationsapps_16006.11001.20116.0_arm__8wekyb3d8bbwe/images/contrast-white/HxCalendarBadge.scale-125.png",
+    "sha256": "24f15e499755b7d6807dffb82a718a1350e0ea6da3d24191d78e8895909dd3ad",
+    "app": "Outlook Calendar",
+    "source": "Calendar-2.svg",
+    "size": [
+      30,
+      30
+    ],
+    "rgb": "#000000"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/microsoft.windowscommunicationsapps_16006.11001.20116.0_arm__8wekyb3d8bbwe/images/contrast-white/HxCalendarBadge.scale-150.png",
+    "sha256": "6528c0153b2ae299cd946f4b8fd6aac4b421a017a14dc8b7567521b8d083cd87",
+    "app": "Outlook Calendar",
+    "source": "Calendar-2.svg",
+    "size": [
+      36,
+      36
+    ],
+    "rgb": "#000000"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/microsoft.windowscommunicationsapps_16006.11001.20116.0_arm__8wekyb3d8bbwe/images/contrast-white/HxCalendarBadge.scale-200.png",
+    "sha256": "c71dbad45d5b72841996d3c9f50793603bd645560b551a6115fefada83c09dc9",
+    "app": "Outlook Calendar",
+    "source": "Calendar-2.svg",
+    "size": [
+      48,
+      48
+    ],
+    "rgb": "#000000"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/microsoft.windowscommunicationsapps_16006.11001.20116.0_arm__8wekyb3d8bbwe/images/contrast-white/HxCalendarBadge.scale-400.png",
+    "sha256": "437cbf21bddaba9e1e78f5b2f775f61c7a13ebe1fea9cd7b88e1fb15c8ba6943",
+    "app": "Outlook Calendar",
+    "source": "Calendar-2.svg",
+    "size": [
+      96,
+      96
+    ],
+    "rgb": "#000000"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/microsoft.windowscommunicationsapps_16006.11001.20116.0_arm__8wekyb3d8bbwe/images/contrast-white/HxMailBadge.scale-100.png",
+    "sha256": "7698f5309a8477d3fe253173b8b10cfe0e4e0d135f2774935c9885d8cb179320",
+    "app": "Outlook Mail",
+    "source": "mail.svg",
+    "size": [
+      24,
+      24
+    ],
+    "rgb": "#000000"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/microsoft.windowscommunicationsapps_16006.11001.20116.0_arm__8wekyb3d8bbwe/images/contrast-white/HxMailBadge.scale-125.png",
+    "sha256": "e74e59fa4a044e92aecfa81a6aef1ee0b72d83e4680f59f0e2686196ffe6fe19",
+    "app": "Outlook Mail",
+    "source": "mail.svg",
+    "size": [
+      30,
+      30
+    ],
+    "rgb": "#000000"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/microsoft.windowscommunicationsapps_16006.11001.20116.0_arm__8wekyb3d8bbwe/images/contrast-white/HxMailBadge.scale-150.png",
+    "sha256": "3a75d01ebee890cefc264374b9dc58319829de6f7bb973ca92cee147d1d2f3ed",
+    "app": "Outlook Mail",
+    "source": "mail.svg",
+    "size": [
+      36,
+      36
+    ],
+    "rgb": "#000000"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/microsoft.windowscommunicationsapps_16006.11001.20116.0_arm__8wekyb3d8bbwe/images/contrast-white/HxMailBadge.scale-200.png",
+    "sha256": "51d0f4008bcc8af42b89f5a336548aa3e58ef3208d78c23c7baab06ef5f1bcc9",
+    "app": "Outlook Mail",
+    "source": "mail.svg",
+    "size": [
+      48,
+      48
+    ],
+    "rgb": "#000000"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/microsoft.windowscommunicationsapps_16006.11001.20116.0_arm__8wekyb3d8bbwe/images/contrast-white/HxMailBadge.scale-400.png",
+    "sha256": "09fe2d971f0ba54974204eab0132b51c7a77dbc882672c8c5d51106df2615336",
+    "app": "Outlook Mail",
+    "source": "mail.svg",
+    "size": [
+      96,
+      96
+    ],
+    "rgb": "#000000"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/microsoft.windowscommunicationsapps_16006.11001.20116.0_arm__8wekyb3d8bbwe/images/contrast-white/outlookmailbadge.scale-100.png",
+    "sha256": "7698f5309a8477d3fe253173b8b10cfe0e4e0d135f2774935c9885d8cb179320",
+    "app": "Outlook Mail",
+    "source": "mail.svg",
+    "size": [
+      24,
+      24
+    ],
+    "rgb": "#000000"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/microsoft.windowscommunicationsapps_16006.11001.20116.0_arm__8wekyb3d8bbwe/images/contrast-white/outlookmailbadge.scale-125.png",
+    "sha256": "e74e59fa4a044e92aecfa81a6aef1ee0b72d83e4680f59f0e2686196ffe6fe19",
+    "app": "Outlook Mail",
+    "source": "mail.svg",
+    "size": [
+      30,
+      30
+    ],
+    "rgb": "#000000"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/microsoft.windowscommunicationsapps_16006.11001.20116.0_arm__8wekyb3d8bbwe/images/contrast-white/outlookmailbadge.scale-150.png",
+    "sha256": "3a75d01ebee890cefc264374b9dc58319829de6f7bb973ca92cee147d1d2f3ed",
+    "app": "Outlook Mail",
+    "source": "mail.svg",
+    "size": [
+      36,
+      36
+    ],
+    "rgb": "#000000"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/microsoft.windowscommunicationsapps_16006.11001.20116.0_arm__8wekyb3d8bbwe/images/contrast-white/outlookmailbadge.scale-200.png",
+    "sha256": "51d0f4008bcc8af42b89f5a336548aa3e58ef3208d78c23c7baab06ef5f1bcc9",
+    "app": "Outlook Mail",
+    "source": "mail.svg",
+    "size": [
+      48,
+      48
+    ],
+    "rgb": "#000000"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/microsoft.windowscommunicationsapps_16006.11001.20116.0_arm__8wekyb3d8bbwe/images/contrast-white/outlookmailbadge.scale-400.png",
+    "sha256": "09fe2d971f0ba54974204eab0132b51c7a77dbc882672c8c5d51106df2615336",
+    "app": "Outlook Mail",
+    "source": "mail.svg",
+    "size": [
+      96,
+      96
+    ],
+    "rgb": "#000000"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/microsoft.windowscommunicationsapps_16006.11001.20116.0_arm__8wekyb3d8bbwe/images/HxCalendarBadge.scale-100.png",
+    "sha256": "4d3dbd0bd7f7816b8aa554649502c2bdbd1bfddfa07f54416cd8981351375f04",
+    "app": "Outlook Calendar",
+    "source": "Calendar-2.svg",
+    "size": [
+      24,
+      24
+    ],
+    "rgb": "#FFFFFF"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/microsoft.windowscommunicationsapps_16006.11001.20116.0_arm__8wekyb3d8bbwe/images/HxCalendarBadge.scale-125.png",
+    "sha256": "912acdc9d9398f32f84bedbbae0815476678ef8e3ab358dc9531bfa2d7853d13",
+    "app": "Outlook Calendar",
+    "source": "Calendar-2.svg",
+    "size": [
+      30,
+      30
+    ],
+    "rgb": "#FFFFFF"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/microsoft.windowscommunicationsapps_16006.11001.20116.0_arm__8wekyb3d8bbwe/images/HxCalendarBadge.scale-150.png",
+    "sha256": "6aacd5ec3beb570c7bb091b7d1938fbd2069e58cbcc390f8412b9edf1322443e",
+    "app": "Outlook Calendar",
+    "source": "Calendar-2.svg",
+    "size": [
+      36,
+      36
+    ],
+    "rgb": "#FFFFFF"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/microsoft.windowscommunicationsapps_16006.11001.20116.0_arm__8wekyb3d8bbwe/images/HxCalendarBadge.scale-200.png",
+    "sha256": "4c30d02c1bbaca74c06f388c1306ba0a6e2f90ec4ea3bb90ce9f99da041e7354",
+    "app": "Outlook Calendar",
+    "source": "Calendar-2.svg",
+    "size": [
+      48,
+      48
+    ],
+    "rgb": "#FFFFFF"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/microsoft.windowscommunicationsapps_16006.11001.20116.0_arm__8wekyb3d8bbwe/images/HxCalendarBadge.scale-400.png",
+    "sha256": "66e6964b24068b33970a88e18f1f0adc11ea7bab1a1d6f828e0e44c8aaabcbe3",
+    "app": "Outlook Calendar",
+    "source": "Calendar-2.svg",
+    "size": [
+      96,
+      96
+    ],
+    "rgb": "#FFFFFF"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/microsoft.windowscommunicationsapps_16006.11001.20116.0_arm__8wekyb3d8bbwe/images/HxMailBadge.scale-100.png",
+    "sha256": "aa4506abe8d42edce2303070ffa22e61bc0ea5a3ee804416670e160c2e0f5545",
+    "app": "Outlook Mail",
+    "source": "mail.svg",
+    "size": [
+      24,
+      24
+    ],
+    "rgb": "#FFFFFF"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/microsoft.windowscommunicationsapps_16006.11001.20116.0_arm__8wekyb3d8bbwe/images/HxMailBadge.scale-125.png",
+    "sha256": "e33b2bcdbda53dabaedc4fd2ed34201869b4839a25f778310784fa3247fd7f7e",
+    "app": "Outlook Mail",
+    "source": "mail.svg",
+    "size": [
+      30,
+      30
+    ],
+    "rgb": "#FFFFFF"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/microsoft.windowscommunicationsapps_16006.11001.20116.0_arm__8wekyb3d8bbwe/images/HxMailBadge.scale-150.png",
+    "sha256": "dc2e64b4040b8f5754e1582fdee079499da45a9bde7de54409c1f5f5cba9b860",
+    "app": "Outlook Mail",
+    "source": "mail.svg",
+    "size": [
+      36,
+      36
+    ],
+    "rgb": "#FFFFFF"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/microsoft.windowscommunicationsapps_16006.11001.20116.0_arm__8wekyb3d8bbwe/images/HxMailBadge.scale-200.png",
+    "sha256": "2fe3d356226e238268ac4dc319ad55926b9d6d0c40c8ab850f6fc22b5d80c059",
+    "app": "Outlook Mail",
+    "source": "mail.svg",
+    "size": [
+      48,
+      48
+    ],
+    "rgb": "#FFFFFF"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/microsoft.windowscommunicationsapps_16006.11001.20116.0_arm__8wekyb3d8bbwe/images/HxMailBadge.scale-400.png",
+    "sha256": "ab2a7aa553b16f84a4345460ba1cc4995167b0c14c4fe9763a596341d568a372",
+    "app": "Outlook Mail",
+    "source": "mail.svg",
+    "size": [
+      96,
+      96
+    ],
+    "rgb": "#FFFFFF"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/microsoft.windowscommunicationsapps_16006.11001.20116.0_arm__8wekyb3d8bbwe/images/outlookmailbadge.scale-100.png",
+    "sha256": "aa4506abe8d42edce2303070ffa22e61bc0ea5a3ee804416670e160c2e0f5545",
+    "app": "Outlook Mail",
+    "source": "mail.svg",
+    "size": [
+      24,
+      24
+    ],
+    "rgb": "#FFFFFF"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/microsoft.windowscommunicationsapps_16006.11001.20116.0_arm__8wekyb3d8bbwe/images/outlookmailbadge.scale-125.png",
+    "sha256": "e33b2bcdbda53dabaedc4fd2ed34201869b4839a25f778310784fa3247fd7f7e",
+    "app": "Outlook Mail",
+    "source": "mail.svg",
+    "size": [
+      30,
+      30
+    ],
+    "rgb": "#FFFFFF"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/microsoft.windowscommunicationsapps_16006.11001.20116.0_arm__8wekyb3d8bbwe/images/outlookmailbadge.scale-150.png",
+    "sha256": "dc2e64b4040b8f5754e1582fdee079499da45a9bde7de54409c1f5f5cba9b860",
+    "app": "Outlook Mail",
+    "source": "mail.svg",
+    "size": [
+      36,
+      36
+    ],
+    "rgb": "#FFFFFF"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/microsoft.windowscommunicationsapps_16006.11001.20116.0_arm__8wekyb3d8bbwe/images/outlookmailbadge.scale-200.png",
+    "sha256": "2fe3d356226e238268ac4dc319ad55926b9d6d0c40c8ab850f6fc22b5d80c059",
+    "app": "Outlook Mail",
+    "source": "mail.svg",
+    "size": [
+      48,
+      48
+    ],
+    "rgb": "#FFFFFF"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/microsoft.windowscommunicationsapps_16006.11001.20116.0_arm__8wekyb3d8bbwe/images/outlookmailbadge.scale-400.png",
+    "sha256": "ab2a7aa553b16f84a4345460ba1cc4995167b0c14c4fe9763a596341d568a372",
+    "app": "Outlook Mail",
+    "source": "mail.svg",
+    "size": [
+      96,
+      96
+    ],
+    "rgb": "#FFFFFF"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/Microsoft.WindowsStore_11805.1001.42.0_arm__8wekyb3d8bbwe/Assets/AppTiles/contrast-black/StoreBadgeLogo.scale-200.png",
+    "sha256": "328cfa2d4dd7b035e307c16bd5e5a6bc704a6e1a46aa44232e8aac9601a340c6",
+    "app": "Microsoft Store",
+    "source": "microsoft store.svg",
+    "size": [
+      48,
+      48
+    ],
+    "rgb": "#FFFFFF"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/Microsoft.WindowsStore_11805.1001.42.0_arm__8wekyb3d8bbwe/Assets/AppTiles/contrast-white/StoreBadgeLogo.scale-200.png",
+    "sha256": "3de490ecd4cafc8e566cfbfd0dbb067901e7909f9c9839ad860f779103ddda9a",
+    "app": "Microsoft Store",
+    "source": "microsoft store.svg",
+    "size": [
+      48,
+      48
+    ],
+    "rgb": "#000000"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/Microsoft.WindowsStore_11805.1001.42.0_arm__8wekyb3d8bbwe/Assets/AppTiles/StoreBadgeLogo.scale-200.png",
+    "sha256": "328cfa2d4dd7b035e307c16bd5e5a6bc704a6e1a46aa44232e8aac9601a340c6",
+    "app": "Microsoft Store",
+    "source": "microsoft store.svg",
+    "size": [
+      48,
+      48
+    ],
+    "rgb": "#FFFFFF"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/microsoft.xboxapp_48.54.25001.0_arm__8wekyb3d8bbwe/Assets/gamesxboxhubbadgelogo.png",
+    "sha256": "ac7ecf773da18ed39e30506424d9629ebac41e289d9a9005ec03570ff117b11b",
+    "app": "Xbox Console Companion",
+    "source": "Xbox_Logo.svg.webp",
+    "size": [
+      24,
+      24
+    ],
+    "rgb": "#FFFFFF"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/microsoft.xboxapp_48.54.25001.0_arm__8wekyb3d8bbwe/Assets/gamesxboxhubbadgelogo.scale-100.png",
+    "sha256": "ac7ecf773da18ed39e30506424d9629ebac41e289d9a9005ec03570ff117b11b",
+    "app": "Xbox Console Companion",
+    "source": "Xbox_Logo.svg.webp",
+    "size": [
+      24,
+      24
+    ],
+    "rgb": "#FFFFFF"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/microsoft.xboxapp_48.54.25001.0_arm__8wekyb3d8bbwe/Assets/gamesxboxhubbadgelogo.scale-100_contrast-high.png",
+    "sha256": "ac7ecf773da18ed39e30506424d9629ebac41e289d9a9005ec03570ff117b11b",
+    "app": "Xbox Console Companion",
+    "source": "Xbox_Logo.svg.webp",
+    "size": [
+      24,
+      24
+    ],
+    "rgb": "#FFFFFF"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/microsoft.xboxapp_48.54.25001.0_arm__8wekyb3d8bbwe/Assets/gamesxboxhubbadgelogo.scale-100_contrast-white.png",
+    "sha256": "10f6aa5f00120c5cab84ca228626033d22a0da4c0acdb63889df96c35f1df75f",
+    "app": "Xbox Console Companion",
+    "source": "Xbox_Logo.svg.webp",
+    "size": [
+      24,
+      24
+    ],
+    "rgb": "#000000"
+  }
+]

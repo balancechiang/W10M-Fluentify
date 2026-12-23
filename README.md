@@ -2,11 +2,14 @@
 
 [简体中文](README.zh-CN.md) · **English**
 
-<p align="center"><img src="assets/screenshots/wp_ss_20261218_0001.png" width="24%" alt=""> <img src="assets/screenshots/wp_ss_20261218_0002.png" width="24%" alt=""> <img src="assets/screenshots/wp_ss_20261218_0003.png" width="24%" alt=""> <img src="assets/screenshots/wp_ss_20261218_0004.png" width="24%" alt=""></p>
+|  |  |  |
+| :---: | :---: | :---: |
+| [![Screenshot 1](assets/screenshots/previews/wp_1.png)](assets/screenshots/wp_1.png) | [![Screenshot 2](assets/screenshots/previews/wp_2.png)](assets/screenshots/wp_2.png) | [![Screenshot 3](assets/screenshots/previews/wp_3.png)](assets/screenshots/wp_3.png) |
+| [![Screenshot 4](assets/screenshots/previews/wp_4.png)](assets/screenshots/wp_4.png) | [![Screenshot 5](assets/screenshots/previews/wp_5.png)](assets/screenshots/wp_5.png) | [![Screenshot 6](assets/screenshots/previews/wp_6.png)](assets/screenshots/wp_6.png) |
 
 App cleanup and Fluent-style customization for Windows 10 Mobile 1709.
 
-Tested on a dual-SIM Lumia 950 XL running Windows 10 Mobile 1709 (10.0.15254.603).
+Tested only on a dual-SIM Lumia 950 XL running Windows 10 Mobile 1709 (10.0.15254.603). Icon sizing depends heavily on screen resolution and system scaling. The included icons are for reference on other devices.
 
 > [!WARNING]
 > Unlocking, replacing system files, and editing offline databases can prevent apps or the phone from starting, leave Start blank, or cause updates to fail. Back up **MainOS, Data, the tile database, and personal data**. Confirm that you can re-enter Mass Storage and have a rollback plan. A MainOS-only backup cannot restore apps and layouts stored on Data. This project covers app cleanup and appearance. It does not provide performance, battery life, stability, or security improvements.
@@ -20,7 +23,7 @@ The [manual guide](docs/manual.en.md) covers drive identification, backups, sing
 - **Interop Unlock** grants additional permissions inside the phone OS. Interop Tools is commonly used to inspect the registry and perform supported on-device operations. WPI provides offline partition access separately. [Interop Tools project](https://github.com/InteropTools/InteropTools)
 - This guide uses **D:** for mounted MainOS. **D:\Data** points to the phone's Data volume. Use **Get-Volume** to verify the label and drive letter. Paths on a normally booted phone generally start with **C:**.
 - To copy protected directories to the PC, use an administrator session and **robocopy /B**. If a write is still denied, the reference setup used a TrustedInstaller session through PowerRun. Elevate only for the files you have identified, preserve their permissions, and avoid recursively taking ownership of Windows or WindowsApps. [PowerRun](https://www.sordum.org/9416/powerrun-v1-9-run-with-highest-privileges/)
-- **Sections 1–4 are optional.** Boot normally and verify each group of changes before continuing. For the next database edit, take a fresh copy so an older snapshot does not overwrite a newer tile layout.
+- **Sections 1–5 are optional.** Back up the original files and relevant databases before each group of changes. For the next database edit, take a fresh copy so an older snapshot does not overwrite a newer tile layout.
 
 ### Backup and rollback
 
@@ -31,41 +34,21 @@ The [manual guide](docs/manual.en.md) covers drive identification, backups, sing
 | AppX registration database | Relevant databases with matching WAL and SHM files under **D:\Data\ProgramData\Microsoft\Windows\AppRepository** | Restore the complete set from the same point in time offline, and verify the target app's files and data |
 | Start screen | The entire **D:\Data\Users\DefApps\AppData\Local\TileDataLayer\Database** directory | Restore the original directory offline with its ESE logs, checkpoints, and permissions |
 
-SQLite WAL files can contain committed writes. Keep the entire TileDataLayer directory and its database companion files together. Copy and verify the files before editing a working copy. [SQLite WAL documentation](https://sqlite.org/wal.html)
+SQLite WAL files can contain committed writes. Keep the entire TileDataLayer directory and its database companion files together. Back up the files before editing a working copy. [SQLite WAL documentation](https://sqlite.org/wal.html)
 
-## 1. Remove broken or unused apps (optional)
+## 1. Replace interface symbols with Fluent glyphs (optional)
 
-### Uninstall apps
+**D:\Windows\Fonts\segmdl2.ttf** is Segoe MDL2 Assets. The replacement uses Windows 11 Segoe Fluent Icons with adjusted internal names. Renaming the file alone leaves its internal font family unchanged. [Microsoft Segoe Fluent Icons documentation](https://learn.microsoft.com/en-us/windows/apps/design/iconography/segoe-fluent-icons-font) Download the original font from [Microsoft's official Segoe Fluent Icons ZIP](https://aka.ms/SegoeFluentIcons). The standalone download can lag behind the Windows 11 version.
 
-Preinstalled apps vary by model, sales region, and ROM. Decide what to remove based on how you use the apps on your device and what depends on them.
+Back up the original TTF offline, replace it with the candidate under the same filename. Action Center, Settings, system buttons, and app command bars show Fluent glyphs wherever they use this font. Only status bar symbols that call it will change. Components with independent resources may look the same. Restore the original TTF if needed.
 
-1. Identify the target by full package name, AUMID, and installation location. Distinguish the main package from resource packages and shared dependencies. Try the system uninstall option or an on-device package management tool first. If uninstall is blocked, check the deployment logs before deciding whether offline work is needed. [Microsoft AppX error codes](https://learn.microsoft.com/en-us/windows/win32/appxpkg/troubleshooting)
-2. If forced removal is necessary, back up the app files, app data, registration database, and tile database. Handle the target's installation directory, package registration, and Start references together in one offline operation. Before writing back, verify the target identifiers in both databases and check for leftover list references.
-3. In a copy of **vedatamodel.edb**, match **Tile.APPREF** and **TILEHASH** to **TileView.TILESINVIEWEX**. Remove the relevant references and update their counts before handling unreferenced target records. Use an ESE interface to write to the copy, read it back to confirm the changes, and run **esentutl /g**. After booting, verify the app is absent from the registration database and All apps, and that other apps, tiles, and groups work as before.
+## 2. Replace Emoji artwork with Fluent Emoji (optional)
 
-Most apps can be reinstalled after forced removal if a compatible package, dependencies, and authorization are available. Reinstalling through a store or sideloading as a regular app usually leaves it removable through the system's uninstall option. Flashing or provisioning it as a preinstalled app can restore the original uninstall restrictions.
+**D:\Windows\Fonts\seguiemj.ttf** is Segoe UI Emoji. The reference device had **1.15**, and the replacement uses the early flat **1.35**. Both use **COLRv0/CPALv0**. Do not assume the full colors and gradients of newer COLRv1 fonts work on Mobile 1709. [Microsoft DirectWrite color fonts](https://learn.microsoft.com/en-us/windows/win32/directwrite/color-fonts) Download [seguiemj-1.35-flat.ttf](https://github.com/popemkt/segoe-ui-emoji/blob/main/seguiemj-1.35-flat.ttf) from the community repository.
 
-Take special care with **Gadgets**. Removing it can affect local use of some discontinued Nokia accessories whose online services are no longer available. Keep Gadgets if you still use them. This project does not include a replacement icon for it. You can try reinstalling it after removal. Microsoft still lists it, but download and installation depend on the device and Store service. [Gadgets on Microsoft Store](https://apps.microsoft.com/detail/9wzdncrfj3df)
+Use the same backup and replacement procedure as in section 1. This changes Emoji artwork. It does not add keyboard keys or extend OS support for new sequences. The candidate may contain additional code points, but display depends on the app and OS. Version 1.35 also lacks 13 code points present in the original. [Microsoft font redistribution FAQ](https://learn.microsoft.com/en-us/typography/fonts/font-faq)
 
-### Hide Storage
-
-Keep Storage's app registration, **ms-settings-storagesense** protocol, and system DLLs. On the reference phone, only the tile reference in the All apps view was removed, and the tile's **VIEWREFCOUNT** was reduced by one. Identify the correct reference using your phone's APPREF and view contents. Do not reuse another device's GUID.
-
-After booting, verify that Storage is absent from All apps and still opens via **Settings → System → Storage**. You can press and hold Storage in Settings to pin it to Start. This component was inherited from Windows Phone 8.1 and integrated into Windows 10 Mobile's UWP Settings app. It can open without a page transition from Settings, as can similar legacy components. The entry may return if the Shell rebuilds the view. To recover an affected layout, restore the entire original tile database directory offline.
-
-## 2. Replace interface symbols with Fluent glyphs (optional)
-
-**D:\Windows\Fonts\segmdl2.ttf** is Segoe MDL2 Assets. The tested candidate was made from Windows 11 Segoe Fluent Icons with adjusted internal names. It covered all **1,433 private-use code points** in the phone's original font. Renaming the file alone leaves its internal font family unchanged. [Microsoft Segoe Fluent Icons documentation](https://learn.microsoft.com/en-us/windows/apps/design/iconography/segoe-fluent-icons-font) Download the original font from [Microsoft's official Segoe Fluent Icons ZIP](https://aka.ms/SegoeFluentIcons). The standalone download can lag behind the Windows 11 version.
-
-Compare internal names, cmap, and glyph coverage. Back up the original TTF offline, replace it with the candidate under the same filename, and check the file contents and permissions. Action Center, Settings, system buttons, and app command bars show Fluent glyphs wherever they use this font. Only status bar symbols that call it will change. Components with independent resources may look the same. Restore the original TTF if needed.
-
-## 3. Replace Emoji artwork with Fluent Emoji (optional)
-
-**D:\Windows\Fonts\seguiemj.ttf** is Segoe UI Emoji. The reference device had **1.15**, and the tested candidate was the early flat **1.35**. Both use **COLRv0/CPALv0**. Inspect the actual color tables. Do not assume the full colors and gradients of newer COLRv1 fonts work on Mobile 1709. [Microsoft DirectWrite color fonts](https://learn.microsoft.com/en-us/windows/win32/directwrite/color-fonts) The tested file matches [seguiemj-1.35-flat.ttf](https://github.com/popemkt/segoe-ui-emoji/blob/main/seguiemj-1.35-flat.ttf) in the community repository.
-
-Use the same backup and replacement procedure as in section 2. This changes Emoji artwork. It does not add keyboard keys or extend OS support for new sequences. The candidate may contain additional code points, but display depends on the app and OS. The tested 1.35 also lacks 13 code points present in the original. [Microsoft font redistribution FAQ](https://learn.microsoft.com/en-us/typography/fonts/font-faq)
-
-## 4. Replace system and Microsoft app icons (optional)
+## 3. Replace system and Microsoft app icons (optional)
 
 ### Prepare the Store and update apps
 
@@ -73,50 +56,78 @@ If the built-in **Microsoft Store** cannot update, or updates to a build that re
 
 Once the compatible Store is installed, you can try updating some installed UWP apps or downloading apps that still provide a Mobile-compatible UWP package. Availability depends on the app and device. **Do not update the Microsoft Store app itself**, as it may switch back to an unusable WebView build. If the queue includes updates for the Store and other apps, cancel the Store update and handle the other apps separately.
 
-### App list and static tiles
+### Replace an app's icons
 
-1. **Update the apps you want to customize to the latest versions compatible with the device.** Keep the working non-WebView Microsoft Store build as described above. App updates, reinstallation, and repair can bring back the original artwork. Use the **InstalledLocation** in the registration database. The following command queries a PC copy.
+[Icon comparison](docs/package-logo-comparison.md)
 
-   > python tools/list_apps.py work/AppRepository/StateRepository-Machine.srd --contains BingNews
+1. Locate the app by its full package name, version, and **InstalledLocation**. Back up every PNG you plan to overwrite, preserving relative paths. Back up the relevant manifest and tile database if you are also changing background colors.
+2. Find the resources for each surface. Cover each surface used by the installed app.
 
-2. Check **VisualElements** and **DefaultTile** in the manifest, then locate the actual **scale-*** and **targetsize-*** variants, resource packages, and dedicated subdirectories. For the indexed app versions, use the supplied PNGs directly. Preserve canvas dimensions, filename, and directory structure. All apps and small, medium, and wide tiles can each use a different image.
-3. Match the local PNGs to the current package name and version. Back up each target and record its hash before overwriting it. Read the files back to verify the hashes. Boot normally, check the tile sizes, and launch the app. Replacing an icon adds no app features. Keep splash screens, notification badges, and high-contrast variants out of the standard icon replacement.
-4. Cortana has a separate **custom-Cortana** resource path. Keep its stock art to preserve the original dynamic tile behavior. Use the registration and package resources to determine the actual scale variant on your phone. [Microsoft UWP resource management](https://learn.microsoft.com/en-us/windows/uwp/app-resources/resource-management-system)
+   | Resource | Where it appears and what to check |
+   | --- | --- |
+   | Package logo | Check **Properties → Logo**. Settings → Apps → Apps & features and management tools may also display an entry's small icon. |
+   | Small app icons and tiles | Check **VisualElements** and **DefaultTile** for each application entry. The app list, Start tile sizes, and some management tools can use different images. Keep the artwork specific to each entry in a shared package. |
+   | Splash logo | Check **SplashScreen**, **resources.pri**, and separate resource packages. Generate each variant on its original transparent canvas. |
+   | Monochrome notification badge | Check **LockScreen/BadgeLogo**, resource aliases, contrast variants, and hard links shared with app-list icons. Use monochrome artwork for badges and distinct colored artwork for app icons. |
 
-### Remove app-defined tile background colors
+3. Use the indexed PNG for the exact package version and relative path. When making your own replacements, downscale from high-resolution artwork for each target size. Preserve each filename, canvas size, and location, including `scale-*` and `targetsize-*` variants and split packages. App updates or reinstalls can restore the original images.
 
-Word, Excel, PowerPoint, and OneNote keep their stock icons. Their gray backgrounds come from **#404040**, and MSN News uses **#EB0000**. Set the required **VisualElements.BackgroundColor** attribute in the manifest to **transparent**. Keep **SplashScreen.BackgroundColor** as it is. Editing a signed manifest can affect later updates or re-registration. [Microsoft VisualElements manifest schema](https://learn.microsoft.com/uwp/schemas/appxpackage/uapmanifestschema/element-uap-visualelements)
+Check hard links before replacing files. Shared generic logos retain their original links. Where a badge shares a file with a colored app icon, back up the complete group and separate only the required paths, as described in the [manual guide](docs/manual.en.md). The [shared Fluent artwork](assets/shared-icons/) is available for compatible shared groups.
 
-Update the **Shell's tile background records** for existing Start tiles and All apps entries.
+Storage uses six DLL images covering on/off states for All apps, small tiles, and medium tiles. Match the device's resolution-specific UIXMobileAssets DLL and back it up before editing its resources. The project supplies PNG assets, with additional optional resources in **assets/optional-icons/**. Adapt the installed DLL locally using the procedure in the manual guide.
 
-1. Back up the current TileDataLayer database directory in full. In the **Tile** table of a **vedatamodel.edb** copy, find the target by AUMID and a transparent reference tile on the same device, such as the main Edge app.
-2. Compare the background property in **VISUALPROPS**. On the reference device, its ID is **0x000F003A**. The block contains a little-endian length, property ID, UTF-16LE content, and other fields. Replace the old color property with the complete **transparent** block from the reference, including its length. Preserve other properties and TileView.
-3. Use an ESE interface to edit the copy and read it back to confirm only the intended background field changed. Run **esentutl /g** and confirm the database closed cleanly and needs no log replay. Before a trial, rename the original directory on the phone to keep it for rollback. Use the candidate with its matching files and keep the original logs with the original database.
-4. Start with one app. Check All apps, Start, and whether the app launches. Once the background takes effect, repeat for the remaining apps. If a later update restores the color, recheck both records.
+### System rendering and legacy apps
 
-### Why dynamic tiles stay monochrome
+Phone is a system component and retains its stock app icons, tiles, and notification badge. Special system templates render some dynamic Phone and Messaging tile states, so PNG replacement cannot control every state. Messaging uses the adapted static Fluent artwork while retaining system-rendered dynamic states.
 
-Phone and **Messaging** showed the replacement silhouettes in white during dynamic updates. Messaging uses the **IconWithBadge** notification template. The XML does not specify white, and the observed behavior points to the template or Shell applying a single color during rendering. The app list and the static art briefly shown while resizing a tile can use different resource paths. Standard image templates can display color. This guide preserves the existing Phone and Messaging notification templates, which handle SIM entries, unread counts, and missed calls. [Microsoft special tile templates](https://learn.microsoft.com/en-us/windows/uwp/launch-resume/special-tile-templates-catalog)
+Transfer my Data retains its original icons and splash background. Its Windows Phone Silverlight legacy entry uses WM Iconic tiles, which render colored artwork as a monochrome mask. Repinned tiles continued to use those legacy resources after the Appx images were replaced. Color rendering would require changing the template and registration behavior, so the final scheme retains the original implementation.
 
-Messaging uses a **complete white speech bubble, transparent cutouts of the original emoticons, and white SIM 1/2 numbers**, with shadows removed. Phone keeps the stock system icon and is outside this project's replacement set.
+## 4. Remove tile, app-list, and splash background declarations (optional)
 
-## Local resources and read-only verification
+Background adjustments are independent of uninstalling apps, hiding apps, and replacing icons. Back up the relevant manifests and databases before changing backgrounds.
+
+Remove app-defined tile backgrounds where they clash with colored Fluent icons. Let Windows choose the splash background for a consistent appearance. Update the relevant manifest, application registration, and pinned tile record together. Edge's Apps & features background also requires its ContentProcess and BCHost entries. Xbox Console Companion uses the selected black tile and splash backgrounds. See the [manual guide](docs/manual.en.md) for the procedure.
+
+## 5. Remove broken or unused apps (optional)
+
+Many Windows 10 Mobile apps have partially or completely stopped working. Replacing their icons changes their appearance and cannot restore any lost functionality.
+
+### Uninstall apps (optional)
+
+Preinstalled apps vary by model, sales region, and ROM. Decide what to remove based on how you use the apps on your device and what depends on them.
+
+1. Identify the target by full package name, AUMID, and installation location. Distinguish the main package from resource packages and shared dependencies. Try the system uninstall option or an on-device package management tool first. If uninstall is blocked, check the deployment logs before deciding whether offline work is needed. [Microsoft AppX error codes](https://learn.microsoft.com/en-us/windows/win32/appxpkg/troubleshooting)
+2. If forced removal is necessary, back up the app files, app data, registration database, and tile database. Handle the target's installation directory, package registration, and Start references together in one offline operation.
+3. In a copy of **vedatamodel.edb**, match **Tile.APPREF** and **TILEHASH** to **TileView.TILESINVIEWEX**. Remove the relevant references and update their counts before handling unreferenced target records. Use an ESE interface to edit the copy and keep the original database and companion files for rollback.
+
+Most apps can be reinstalled after forced removal if a compatible package, dependencies, and authorization are available. Reinstalling through a store or sideloading as a regular app usually leaves it removable through the system's uninstall option. Flashing or provisioning it as a preinstalled app can restore the original uninstall restrictions.
+
+Take special care with **Gadgets**. Removing it can affect local use of some discontinued Nokia accessories whose online services are no longer available. Keep Gadgets if you still use them. You can try reinstalling it after removal. Microsoft still lists it, but download and installation depend on the device and Store service. [Gadgets on Microsoft Store](https://apps.microsoft.com/detail/9wzdncrfj3df)
+
+### Hide apps (optional)
+
+Back up the entire tile database directory. In an ESE working copy, find the target tile by AUMID or actual APPREF and identify the All apps TileView. Remove the target reference from that view, then update its count and the tile's VIEWREFCOUNT. Preserve app registration, files, protocols, and references in other views.
+
+A hidden app can still open through its retained Settings entry, protocol, or other entry point. Pinning it again depends on the entry points the app provides.
+
+## Resources
 
 | Path | Purpose |
 |---|---|
-| assets/icon-index.json | Target relative paths and SHA-256 hashes for 565 PNGs |
-| assets/icons/ | PNGs organized by target package and directory |
-| assets/local/fonts/ | Optional location for font candidates you supply |
-| tools/check_assets.py | Check PNGs against the resource index on the PC |
-| tools/list_apps.py | List package and icon details from a read-only PC copy of the registration database |
+| assets/icon-index.json | Destination paths and SHA-256 hashes for the primary PNG collection |
+| assets/icons/ | PNGs organized by destination package and folder |
+| assets/optional-icons/, assets/shared-icons/ | Optional icons and shared generic artwork |
+| assets/optional-badges/ | Monochrome notification badges and their separate index |
+| docs/package-logo-comparison.md | Start tiles, All apps, Apps & features, and notification badges |
+| assets/local/fonts/ | Storage for your own fonts |
+| tools/check_assets.py | Check local PNGs against the asset index |
+| tools/list_apps.py | Read package and icon information from a local copy of the registration database |
 
-The icon set covers Edge, Weather, MSN News, Podcasts, Messaging, People, Photos, File Explorer, Settings, Alarms & Clock, Calculator, Camera, Voice Recorder, Microsoft Store, Groove Music, Movies & TV, Continuum, Mail, and Calendar. **The first local version was checked against the mounted phone in read-only mode.** All 565 PNGs and both fonts matched the phone's hashes. MSN News and the four Office apps had transparent tile backgrounds, Storage was hidden from All apps, and the 18 Phone resources matched the original backup. The verification made no writes to the phone.
-
-Ready-to-use PNGs are included in **assets/icons/**. Git ignores **assets/local/** and **work/**, where local fonts, source ICOs, and private device backups can be kept.
+Keep local fonts, source ICO files, and device backups in the Git-ignored **assets/local/** or **work/** directories.
 
 ## Sources and credits
 
 - Windows, Segoe fonts, and most system and application icons come from Microsoft. Check the terms for each asset before redistribution. [Microsoft font FAQ](https://learn.microsoft.com/en-us/typography/fonts/font-faq)
 - Most colored app icons were adapted from HaydenReeve's collection of Windows 11 ICOs and converted for Lumia. The collection documents provenance. Redistribution rights may vary by icon. [WindowsIcons](https://github.com/HaydenReeve/WindowsIcons)
-- A small number of assets were redrawn or composited locally.
+- Some icons were redrawn or composited locally. Some use or reference artwork from Fluent UI System Icons, which is available under the MIT license. [Microsoft Fluent UI System Icons](https://github.com/microsoft/fluentui-system-icons) · [MIT license](assets/licenses/fluentui-system-icons.txt)
 - WPI, Interop Tools, and PowerRun belong to their respective authors. Obtain them from their project pages or authors.

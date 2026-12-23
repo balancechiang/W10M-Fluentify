@@ -1,13 +1,11 @@
-"""Verify the exact-version PNGs in the local asset collection."""
+"""Verify indexed PNGs in each installable asset collection."""
 import hashlib
 import json
 from pathlib import Path
 
 
-def main():
-    assets = Path(__file__).resolve().parents[1] / "assets"
-    source = assets / "icons"
-    rows = json.loads((assets / "icon-index.json").read_text(encoding="utf-8"))
+def verify_collection(source, index):
+    rows = json.loads(index.read_text(encoding="utf-8"))
     paths = set()
     failures = []
     for row in rows:
@@ -24,9 +22,19 @@ def main():
             if not data.startswith(b"\x89PNG\r\n\x1a\n") or hashlib.sha256(data).hexdigest() != row["sha256"]:
                 failures.append(f"PNG or SHA-256 mismatch: {rel}")
         paths.add(rel.as_posix().lower())
+    actual = {path.relative_to(source).as_posix().lower() for path in source.rglob("*.png")}
+    failures.extend(f"Unindexed PNG: {path}" for path in sorted(actual - paths))
     if failures:
         raise SystemExit("\n".join(failures))
-    print(f"Verified {len(rows)} PNG files.")
+    print(f"Verified {len(rows)} PNG files in {source.name}.")
+
+
+def main():
+    assets = Path(__file__).resolve().parents[1] / "assets"
+    verify_collection(assets / "icons", assets / "icon-index.json")
+    for name in ("optional-icons", "optional-badges", "shared-icons"):
+        source = assets / name
+        verify_collection(source, source / "icon-index.json")
 
 
 if __name__ == "__main__":

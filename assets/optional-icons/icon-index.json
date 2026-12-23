@@ -1,0 +1,74 @@
+[
+  {
+    "path": "Data/PROGRAMS/WINDOWSAPPS/Microsoft.BingFinance_4.9.52.0_arm__8wekyb3d8bbwe/Assets/AppTiles/Money_LogoSmall.scale-200.png",
+    "sha256": "d9d98f15195dd768dd40b0839bd10c06be2677770a687a3df19b7990cec8f021"
+  },
+  {
+    "path": "Data/PROGRAMS/WINDOWSAPPS/Microsoft.Getstarted_3.11.4.0_arm__8wekyb3d8bbwe/Assets/GetStartedAppList.scale-100.png",
+    "sha256": "e939bd631caff1d1ac8260a2e3b3b1cf06589f911b76fecaf532806a1d36ba68"
+  },
+  {
+    "path": "Data/PROGRAMS/WINDOWSAPPS/microsoft.microsoftskydrive_17.17.3.0_arm__8wekyb3d8bbwe/Assets/Tiles/OneDriveAppList.scale-200.png",
+    "sha256": "043fa0c02b1e141da438e0e48a4c8f6d22b2a0ba9a8da37fa85f0dbe418df0c1"
+  },
+  {
+    "path": "Data/PROGRAMS/WINDOWSAPPS/Microsoft.MicrosoftWallet_1.1.15271.0_arm__8wekyb3d8bbwe/Assets/walletIcon_tiny.png",
+    "sha256": "c2f530ce75cde69957feabfbc43a0ff7f07d4a0fa257912ddcbbfcf3a29b50bb"
+  },
+  {
+    "path": "Data/PROGRAMS/WINDOWSAPPS/Microsoft.MicrosoftWallet_2.3.17311.0_arm__8wekyb3d8bbwe/Assets/WalletAppList.scale-200.png",
+    "sha256": "7244eaa1b78049b7d7be1d0cca0c1c4790788c78715a39b433cec775bb14560d"
+  },
+  {
+    "path": "Data/PROGRAMS/WINDOWSAPPS/Microsoft.NearbyNumbers_10.1505.21481.0_arm__8wekyb3d8bbwe/Assets/Square44x44Logo.scale-100.png",
+    "sha256": "9277af8ad8b854b9593bf30b904b72781ddfa6b7fcfe1e9766d35bfa7f32a24e"
+  },
+  {
+    "path": "Data/PROGRAMS/WINDOWSAPPS/Microsoft.Wallet_1.0.16328.0_arm__8wekyb3d8bbwe/images/WalletSquare44x44Logo.scale-200.png",
+    "sha256": "ca69227abbba3c620867660b0a16954fb34ce1ec7b24b7501c05351606f9b2de"
+  },
+  {
+    "path": "Data/PROGRAMS/WINDOWSAPPS/Microsoft.WindowsFeedbackHub_1.1612.10312.0_arm__8wekyb3d8bbwe/Assets/InsiderHubAppList.scale-200.png",
+    "sha256": "12312ba35104b0168ff9c997c97ab3cad4c39c8331d88ffd9344f39237329e4b"
+  },
+  {
+    "path": "Data/PROGRAMS/WINDOWSAPPS/Microsoft.WindowsMaps_5.1603.1830.0_arm__8wekyb3d8bbwe/Assets/AppTiles/MapsAppList.scale-200.png",
+    "sha256": "efe0906c0011b19934ff750622eeae30864c7a4d8696b33438ef2690c17cf783"
+  },
+  {
+    "path": "Data/PROGRAMS/WINDOWSAPPS/NokiaCorporation.DeviceHub_4.1.66.0_arm__6d0q6r3z979nw/Assets/SmallLogo.scale-240.png",
+    "sha256": "7ab4de0b542cd531e6e144c4e972ebe46818b6320b09990a0c6169f8fc385ba0"
+  },
+  {
+    "path": "Data/PROGRAMS/WINDOWSAPPS/NokiaCorporation.LumiaHelpTips_5.0.109.0_arm__6d0q6r3z979nw/Assets/SmallLogo.scale-100.png",
+    "sha256": "271e7a2e8a76da72144f34e0a5147e8ebda22bfa26b077f61d95529dc59b0b43"
+  },
+  {
+    "path": "Storage/allapp.storagesense.off.png",
+    "sha256": "205d1d18c6f39e11e13a346ac900194974d6d30a6a84d98cc06bf0446d0aa399"
+  },
+  {
+    "path": "Storage/allapp.storagesense.on.png",
+    "sha256": "9b5d0bedbef6d074c87ef642616f63e435c2a3996b791a78aac8f5612792798f"
+  },
+  {
+    "path": "Storage/start.tile.storagesense.off.png",
+    "sha256": "6b928f7a3302b897af6ca708d924bc681edafada7e78e4d78df2b8e70bc532c1"
+  },
+  {
+    "path": "Storage/start.tile.storagesense.off.small.png",
+    "sha256": "6dc635899638bb05f71f88578caa1f3a0c4cfdab651a0afd77b177a98c1035c0"
+  },
+  {
+    "path": "Storage/start.tile.storagesense.on.png",
+    "sha256": "53d76ab5d1230707c717bc7ae43384743f02d6989279f92bc538a7a9ff455bb8"
+  },
+  {
+    "path": "Storage/start.tile.storagesense.on.small.png",
+    "sha256": "757cdd985eeba859ed351aff86aa9155bc8a4a32c2c03f1f85ca686ea1aa3f3c"
+  },
+  {
+    "path": "Windows/SystemApps/ContactSupport_cw5n1h2txyewy/Assets/TinyTile.scale-200.png",
+    "sha256": "9392c92356eda6b7307a8e7163ed75bfbe3695035bccb7b8d120b5ca706e40d0"
+  }
+]
