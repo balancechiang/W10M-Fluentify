@@ -4432,6 +4432,10 @@
     "sha256": "53074006eb03ece5dd6c5bca163b296846f94ce8b785edea777c28586ca8afd7"
   },
   {
+    "path": "Data/Programs/WindowsApps/microsoft.windowsmaps_5.1808.2912.0_arm__8wekyb3d8bbwe/Assets/apptiles/contrast-black/MapsSplashScreen.scale-200.png",
+    "sha256": "cf3292ecb28502817d4f8788c5eb6a5a77558315c09b94d4f2efa3a501561943"
+  },
+  {
     "path": "Data/Programs/WindowsApps/microsoft.windowsmaps_5.1808.2912.0_arm__8wekyb3d8bbwe/Assets/apptiles/contrast-black/mapswidetile.scale-200.png",
     "sha256": "e249b37f636c0a6f1c6b46594381726c2f38743e0bd3f91cea6a5c5701888a00"
   },
@@ -4562,6 +4566,10 @@
   {
     "path": "Data/Programs/WindowsApps/microsoft.windowsmaps_5.1808.2912.0_arm__8wekyb3d8bbwe/Assets/apptiles/contrast-white/mapssmalltile.scale-200.png",
     "sha256": "53074006eb03ece5dd6c5bca163b296846f94ce8b785edea777c28586ca8afd7"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/microsoft.windowsmaps_5.1808.2912.0_arm__8wekyb3d8bbwe/Assets/apptiles/contrast-white/MapsSplashScreen.scale-200.png",
+    "sha256": "cf3292ecb28502817d4f8788c5eb6a5a77558315c09b94d4f2efa3a501561943"
   },
   {
     "path": "Data/Programs/WindowsApps/microsoft.windowsmaps_5.1808.2912.0_arm__8wekyb3d8bbwe/Assets/apptiles/contrast-white/mapswidetile.scale-200.png",
@@ -5742,6 +5750,10 @@
   {
     "path": "Data/Programs/WindowsApps/NokiaCorporation.FieldTest_1.0.11.2_arm__6d0q6r3z979nw/Assets/SmallLogo.scale-240.png",
     "sha256": "bb147618782749a579365f54c05a46a74c0374856ebf00dad9147a244151f084"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/NokiaCorporation.FieldTest_1.0.11.2_arm__6d0q6r3z979nw/Assets/SplashScreen.scale-240.png",
+    "sha256": "36fdd012a13790de614e03c9b4e4d1f0f3501b94b3292410422f6c03a587ba0a"
   },
   {
     "path": "Data/Programs/WindowsApps/NokiaCorporation.FieldTest_1.0.11.2_arm__6d0q6r3z979nw/Assets/Square71x71Logo.scale-240.png",

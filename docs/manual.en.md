@@ -108,6 +108,17 @@ These corrections were written, read back, and confirmed after reboot.
 
 Calendar and Weather increased from about 75% to about 96% of the canvas along the longest visible edge, using Phone, MessagingLite, and Outlook Mail as size references while retaining a small margin. Each variant keeps its original canvas and monochrome color, rendered down from SVG or high-resolution artwork. The Phone, MessagingLite, and Mail reference files retain their contents. Microsoft Store had been omitted from the earlier write lists and is now included.
 
+### Maps and Field Test splash corrections
+
+Both corrections were written, read back, and confirmed after reboot.
+
+| App | Actual resource | Correction |
+| --- | --- | --- |
+| Maps 5.1808.2912.0 | `Assets/AppTiles/contrast-black/MapsSplashScreen.scale-200.png` and `contrast-white/MapsSplashScreen.scale-200.png` | The PRI references only these two 200% images, with no normal variant. Both use colored Fluent artwork on the original 1240 × 600 canvas, retaining the original artwork height and center. |
+| Field Test 1.0.11.2 | `Assets/SplashScreen.scale-240.png` | Replaced the solid green image with a transparent canvas and the purple Fluent flask. The 1152 × 1920 canvas is retained. The visible artwork height is 230 px, approximately 96 logical pixels at 240%, matching the scale of Calculator, Alarms & Clock, and File Explorer splash artwork. |
+
+The Maps manifest already declared a transparent splash background, but the registration still retained a white value. Match its full AUMID and change **Application.SplashScreenBackgroundColor** from **16777215** to **0** alongside the image replacement. Back up the PNGs, registration database, and matching WAL/SHM files before writing, and restore the same batch together when rolling back. Both corrections preserve the existing app-list icons, tiles, and PRI files.
+
 ### Storage state artwork
 
 Back up the resolution-specific DLL used by the device. The Lumia 950 XL reference file is **Windows/System32/UIXMobileAssets1440x2560.dll**. Locate the six PNG resources in a local working copy, replace them by name, and preserve resource types, languages, and all other content. Use distinct artwork for the on/off states.
