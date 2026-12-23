@@ -119,6 +119,22 @@ Both corrections were written, read back, and confirmed after reboot.
 
 The Maps manifest already declared a transparent splash background, but the registration still retained a white value. Match its full AUMID and change **Application.SplashScreenBackgroundColor** from **16777215** to **0** alongside the image replacement. Back up the PNGs, registration database, and matching WAL/SHM files before writing, and restore the same batch together when rolling back. Both corrections preserve the existing app-list icons, tiles, and PRI files.
 
+### Verified startup sizing and theme variants
+
+The final resources include the confirmed OneDrive, Tips, Lumia Highlights, and Get Help startup replacements, followed by 59 startup PNG corrections across 54 file groups. After reboot, the device owner confirmed the startup artwork sizes and both light and dark theme appearances.
+
+OneDrive is larger, Calculator slightly larger, and Podcasts smaller. Startup contrast-black/contrast-white variants now use the corresponding colored Fluent artwork for Money, Microsoft News, Weather, Edge, Alarms & Clock, Calculator, Outlook Mail and Calendar, Voice Recorder, Microsoft Store, and Xbox Console Companion. Tips and Voice Recorder also require their registered scale resource packages. Select exact paths from the asset index.
+
+Word, Excel, PowerPoint, OneNote, Microsoft Solitaire Collection, Paint 3D, the unmodified legacy Microsoft.Wallet_1.0.16328.0 package, and transparent startup resources retain their existing artwork. The newer Microsoft.MicrosoftWallet_2.3.17311.0 entry already uses the confirmed colored Microsoft Wallet logo. Continuum retains its nonstandard square startup canvas. Existing background settings remain unchanged.
+
+Before writing, back up every member of each actual hard-link group. Startup aliases sharing app-list, tile, or notification resources must be separated only where their required artwork differs, retaining the other aliases and original permissions. This verified startup batch backed up 62 paths and checked 231 protected files; the single-color notification badges remain intact. Read back image hashes and verify link groups. Restore batches in reverse order when rolling back.
+
+### File Explorer in-app folder artwork
+
+The six files under **Windows/SystemApps/Microsoft.Windows.FileExplorer_cw5n1h2txyewy/Assets/** are **Folder_Large.scale-100.png**, **Folder_Large.scale-200.png**, **Folder_Large.scale-400.png**, and the matching three **Folder_Small** variants. They use the supplied Fluent folder artwork, preserving the original transparent canvases and centering the aspect-correct image within the stock bounds.
+
+The ICO source is 256 × 256, with a visible 224 × 176 image. The Large 400% candidate keeps that native resolution instead of upscaling, so it has additional padding on its 384 × 384 canvas. The other five variants fit at native resolution or smaller. All six device paths were independent files. Back up each original, write the matching indexed PNG, and verify hashes and links. The six replacements and 27 unchanged app files were checked; the owner confirmed the folder display after reboot. This change leaves File Explorer's app icon, tiles, startup image, executable, font, and PRI unchanged.
+
 ### Storage state artwork
 
 Back up the resolution-specific DLL used by the device. The Lumia 950 XL reference file is **Windows/System32/UIXMobileAssets1440x2560.dll**. Locate the six PNG resources in a local working copy, replace them by name, and preserve resource types, languages, and all other content. Use distinct artwork for the on/off states.
