@@ -64,6 +64,8 @@ Set `$relative` to `Windows\Fonts\segmdl2.ttf` and `$replacement` to the full pa
 
 Set `$relative` to `Windows\Fonts\seguiemj.ttf` and `$replacement` to the full path of your Segoe UI Emoji 1.35 flat TTF. Use the same single-file backup and replacement procedure as in step 1.
 
+The [included repaired font](../assets/fonts/seguiemj-1.35-flat-ninjacat-fixed.ttf) fixes the ninja-cat emoji.
+
 ## 3. Replace system and Microsoft app icons
 
 The [icon comparison](package-logo-comparison.md) covers Start tiles, All apps, Apps & features, and monochrome notification badges. Preview canvases and padding are standardized. Use the original-sized PNGs from the resource folders for installation.

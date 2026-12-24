@@ -48,6 +48,8 @@ Back up the original TTF offline, replace it with the candidate under the same f
 
 Use the same backup and replacement procedure as in section 1. This changes Emoji artwork. It does not add keyboard keys or extend OS support for new sequences. The candidate may contain additional code points, but display depends on the app and OS. Version 1.35 also lacks 13 code points present in the original. [Microsoft font redistribution FAQ](https://learn.microsoft.com/en-us/typography/fonts/font-faq)
 
+The [included repaired font](assets/fonts/seguiemj-1.35-flat-ninjacat-fixed.ttf) fixes the ninja-cat emoji.
+
 ## 3. Replace system and Microsoft app icons (optional)
 
 ### Prepare the Store and update apps

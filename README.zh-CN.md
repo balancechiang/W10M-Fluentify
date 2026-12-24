@@ -48,6 +48,8 @@ SQLite 的 WAL 可能含有已提交的写入。保留完整的 TileDataLayer �
 
 备份和替换方式同第 1 步。本项目只以**替换外观**为目标。换字体不会给系统键盘增加 Emoji 按键，也不会升级系统对新组合序列的支持。候选本身可能有新增码位，能否显示取决于应用和系统。1.35 缺少原版的 13 个码位。 [微软字体再分发说明](https://learn.microsoft.com/en-us/typography/fonts/font-faq)
 
+仓库内的[修复版字体](assets/fonts/seguiemj-1.35-flat-ninjacat-fixed.ttf)已修复忍者猫 Emoji。
+
 ## 3. 替换系统和微软应用图标（可选）
 
 ### 先处理商店与应用更新
