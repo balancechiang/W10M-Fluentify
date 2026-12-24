@@ -1,0 +1,413 @@
+{
+  "schema_version": 1,
+  "status": "reboot_verified_on_reference_device",
+  "reference_system": "Lumia 950 XL / Windows 10 Mobile 1709 / 10.0.15254.603",
+  "asset_indexes": {
+    "icons": "icon-index.json",
+    "optional-icons": "optional-icons/icon-index.json",
+    "optional-badges": "optional-badges/icon-index.json",
+    "legacy-logos": "shared-icons/icon-index.json"
+  },
+  "independent_file_names": [
+    {
+      "path": "Data/Programs/WindowsApps/906BEEDA-B7E6-4DDC-BA8D-AD5031223EF9_1.0.13169.318_arm__8wekyb3d8bbwe/Assets/Logo.png",
+      "sha256": "d9560ff180c200fbb0a8a5feb47eef2b2b84aa8ce106383295854baf137969fe",
+      "operation": "detach this path from its original hardlink group before writing; preserve other aliases and permissions"
+    },
+    {
+      "path": "Data/Programs/WindowsApps/906BEEDA-B7E6-4DDC-BA8D-AD5031223EF9_1.0.13169.318_arm__8wekyb3d8bbwe/Assets/SmallLogo.png",
+      "sha256": "969df373b8420edc0ac800356a8254c523badf26c6f1fb8ac944374a29fae558",
+      "operation": "detach this path from its original hardlink group before writing; preserve other aliases and permissions"
+    },
+    {
+      "path": "Data/Programs/WindowsApps/906BEEDA-B7E6-4DDC-BA8D-AD5031223EF9_1.0.13169.318_arm__8wekyb3d8bbwe/Assets/StoreLogo.png",
+      "sha256": "7f835e5b56538dfa057b95c879b9b4271ab71dacb5db34e4ce5b490b13881247",
+      "operation": "detach this path from its original hardlink group before writing; preserve other aliases and permissions"
+    },
+    {
+      "path": "Data/Programs/WindowsApps/Microsoft.PrintDialog_1.0.13169.318_arm__8wekyb3d8bbwe/Assets/Logo.png",
+      "sha256": "1ece2fc42203f02b39b7d7e190cfea67f9cfc0cab3557f219f327d33fa4575bf",
+      "operation": "detach this path from its original hardlink group before writing; preserve other aliases and permissions"
+    },
+    {
+      "path": "Data/Programs/WindowsApps/Microsoft.PrintDialog_1.0.13169.318_arm__8wekyb3d8bbwe/Assets/SmallLogo.png",
+      "sha256": "498daee8ec9ff71a7f1780393d5f68ea2308b2b7e18227ee6c3f71f723d664e1",
+      "operation": "detach this path from its original hardlink group before writing; preserve other aliases and permissions"
+    },
+    {
+      "path": "Data/Programs/WindowsApps/Microsoft.PrintDialog_1.0.13169.318_arm__8wekyb3d8bbwe/Assets/StoreLogo.png",
+      "sha256": "0e69c26e7a31046a2114d374048b70d969ba7e3bbb97151df47318513cf6dee2",
+      "operation": "detach this path from its original hardlink group before writing; preserve other aliases and permissions"
+    }
+  ],
+  "preserve_components": [
+    "Phone stock artwork",
+    "Transfer my Data stock artwork and WM Iconic implementation",
+    "RingtoneApp existing bell and retained logo bytes",
+    "Messaging private font/XBF",
+    "File Explorer internal file-type thumbnails"
+  ],
+  "xbox": {
+    "aumid": "Microsoft.XboxApp_8wekyb3d8bbwe!Microsoft.XboxApp",
+    "package": "Microsoft.XboxApp_48.54.25001.0_arm__8wekyb3d8bbwe",
+    "artwork": "source-artwork/xbox-white.svg",
+    "color": "#107C10",
+    "argb_signed": -15696880,
+    "small_tile": "Assets/GamesXboxHubSmallTile.png",
+    "app_fields": {
+      "Square71x71Logo": "Assets\\GamesXboxHubSmallTile.png",
+      "BackgroundColor": -15696880,
+      "SplashScreenBackgroundColor": -15696880
+    },
+    "mrt_field": {
+      "Square71x71LogoReference": "@{Microsoft.XboxApp_48.54.25001.0_arm__8wekyb3d8bbwe?ms-resource://Microsoft.XboxApp/Files/Assets/GamesXboxHubSmallTile.png}"
+    },
+    "tile_visual_properties": {
+      "0x000F003A": "#107C10",
+      "0x010F0001": "@{Microsoft.XboxApp_48.54.25001.0_arm__8wekyb3d8bbwe?ms-resource://Microsoft.XboxApp/Files/Assets/GamesXboxHubSmallTile.png}"
+    }
+  },
+  "resource_scale_union": [
+    100,
+    200,
+    240,
+    300,
+    400
+  ],
+  "pri_preparation": "Rebuild from a fresh installed PRI and the matching added PNGs. Retain original keys, candidates, qualifiers, priorities, strings and embedded data. Do not replace with another device PRI.",
+  "pinned_tile_repairs": [
+    {
+      "aumid": "Microsoft.XboxApp_8wekyb3d8bbwe!Microsoft.XboxApp",
+      "cached_property_paths": {
+        "0x010F0001": "Assets/GamesXboxHubSmallTile.scale-200.png",
+        "0x020F0001": "Assets/GamesXboxHubMedTile.scale-200.png",
+        "0x030F0001": "Assets/GamesXboxHubWideTile.scale-200.png",
+        "0x040F0001": "Assets/GamesXboxHubAppList.scale-200.png"
+      }
+    },
+    {
+      "aumid": "Microsoft.MicrosoftSolitaireCollection_8wekyb3d8bbwe!App",
+      "cached_property_paths": {
+        "0x010F0001": "Win10/MicrosoftSolitaireSmallTile.scale-200.png",
+        "0x020F0001": "Win10/MicrosoftSolitaireMedTile.scale-200.png",
+        "0x030F0001": "Win10/MicrosoftSolitaireWideTile.scale-200.png",
+        "0x040F0001": "Win10/MicrosoftSolitaireAppList.scale-200.png"
+      }
+    }
+  ],
+  "tile_record_policy": "Locate by AUMID/APPREF in the user fresh ESE snapshot, not a saved TILEHASH. Edit only the matching property blocks, preserve unknown blocks, names, badge references, rows, views and layout. 200% matches this reference phone; compare normal apps on other phones.",
+  "notification_badges": "The final indexed badges are verified. Do not touch Xbox/Solitaire badge resources while applying the density/cache repair.",
+  "quality_limit": "Solitaire native ICO is 256 px; 300/400% large-tile and splash variants may exceed native detail. Xbox renders from SVG.",
+  "rollback": "Keep original bytes, permissions, hardlink groups, StateRepository with its WAL/SHM and the whole TileDataLayer set. Archive only active companion logs from the same batch; preserve earlier rollback aliases. Restore the complete matching sets.",
+  "device_result": {
+    "high_contrast_icons": "verified",
+    "MessagingLite_specks": "corrected",
+    "independent_MiracastView_PrintDialog": "verified",
+    "Xbox_and_Solitaire_clarity": "verified after correcting persisted scale-100 cache paths to scale-200",
+    "Xbox_small_tile": "centered and verified",
+    "badges": "unchanged by density/cache repair"
+  },
+  "preparation_tool": "tools/prepare_scale_resources.py",
+  "reference_application_appearance": [
+    {
+      "package": "42EB8343-F0BF-4208-BCC6-52F5E308E81B_1.0.13169.318_arm__8wekyb3d8bbwe",
+      "aumid": "42EB8343-F0BF-4208-BCC6-52F5E308E81B_8wekyb3d8bbwe!x42EB8343yF0BFy4208yBCC6y52F5E308E81Bx",
+      "BackgroundColor": 16777215,
+      "SplashScreenBackgroundColor": 0
+    },
+    {
+      "package": "906BEEDA-B7E6-4DDC-BA8D-AD5031223EF9_1.0.13169.318_arm__8wekyb3d8bbwe",
+      "aumid": "906BEEDA-B7E6-4DDC-BA8D-AD5031223EF9_8wekyb3d8bbwe!Microsoft.Windows.MiracastView",
+      "BackgroundColor": 16777215,
+      "SplashScreenBackgroundColor": 0
+    },
+    {
+      "package": "Microsoft.AAD.BrokerPlugin_1000.15254.603.0_arm__8wekyb3d8bbwe",
+      "aumid": "Microsoft.AAD.BrokerPlugin_8wekyb3d8bbwe!App",
+      "BackgroundColor": 16777215,
+      "SplashScreenBackgroundColor": 0
+    },
+    {
+      "package": "Microsoft.BingFinance_4.31.11905.0_arm__8wekyb3d8bbwe",
+      "aumid": "Microsoft.BingFinance_8wekyb3d8bbwe!AppexFinance",
+      "BackgroundColor": 16777215,
+      "SplashScreenBackgroundColor": 0
+    },
+    {
+      "package": "Microsoft.BingNews_4.31.12124.0_arm__8wekyb3d8bbwe",
+      "aumid": "Microsoft.BingNews_8wekyb3d8bbwe!AppexNews",
+      "BackgroundColor": 16777215,
+      "SplashScreenBackgroundColor": 0
+    },
+    {
+      "package": "Microsoft.BingWeather_4.31.11905.0_arm__8wekyb3d8bbwe",
+      "aumid": "Microsoft.BingWeather_8wekyb3d8bbwe!App",
+      "BackgroundColor": 16777215,
+      "SplashScreenBackgroundColor": 0
+    },
+    {
+      "package": "Microsoft.BlockandFilter_10.1505.21601.0_arm__8wekyb3d8bbwe",
+      "aumid": "Microsoft.BlockandFilter_8wekyb3d8bbwe!x571a03cey8c00y4028y9bc0y34dc30a5ac66x",
+      "BackgroundColor": 16777215,
+      "SplashScreenBackgroundColor": 0
+    },
+    {
+      "package": "Microsoft.CloudExperienceHost_1000.15254.603.0_arm_neutral_8wekyb3d8bbwe",
+      "aumid": "Microsoft.CloudExperienceHost_8wekyb3d8bbwe!App",
+      "BackgroundColor": 16777215,
+      "SplashScreenBackgroundColor": 0
+    },
+    {
+      "package": "Microsoft.DevicesFlow_1.2.11111.0_arm__8wekyb3d8bbwe",
+      "aumid": "Microsoft.DevicesFlow_8wekyb3d8bbwe!Microsoft.Windows.DevicesFlow",
+      "BackgroundColor": 16777215,
+      "SplashScreenBackgroundColor": 0
+    },
+    {
+      "package": "Microsoft.Getstarted_5.12.2691.2000_arm__8wekyb3d8bbwe",
+      "aumid": "Microsoft.Getstarted_8wekyb3d8bbwe!App",
+      "BackgroundColor": 16777215,
+      "SplashScreenBackgroundColor": 0
+    },
+    {
+      "package": "Microsoft.MessagingLite_3.26.24002.0_arm__8wekyb3d8bbwe",
+      "aumid": "Microsoft.MessagingLite_8wekyb3d8bbwe!x27e26f40ye031y48a6yb130yd1f20388991ax",
+      "BackgroundColor": 16777215,
+      "SplashScreenBackgroundColor": 0
+    },
+    {
+      "package": "Microsoft.MicrosoftEdge_40.15254.603.0_arm__8wekyb3d8bbwe",
+      "aumid": "Microsoft.MicrosoftEdge_8wekyb3d8bbwe!BCHost",
+      "BackgroundColor": 16777215,
+      "SplashScreenBackgroundColor": -16746281
+    },
+    {
+      "package": "Microsoft.MicrosoftEdge_40.15254.603.0_arm__8wekyb3d8bbwe",
+      "aumid": "Microsoft.MicrosoftEdge_8wekyb3d8bbwe!ContentProcess",
+      "BackgroundColor": 16777215,
+      "SplashScreenBackgroundColor": -16746281
+    },
+    {
+      "package": "Microsoft.MicrosoftEdge_40.15254.603.0_arm__8wekyb3d8bbwe",
+      "aumid": "Microsoft.MicrosoftEdge_8wekyb3d8bbwe!MicrosoftEdge",
+      "BackgroundColor": 16777215,
+      "SplashScreenBackgroundColor": 0
+    },
+    {
+      "package": "microsoft.microsoftskydrive_17.30.3.0_arm__8wekyb3d8bbwe",
+      "aumid": "microsoft.microsoftskydrive_8wekyb3d8bbwe!App",
+      "BackgroundColor": 16777215,
+      "SplashScreenBackgroundColor": 0
+    },
+    {
+      "package": "Microsoft.MicrosoftSolitaireCollection_4.6.2201.0_arm__8wekyb3d8bbwe",
+      "aumid": "Microsoft.MicrosoftSolitaireCollection_8wekyb3d8bbwe!App",
+      "BackgroundColor": 16777215,
+      "SplashScreenBackgroundColor": 0
+    },
+    {
+      "package": "Microsoft.MicrosoftWallet_2.3.17311.0_arm__8wekyb3d8bbwe",
+      "aumid": "Microsoft.MicrosoftWallet_8wekyb3d8bbwe!App",
+      "BackgroundColor": 16777215,
+      "SplashScreenBackgroundColor": 0
+    },
+    {
+      "package": "Microsoft.MSPodcast_1.2.15156.0_arm__8wekyb3d8bbwe",
+      "aumid": "Microsoft.MSPodcast_8wekyb3d8bbwe!xc3215724yb279y4206y8c3ey61d1a9d63ed3x",
+      "BackgroundColor": 16777215,
+      "SplashScreenBackgroundColor": 0
+    },
+    {
+      "package": "Microsoft.NearbyNumbers_10.1505.21481.0_arm__8wekyb3d8bbwe",
+      "aumid": "Microsoft.NearbyNumbers_8wekyb3d8bbwe!App",
+      "BackgroundColor": 16777215,
+      "SplashScreenBackgroundColor": 0
+    },
+    {
+      "package": "Microsoft.Office.Excel_16002.13801.20040.0_arm__8wekyb3d8bbwe",
+      "aumid": "Microsoft.Office.Excel_8wekyb3d8bbwe!microsoft.excel",
+      "BackgroundColor": 16777215,
+      "SplashScreenBackgroundColor": 0
+    },
+    {
+      "package": "Microsoft.Office.OneNote_16002.13530.20030.0_arm__8wekyb3d8bbwe",
+      "aumid": "Microsoft.Office.OneNote_8wekyb3d8bbwe!microsoft.onenoteim",
+      "BackgroundColor": 16777215,
+      "SplashScreenBackgroundColor": 0
+    },
+    {
+      "package": "Microsoft.Office.Word_16002.13801.20040.0_arm__8wekyb3d8bbwe",
+      "aumid": "Microsoft.Office.Word_8wekyb3d8bbwe!microsoft.word",
+      "BackgroundColor": 16777215,
+      "SplashScreenBackgroundColor": 0
+    },
+    {
+      "package": "Microsoft.People_10.2.2001.2000_arm__8wekyb3d8bbwe",
+      "aumid": "Microsoft.People_8wekyb3d8bbwe!xb94d6231y84ddy49a8yace3ybc955e769e85x",
+      "BackgroundColor": 16777215,
+      "SplashScreenBackgroundColor": 0
+    },
+    {
+      "package": "Microsoft.PrintDialog_1.0.13169.318_arm__8wekyb3d8bbwe",
+      "aumid": "Microsoft.PrintDialog_8wekyb3d8bbwe!Microsoft.Windows.PrintDialog",
+      "BackgroundColor": 16777215,
+      "SplashScreenBackgroundColor": 0
+    },
+    {
+      "package": "Microsoft.Tonepicker_1.0.13169.318_arm__8wekyb3d8bbwe",
+      "aumid": "Microsoft.Tonepicker_8wekyb3d8bbwe!App",
+      "BackgroundColor": 16777215,
+      "SplashScreenBackgroundColor": 0
+    },
+    {
+      "package": "Microsoft.Wallet_1.0.16328.0_arm__8wekyb3d8bbwe",
+      "aumid": "Microsoft.Wallet_8wekyb3d8bbwe!App",
+      "BackgroundColor": 16777215,
+      "SplashScreenBackgroundColor": 0
+    },
+    {
+      "package": "Microsoft.Windows.Photos_17.531.10022.2000_arm__8wekyb3d8bbwe",
+      "aumid": "Microsoft.Windows.Photos_8wekyb3d8bbwe!App",
+      "BackgroundColor": 16777215,
+      "SplashScreenBackgroundColor": 0
+    },
+    {
+      "package": "Microsoft.WindowsAlarms_10.1702.333.0_arm__8wekyb3d8bbwe",
+      "aumid": "Microsoft.WindowsAlarms_8wekyb3d8bbwe!App",
+      "BackgroundColor": 16777215,
+      "SplashScreenBackgroundColor": 0
+    },
+    {
+      "package": "Microsoft.WindowsCalculator_10.1705.21204.0_arm__8wekyb3d8bbwe",
+      "aumid": "Microsoft.WindowsCalculator_8wekyb3d8bbwe!App",
+      "BackgroundColor": 16777215,
+      "SplashScreenBackgroundColor": 0
+    },
+    {
+      "package": "Microsoft.WindowsCamera_2017.125.41.0_arm__8wekyb3d8bbwe",
+      "aumid": "Microsoft.WindowsCamera_8wekyb3d8bbwe!App",
+      "BackgroundColor": 16777215,
+      "SplashScreenBackgroundColor": 0
+    },
+    {
+      "package": "microsoft.windowscommunicationsapps_16006.11001.20116.0_arm__8wekyb3d8bbwe",
+      "aumid": "microsoft.windowscommunicationsapps_8wekyb3d8bbwe!microsoft.windowslive.calendar",
+      "BackgroundColor": 16777215,
+      "SplashScreenBackgroundColor": 0
+    },
+    {
+      "package": "microsoft.windowscommunicationsapps_16006.11001.20116.0_arm__8wekyb3d8bbwe",
+      "aumid": "microsoft.windowscommunicationsapps_8wekyb3d8bbwe!microsoft.windowslive.mail",
+      "BackgroundColor": 16777215,
+      "SplashScreenBackgroundColor": 0
+    },
+    {
+      "package": "microsoft.windowscommunicationsapps_16006.11001.20116.0_arm__8wekyb3d8bbwe",
+      "aumid": "microsoft.windowscommunicationsapps_8wekyb3d8bbwe!microsoft.windowslive.manageaccounts",
+      "BackgroundColor": 16777215,
+      "SplashScreenBackgroundColor": -16746281
+    },
+    {
+      "package": "Microsoft.WindowsFeedbackHub_1.1712.1141.0_arm__8wekyb3d8bbwe",
+      "aumid": "Microsoft.WindowsFeedbackHub_8wekyb3d8bbwe!App",
+      "BackgroundColor": 16777215,
+      "SplashScreenBackgroundColor": 0
+    },
+    {
+      "package": "Microsoft.WindowsMaps_5.1808.2912.0_arm__8wekyb3d8bbwe",
+      "aumid": "Microsoft.WindowsMaps_8wekyb3d8bbwe!App",
+      "BackgroundColor": 16777215,
+      "SplashScreenBackgroundColor": 0
+    },
+    {
+      "package": "Microsoft.WindowsSoundRecorder_10.1706.1564.2000_arm__8wekyb3d8bbwe",
+      "aumid": "Microsoft.WindowsSoundRecorder_8wekyb3d8bbwe!App",
+      "BackgroundColor": 16777215,
+      "SplashScreenBackgroundColor": 0
+    },
+    {
+      "package": "Microsoft.WindowsStore_11805.1001.42.0_arm__8wekyb3d8bbwe",
+      "aumid": "Microsoft.WindowsStore_8wekyb3d8bbwe!App",
+      "BackgroundColor": 16777215,
+      "SplashScreenBackgroundColor": 16777215
+    },
+    {
+      "package": "Microsoft.XboxApp_48.54.25001.0_arm__8wekyb3d8bbwe",
+      "aumid": "Microsoft.XboxApp_8wekyb3d8bbwe!Microsoft.XboxApp",
+      "BackgroundColor": -15696880,
+      "SplashScreenBackgroundColor": -15696880
+    },
+    {
+      "package": "Microsoft.ZuneMusic_10.18052.11112.0_arm__8wekyb3d8bbwe",
+      "aumid": "Microsoft.ZuneMusic_8wekyb3d8bbwe!Microsoft.ZuneMusic",
+      "BackgroundColor": 16777215,
+      "SplashScreenBackgroundColor": 0
+    },
+    {
+      "package": "Microsoft.ZuneVideo_10.18052.10712.0_arm__8wekyb3d8bbwe",
+      "aumid": "Microsoft.ZuneVideo_8wekyb3d8bbwe!Microsoft.ZuneVideo",
+      "BackgroundColor": 16777215,
+      "SplashScreenBackgroundColor": 0
+    },
+    {
+      "package": "NokiaCorporation.ColourProfile_4.0.159.0_arm__6d0q6r3z979nw",
+      "aumid": "NokiaCorporation.ColourProfile_6d0q6r3z979nw!App",
+      "BackgroundColor": 16777215,
+      "SplashScreenBackgroundColor": 0
+    },
+    {
+      "package": "NokiaCorporation.DeviceHub_4.4.1609.2000_arm__6d0q6r3z979nw",
+      "aumid": "NokiaCorporation.DeviceHub_6d0q6r3z979nw!App",
+      "BackgroundColor": 16777215,
+      "SplashScreenBackgroundColor": 0
+    },
+    {
+      "package": "NokiaCorporation.Equaliser_3.0.155.0_arm__6d0q6r3z979nw",
+      "aumid": "NokiaCorporation.Equaliser_6d0q6r3z979nw!App",
+      "BackgroundColor": 16777215,
+      "SplashScreenBackgroundColor": 0
+    },
+    {
+      "package": "NokiaCorporation.FieldTest_1.0.11.2_arm__6d0q6r3z979nw",
+      "aumid": "NokiaCorporation.FieldTest_6d0q6r3z979nw!FieldTest",
+      "BackgroundColor": 16777215,
+      "SplashScreenBackgroundColor": 0
+    },
+    {
+      "package": "NokiaCorporation.Gesturestouch_3.6.10.0_arm__6d0q6r3z979nw",
+      "aumid": "NokiaCorporation.Gesturestouch_6d0q6r3z979nw!App",
+      "BackgroundColor": 16777215,
+      "SplashScreenBackgroundColor": 0
+    },
+    {
+      "package": "NokiaCorporation.LumiaHelpTips_5.2.8.0_arm__6d0q6r3z979nw",
+      "aumid": "NokiaCorporation.LumiaHelpTips_6d0q6r3z979nw!xccfdca81ye2fey44bdy8957yd0c55c636933x",
+      "BackgroundColor": 16777215,
+      "SplashScreenBackgroundColor": 0
+    },
+    {
+      "package": "NokiaCorporation.LumiaMoments_2.0.38.0_arm__6d0q6r3z979nw",
+      "aumid": "NokiaCorporation.LumiaMoments_6d0q6r3z979nw!App",
+      "BackgroundColor": 16777215,
+      "SplashScreenBackgroundColor": 0
+    },
+    {
+      "package": "NokiaCorporation.motiondata_2.1.192.0_arm__6d0q6r3z979nw",
+      "aumid": "NokiaCorporation.motiondata_6d0q6r3z979nw!App",
+      "BackgroundColor": 16777215,
+      "SplashScreenBackgroundColor": 0
+    },
+    {
+      "package": "NokiaCorporation.Networkservices_3.1.101.0_arm__6d0q6r3z979nw",
+      "aumid": "NokiaCorporation.Networkservices_6d0q6r3z979nw!App",
+      "BackgroundColor": 16777215,
+      "SplashScreenBackgroundColor": 0
+    },
+    {
+      "package": "NokiaCorporation.SmartDualSIM_1.0.72.0_arm__6d0q6r3z979nw",
+      "aumid": "NokiaCorporation.SmartDualSIM_6d0q6r3z979nw!App",
+      "BackgroundColor": 16777215,
+      "SplashScreenBackgroundColor": 0
+    }
+  ]
+}

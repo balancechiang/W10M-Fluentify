@@ -60,6 +60,18 @@
     "sha256": "8cb0065b43e5d1eb181932e99959a5a63f380316475b95103a2ad81ae179c14c"
   },
   {
+    "path": "Data/Programs/WindowsApps/906BEEDA-B7E6-4DDC-BA8D-AD5031223EF9_1.0.13169.318_arm__8wekyb3d8bbwe/Assets/Logo.png",
+    "sha256": "d9560ff180c200fbb0a8a5feb47eef2b2b84aa8ce106383295854baf137969fe"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/906BEEDA-B7E6-4DDC-BA8D-AD5031223EF9_1.0.13169.318_arm__8wekyb3d8bbwe/Assets/SmallLogo.png",
+    "sha256": "969df373b8420edc0ac800356a8254c523badf26c6f1fb8ac944374a29fae558"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/906BEEDA-B7E6-4DDC-BA8D-AD5031223EF9_1.0.13169.318_arm__8wekyb3d8bbwe/Assets/StoreLogo.png",
+    "sha256": "7f835e5b56538dfa057b95c879b9b4271ab71dacb5db34e4ce5b490b13881247"
+  },
+  {
     "path": "Data/Programs/WindowsApps/Microsoft.AAD.BrokerPlugin_1000.15254.603.0_arm__8wekyb3d8bbwe/Assets/Logo.scale-100.png",
     "sha256": "2b70a35c304326527961b3e0d3ca68624892b067cc45941d92038ec2a2e7c171"
   },
@@ -208,12 +220,92 @@
     "sha256": "5f50afe05a2f9a44797508039cce411ed1d061461962d52d66022f38156dd65a"
   },
   {
+    "path": "data/Programs/WindowsApps/Microsoft.BingNews_4.31.12124.0_arm__8wekyb3d8bbwe/Assets/AppTiles/contrast-black/News_LogoSmall.scale-200.png",
+    "sha256": "8fa1c7e27a3f78a9c3fbb66f635624e6a9161b6a8df038f99a7be944dafeca05"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.BingNews_4.31.12124.0_arm__8wekyb3d8bbwe/Assets/AppTiles/contrast-black/News_LogoSmall.targetsize-16.png",
+    "sha256": "60a2240b261350045b68a807b516fce78094268c7d45dde5f8e987fe0d443cc0"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.BingNews_4.31.12124.0_arm__8wekyb3d8bbwe/Assets/AppTiles/contrast-black/News_LogoSmall.targetsize-24.png",
+    "sha256": "ab94bf0741f074075550be9bb5ce945803cab92eb40b94c33c4f680905bb1b54"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.BingNews_4.31.12124.0_arm__8wekyb3d8bbwe/Assets/AppTiles/contrast-black/News_LogoSmall.targetsize-256.png",
+    "sha256": "cea6e1de358036ae346019d585fd488424047afcf5abc3075ed91f960a9511f5"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.BingNews_4.31.12124.0_arm__8wekyb3d8bbwe/Assets/AppTiles/contrast-black/News_LogoSmall.targetsize-32.png",
+    "sha256": "0d34527016b7c1e6d7279de1d3d784a51522e7a1c242a1d7e9f5dfbadebf9967"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.BingNews_4.31.12124.0_arm__8wekyb3d8bbwe/Assets/AppTiles/contrast-black/News_LogoSmall.targetsize-48.png",
+    "sha256": "a9adbfbe891a23fe147033e519cd53a6ef92fed6bfdbed2f1a0bca7b8408b5f4"
+  },
+  {
     "path": "Data/Programs/WindowsApps/Microsoft.BingNews_4.31.12124.0_arm__8wekyb3d8bbwe/Assets/AppTiles/contrast-black/news_splashscreen.scale-200.png",
     "sha256": "58f3fdea5e9c3efd7da1b92ff91d78f8ddfd3ac3672b9187f01fa20a7f686982"
   },
   {
+    "path": "data/Programs/WindowsApps/Microsoft.BingNews_4.31.12124.0_arm__8wekyb3d8bbwe/Assets/AppTiles/contrast-black/News_TileLargeSquare.scale-200.png",
+    "sha256": "e3670a6ac03723339860e03e98f8cb9c88e37753a6a068335b1cc68f19f828d3"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.BingNews_4.31.12124.0_arm__8wekyb3d8bbwe/Assets/AppTiles/contrast-black/News_TileMediumSquare.scale-200.png",
+    "sha256": "1eb81a5c0c8bd823ba0a3aaadf69d6ae9f56a2de95bf815e905d74ac8c448b23"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.BingNews_4.31.12124.0_arm__8wekyb3d8bbwe/Assets/AppTiles/contrast-black/News_TileSmallSquare.scale-200.png",
+    "sha256": "c00d10a0181a75748457df791d2d3d9400acf81fc78144b27947c21cb15fca61"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.BingNews_4.31.12124.0_arm__8wekyb3d8bbwe/Assets/AppTiles/contrast-black/News_TileWide.scale-200.png",
+    "sha256": "bd0d52006364e4f0f3adb899adda582070a6dafa0fc3e2247c241972ed73d107"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.BingNews_4.31.12124.0_arm__8wekyb3d8bbwe/Assets/AppTiles/contrast-white/News_LogoSmall.scale-200.png",
+    "sha256": "8fa1c7e27a3f78a9c3fbb66f635624e6a9161b6a8df038f99a7be944dafeca05"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.BingNews_4.31.12124.0_arm__8wekyb3d8bbwe/Assets/AppTiles/contrast-white/News_LogoSmall.targetsize-16.png",
+    "sha256": "60a2240b261350045b68a807b516fce78094268c7d45dde5f8e987fe0d443cc0"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.BingNews_4.31.12124.0_arm__8wekyb3d8bbwe/Assets/AppTiles/contrast-white/News_LogoSmall.targetsize-24.png",
+    "sha256": "ab94bf0741f074075550be9bb5ce945803cab92eb40b94c33c4f680905bb1b54"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.BingNews_4.31.12124.0_arm__8wekyb3d8bbwe/Assets/AppTiles/contrast-white/News_LogoSmall.targetsize-256.png",
+    "sha256": "cea6e1de358036ae346019d585fd488424047afcf5abc3075ed91f960a9511f5"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.BingNews_4.31.12124.0_arm__8wekyb3d8bbwe/Assets/AppTiles/contrast-white/News_LogoSmall.targetsize-32.png",
+    "sha256": "0d34527016b7c1e6d7279de1d3d784a51522e7a1c242a1d7e9f5dfbadebf9967"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.BingNews_4.31.12124.0_arm__8wekyb3d8bbwe/Assets/AppTiles/contrast-white/News_LogoSmall.targetsize-48.png",
+    "sha256": "a9adbfbe891a23fe147033e519cd53a6ef92fed6bfdbed2f1a0bca7b8408b5f4"
+  },
+  {
     "path": "Data/Programs/WindowsApps/Microsoft.BingNews_4.31.12124.0_arm__8wekyb3d8bbwe/Assets/AppTiles/contrast-white/news_splashscreen.scale-200.png",
     "sha256": "58f3fdea5e9c3efd7da1b92ff91d78f8ddfd3ac3672b9187f01fa20a7f686982"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.BingNews_4.31.12124.0_arm__8wekyb3d8bbwe/Assets/AppTiles/contrast-white/News_TileLargeSquare.scale-200.png",
+    "sha256": "e3670a6ac03723339860e03e98f8cb9c88e37753a6a068335b1cc68f19f828d3"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.BingNews_4.31.12124.0_arm__8wekyb3d8bbwe/Assets/AppTiles/contrast-white/News_TileMediumSquare.scale-200.png",
+    "sha256": "1eb81a5c0c8bd823ba0a3aaadf69d6ae9f56a2de95bf815e905d74ac8c448b23"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.BingNews_4.31.12124.0_arm__8wekyb3d8bbwe/Assets/AppTiles/contrast-white/News_TileSmallSquare.scale-200.png",
+    "sha256": "c00d10a0181a75748457df791d2d3d9400acf81fc78144b27947c21cb15fca61"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.BingNews_4.31.12124.0_arm__8wekyb3d8bbwe/Assets/AppTiles/contrast-white/News_TileWide.scale-200.png",
+    "sha256": "bd0d52006364e4f0f3adb899adda582070a6dafa0fc3e2247c241972ed73d107"
   },
   {
     "path": "Data/Programs/WindowsApps/Microsoft.BingNews_4.31.12124.0_arm__8wekyb3d8bbwe/Assets/AppTiles/News_LogoSmall.scale-200.png",
@@ -1000,8 +1092,60 @@
     "sha256": "92d0c862ee38ef215b08455bf89b3995e5262b29b63e9098ce7ad54e5a1bbcab"
   },
   {
+    "path": "Data/Programs/WindowsApps/Microsoft.MessagingLite_3.26.24002.0_arm__8wekyb3d8bbwe/Assets/contrast-white/Logo.scale-200_contrast-white.png",
+    "sha256": "cd96085569b5cc5e9b1c9ce27991cc7fae8836fb40a93206b4c30f894ccde0d3"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/Microsoft.MessagingLite_3.26.24002.0_arm__8wekyb3d8bbwe/Assets/contrast-white/SmallLogo.scale-200_contrast-white.png",
+    "sha256": "de5d284ef72f154de5fbdb4a3cb94fe7233fa177b7df274eae7ca3eb227f2c33"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/Microsoft.MessagingLite_3.26.24002.0_arm__8wekyb3d8bbwe/Assets/contrast-white/Square71x71Logo.scale-200_contrast-white.png",
+    "sha256": "d918ccd5ebe87bc6b626561c8bfc580fa65ded897148a1a0dece4782f66bbbfe"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/Microsoft.MessagingLite_3.26.24002.0_arm__8wekyb3d8bbwe/Assets/contrast-white/starttile.sad.scale-200_contrast-white.png",
+    "sha256": "a3715bd747aa70c9f514f119dce409068bc66dfbcb0942f2207af312fd640e3f"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/Microsoft.MessagingLite_3.26.24002.0_arm__8wekyb3d8bbwe/Assets/contrast-white/starttile.sad.small.scale-200_contrast-white.png",
+    "sha256": "7361aec9e3b44d75fbe4445e2ad2e1cceb9b299870ac4cddbd595091cf408477"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/Microsoft.MessagingLite_3.26.24002.0_arm__8wekyb3d8bbwe/Assets/contrast-white/starttile.scale-200_contrast-white.png",
+    "sha256": "659d6b7aebc850cb4ff38a744ee76e855937f50efdd505bd872be826e13392cf"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/Microsoft.MessagingLite_3.26.24002.0_arm__8wekyb3d8bbwe/Assets/contrast-white/starttile.small.scale-200_contrast-white.png",
+    "sha256": "5f3a4987f69e665f0ec4ffe95a3b49c1f6fee1633bc9be28ebcca50a0d1eb995"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/Microsoft.MessagingLite_3.26.24002.0_arm__8wekyb3d8bbwe/Assets/contrast-white/starttile.smile.scale-200_contrast-white.png",
+    "sha256": "659d6b7aebc850cb4ff38a744ee76e855937f50efdd505bd872be826e13392cf"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/Microsoft.MessagingLite_3.26.24002.0_arm__8wekyb3d8bbwe/Assets/contrast-white/starttile.smile.small.scale-200_contrast-white.png",
+    "sha256": "5f3a4987f69e665f0ec4ffe95a3b49c1f6fee1633bc9be28ebcca50a0d1eb995"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/Microsoft.MessagingLite_3.26.24002.0_arm__8wekyb3d8bbwe/Assets/contrast-white/starttile.surprise.scale-200_contrast-white.png",
+    "sha256": "9ad0594658f0c624013f645ccd4adf6fa39517f9f70524668f5b61d264bf854b"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/Microsoft.MessagingLite_3.26.24002.0_arm__8wekyb3d8bbwe/Assets/contrast-white/starttile.surprise.small.scale-200_contrast-white.png",
+    "sha256": "46a2f266b34cac03df9c3e1f9c45e76c50c3c553a84c0767094d4aa8c3cf002f"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/Microsoft.MessagingLite_3.26.24002.0_arm__8wekyb3d8bbwe/Assets/contrast-white/starttile.wink.scale-200_contrast-white.png",
+    "sha256": "cf0a2faa06678e94b67b90a80271e3315591c71c03118deff7edd74ae5fcf274"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/Microsoft.MessagingLite_3.26.24002.0_arm__8wekyb3d8bbwe/Assets/contrast-white/starttile.wink.small.scale-200_contrast-white.png",
+    "sha256": "c1ac83a098ebb68cdd2a1d68fa214769d2a3411330a40f90b640369298be26d2"
+  },
+  {
     "path": "Data/Programs/WindowsApps/microsoft.messaginglite_3.26.24002.0_arm__8wekyb3d8bbwe/Assets/logo.scale-200.png",
-    "sha256": "e1674bade6855ecc2d5767e1d47be3149f379496e18448b3b740bb36369322dc"
+    "sha256": "cd96085569b5cc5e9b1c9ce27991cc7fae8836fb40a93206b4c30f894ccde0d3"
   },
   {
     "path": "Data/Programs/WindowsApps/microsoft.messaginglite_3.26.24002.0_arm__8wekyb3d8bbwe/Assets/smalllogo.scale-200.png",
@@ -1009,123 +1153,123 @@
   },
   {
     "path": "Data/Programs/WindowsApps/microsoft.messaginglite_3.26.24002.0_arm__8wekyb3d8bbwe/Assets/square71x71logo.scale-200.png",
-    "sha256": "ac9a1e9933345deb14c145d65ad0e822dbaea3322738c70c0569d66312491701"
+    "sha256": "d918ccd5ebe87bc6b626561c8bfc580fa65ded897148a1a0dece4782f66bbbfe"
   },
   {
     "path": "Data/Programs/WindowsApps/microsoft.messaginglite_3.26.24002.0_arm__8wekyb3d8bbwe/Assets/starttile.dualsim1.sad.scale-200.png",
-    "sha256": "fb36dbf5c836560aefaf28e1336bccad01e2b77297a79b868425a29b21f440b6"
+    "sha256": "2484acf994c31fdbedeec431809f340fcfa5d88759bac98899836c8d98128d3f"
   },
   {
     "path": "Data/Programs/WindowsApps/microsoft.messaginglite_3.26.24002.0_arm__8wekyb3d8bbwe/Assets/starttile.dualsim1.sad.small.scale-200.png",
-    "sha256": "e2ea04402531e2ffdb801ed088f994cc50f6dddc5c7fff927f4e0fb38c1bb625"
+    "sha256": "a3e5b7bc78c609ecf8bb69817b6b73e146eef517d69c7fd16bb76fb188cf81b8"
   },
   {
     "path": "Data/Programs/WindowsApps/microsoft.messaginglite_3.26.24002.0_arm__8wekyb3d8bbwe/Assets/starttile.dualsim1.scale-200.png",
-    "sha256": "4269e7a29de657a0468c3340e203dbc306c4416deaafd4be93325d348d83a704"
+    "sha256": "b35af0252ddf8571272026690a5771d27f42a82fe06d9a0696426d1388460fcf"
   },
   {
     "path": "Data/Programs/WindowsApps/microsoft.messaginglite_3.26.24002.0_arm__8wekyb3d8bbwe/Assets/starttile.dualsim1.smile.scale-200.png",
-    "sha256": "4269e7a29de657a0468c3340e203dbc306c4416deaafd4be93325d348d83a704"
+    "sha256": "b35af0252ddf8571272026690a5771d27f42a82fe06d9a0696426d1388460fcf"
   },
   {
     "path": "Data/Programs/WindowsApps/microsoft.messaginglite_3.26.24002.0_arm__8wekyb3d8bbwe/Assets/starttile.dualsim1.smile.small.scale-200.png",
-    "sha256": "248ac92cee0e59ebf8684f504f6aae9f9c64d5e770e2f71857c0eb7951d2d869"
+    "sha256": "8f07cd42943b84c1c1e0313af5e42dfdce8b83daa6eb1b29189e70955a955469"
   },
   {
     "path": "Data/Programs/WindowsApps/microsoft.messaginglite_3.26.24002.0_arm__8wekyb3d8bbwe/Assets/starttile.dualsim1.surprise.scale-200.png",
-    "sha256": "52ca75908942e7fdd2efe3f27f00357f461e7372353294f592bf190d31fd9c2d"
+    "sha256": "3e2c47db11b6ce60e10e31227319dd31e150c473747b55896d3ec82a7d9fff55"
   },
   {
     "path": "Data/Programs/WindowsApps/microsoft.messaginglite_3.26.24002.0_arm__8wekyb3d8bbwe/Assets/starttile.dualsim1.surprise.small.scale-200.png",
-    "sha256": "c55791919703aafb6d80cae634ba195b32ee85f11fc7d33be83885acbf7da78d"
+    "sha256": "715658d8ee65b6c5fd2852d9e97b38667739eeab5ebebf3ddd2c7a431aba4ffb"
   },
   {
     "path": "Data/Programs/WindowsApps/microsoft.messaginglite_3.26.24002.0_arm__8wekyb3d8bbwe/Assets/starttile.dualsim1.wink.scale-200.png",
-    "sha256": "8a643391437b5fd7c87a9b058aec32aa7fa0df00b42821adf984ffbb0eb2d652"
+    "sha256": "c63779a491f02d7fcf18ac3b09ad2a488bf649f44ec7e3b49669085a79b456bb"
   },
   {
     "path": "Data/Programs/WindowsApps/microsoft.messaginglite_3.26.24002.0_arm__8wekyb3d8bbwe/Assets/starttile.dualsim1.wink.small.scale-200.png",
-    "sha256": "1fc555b02e9e1e0f94a835c3287daedaae7add2babb72294da4f384033bce6c9"
+    "sha256": "a19512598776867eb166c209abe9b379505e403bcc750da5fdcc123c516c5078"
   },
   {
     "path": "Data/Programs/WindowsApps/microsoft.messaginglite_3.26.24002.0_arm__8wekyb3d8bbwe/Assets/starttile.dualsim2.sad.scale-200.png",
-    "sha256": "129622bdad3b3ac15cea4d3de77115d693a321bbf3e25eaa0cefbe58fe71a573"
+    "sha256": "42227ae36ba79f4172957fb731cf6afdb6a8e9084179ad9107a2f422c93990f5"
   },
   {
     "path": "Data/Programs/WindowsApps/microsoft.messaginglite_3.26.24002.0_arm__8wekyb3d8bbwe/Assets/starttile.dualsim2.sad.small.scale-200.png",
-    "sha256": "142d28408b3a1c54fe43092ec0d5d43c882c2795911501905195b3a7f9732fff"
+    "sha256": "48b45ca453a43e8fbf295a6e7af872b87e6d90d87f73b647c2772e6478085080"
   },
   {
     "path": "Data/Programs/WindowsApps/microsoft.messaginglite_3.26.24002.0_arm__8wekyb3d8bbwe/Assets/starttile.dualsim2.scale-200.png",
-    "sha256": "019ecc197ed7aadc3313cacc8692f6e0c6ae809295a713340e3ec270ec0b739c"
+    "sha256": "f01406023c9c766eba72186c010be514c9f1a01c7fe5baece5f3c6f82a8b7c13"
   },
   {
     "path": "Data/Programs/WindowsApps/microsoft.messaginglite_3.26.24002.0_arm__8wekyb3d8bbwe/Assets/starttile.dualsim2.smile.scale-200.png",
-    "sha256": "019ecc197ed7aadc3313cacc8692f6e0c6ae809295a713340e3ec270ec0b739c"
+    "sha256": "f01406023c9c766eba72186c010be514c9f1a01c7fe5baece5f3c6f82a8b7c13"
   },
   {
     "path": "Data/Programs/WindowsApps/microsoft.messaginglite_3.26.24002.0_arm__8wekyb3d8bbwe/Assets/starttile.dualsim2.smile.small.scale-200.png",
-    "sha256": "a99bb4fbb8b142c8ed88d1c917104d17a0156a50ccb21ecb2014588afceb1629"
+    "sha256": "cbe7a82be85ee0f7b4d2b060e27ac25573ed629581219203566b416194295fdb"
   },
   {
     "path": "Data/Programs/WindowsApps/microsoft.messaginglite_3.26.24002.0_arm__8wekyb3d8bbwe/Assets/starttile.dualsim2.surprise.scale-200.png",
-    "sha256": "de2a1cbf3b2fca35470588294519228d796425ed27e77eb07ea3ab99f93b6b1a"
+    "sha256": "63246705d86476603500cb1d8f71121fa191634f9785815e2d7648a3f89a9edb"
   },
   {
     "path": "Data/Programs/WindowsApps/microsoft.messaginglite_3.26.24002.0_arm__8wekyb3d8bbwe/Assets/starttile.dualsim2.surprise.small.scale-200.png",
-    "sha256": "6ba913f4d3b87ddf7cf23a53e7c2d0c74d1a86f1b03e9daee380407462646027"
+    "sha256": "46eb453f0fada34b5e05ac011c050ea57be2a404249a1efece2c7546d9295524"
   },
   {
     "path": "Data/Programs/WindowsApps/microsoft.messaginglite_3.26.24002.0_arm__8wekyb3d8bbwe/Assets/starttile.dualsim2.wink.scale-200.png",
-    "sha256": "7337959456f88ecdacad32c7495df4ddab443706e1ea2ef819b1828a0ca6b8ba"
+    "sha256": "04b8bd1c0a8236eeef33b20ee183059326f9938d4e654d5cbc20d8aff0abd3a8"
   },
   {
     "path": "Data/Programs/WindowsApps/microsoft.messaginglite_3.26.24002.0_arm__8wekyb3d8bbwe/Assets/starttile.dualsim2.wink.small.scale-200.png",
-    "sha256": "d7d727c834067e84dfb63cb8d1bf441250b25877a4787983938136c57370d9b7"
+    "sha256": "cf9bae08d4743702a1c60b6f36fd2392bd333ab0fef7b2353131b1d8389df736"
   },
   {
     "path": "Data/Programs/WindowsApps/microsoft.messaginglite_3.26.24002.0_arm__8wekyb3d8bbwe/Assets/starttile.sad.scale-200.png",
-    "sha256": "5fd74a699c59d388359b6b7dacaf121b9421eecbe641559a5bd7bed97dfac68e"
+    "sha256": "a3715bd747aa70c9f514f119dce409068bc66dfbcb0942f2207af312fd640e3f"
   },
   {
     "path": "Data/Programs/WindowsApps/microsoft.messaginglite_3.26.24002.0_arm__8wekyb3d8bbwe/Assets/starttile.sad.small.scale-200.png",
-    "sha256": "8ba2881b519f83786e11f620854810e3cb72693024d12680c6be83e6f104bbbe"
+    "sha256": "7361aec9e3b44d75fbe4445e2ad2e1cceb9b299870ac4cddbd595091cf408477"
   },
   {
     "path": "Data/Programs/WindowsApps/microsoft.messaginglite_3.26.24002.0_arm__8wekyb3d8bbwe/Assets/starttile.scale-200.png",
-    "sha256": "a65bc5c708de6db61d0fdf443edfa216fd22163a1560cedb3b893d9017bdb107"
+    "sha256": "659d6b7aebc850cb4ff38a744ee76e855937f50efdd505bd872be826e13392cf"
   },
   {
     "path": "Data/Programs/WindowsApps/microsoft.messaginglite_3.26.24002.0_arm__8wekyb3d8bbwe/Assets/starttile.smile.scale-200.png",
-    "sha256": "a65bc5c708de6db61d0fdf443edfa216fd22163a1560cedb3b893d9017bdb107"
+    "sha256": "659d6b7aebc850cb4ff38a744ee76e855937f50efdd505bd872be826e13392cf"
   },
   {
     "path": "Data/Programs/WindowsApps/microsoft.messaginglite_3.26.24002.0_arm__8wekyb3d8bbwe/Assets/starttile.smile.small.scale-200.png",
-    "sha256": "a08518a53c06976a704c7bdc30d70d69940ebda7612a9844d0059ddcd30495dc"
+    "sha256": "5f3a4987f69e665f0ec4ffe95a3b49c1f6fee1633bc9be28ebcca50a0d1eb995"
   },
   {
     "path": "Data/Programs/WindowsApps/microsoft.messaginglite_3.26.24002.0_arm__8wekyb3d8bbwe/Assets/starttile.surprise.scale-200.png",
-    "sha256": "144de5951404a5e36561a54b3047ac4cb1061f68173db3c40f9640b17000d3da"
+    "sha256": "9ad0594658f0c624013f645ccd4adf6fa39517f9f70524668f5b61d264bf854b"
   },
   {
     "path": "Data/Programs/WindowsApps/microsoft.messaginglite_3.26.24002.0_arm__8wekyb3d8bbwe/Assets/starttile.surprise.small.scale-200.png",
-    "sha256": "49caadd50a7337834fa6b1cb714d386450ad49c1894eb70df330dd4e8efa8b12"
+    "sha256": "46a2f266b34cac03df9c3e1f9c45e76c50c3c553a84c0767094d4aa8c3cf002f"
   },
   {
     "path": "Data/Programs/WindowsApps/microsoft.messaginglite_3.26.24002.0_arm__8wekyb3d8bbwe/Assets/starttile.wink.scale-200.png",
-    "sha256": "6728aa8689a5c7be893d98ee660005f55d1f3c7fad1b50a7130f2138b3371dee"
+    "sha256": "cf0a2faa06678e94b67b90a80271e3315591c71c03118deff7edd74ae5fcf274"
   },
   {
     "path": "Data/Programs/WindowsApps/microsoft.messaginglite_3.26.24002.0_arm__8wekyb3d8bbwe/Assets/starttile.wink.small.scale-200.png",
-    "sha256": "a4a41ab094cc4950f64c1cfdf601e06e1572c1f5dc5ab9cdce4881f5c8cea0ba"
+    "sha256": "c1ac83a098ebb68cdd2a1d68fa214769d2a3411330a40f90b640369298be26d2"
   },
   {
     "path": "Data/Programs/WindowsApps/microsoft.messaginglite_3.26.24002.0_arm__8wekyb3d8bbwe/Assets/storelogo.scale-200.png",
-    "sha256": "1119085cb41354271f2a1c361d4ba93b6525d3439550efa6a35a624bd469ad0a"
+    "sha256": "b5da8d0737c99cf9be372ce72499cf62b9ca85a696c0e1425680a4aa092a588f"
   },
   {
     "path": "Data/Programs/WindowsApps/microsoft.messaginglite_3.26.24002.0_arm__8wekyb3d8bbwe/Assets/widelogo.scale-200.png",
-    "sha256": "f86ac46ffb177609cb5f9e4a3d00a152414ccada91991ed8d41327dc45503d79"
+    "sha256": "8006579e69498ece9616fd75ce0cb4fe6a3342e4b223667b428bc5df4504caaa"
   },
   {
     "path": "Data/Programs/WindowsApps/Microsoft.MicrosoftEdge_40.15254.603.0_arm__8wekyb3d8bbwe/Assets/MicrosoftEdgeSplashScreen.scale-100.png",
@@ -2012,6 +2156,690 @@
     "sha256": "ac942301a61b80b37971cb4cbf239f2adfe95cf829ab7842b8d2888904005734"
   },
   {
+    "path": "data/Programs/WindowsApps/Microsoft.MicrosoftSolitaireCollection_4.6.2201.0_arm__8wekyb3d8bbwe/Win10/contrast-black/MicrosoftSolitaireAppList.scale-100_contrast-black.png",
+    "sha256": "86675e03acca7da438da2f69c189084dc09df34cb6156a5267d70ec3cbafc5e5"
+  },
+  {
+    "path": "data/programs/windowsapps/microsoft.microsoftsolitairecollection_4.6.2201.0_arm__8wekyb3d8bbwe/win10/contrast-black/microsoftsolitaireapplist.scale-200_contrast-black.png",
+    "sha256": "bd41853e8efea2948c7bb36a00d6d7d3cd34f8035823daecceeb12d4b709dcbf"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/Microsoft.MicrosoftSolitaireCollection_4.6.2201.0_arm__8wekyb3d8bbwe/Win10/contrast-black/MicrosoftSolitaireAppList.scale-240_contrast-black.png",
+    "sha256": "046006ad0d524e96c3e045567962e65dd870834be861bf48d8efeab41881a7da"
+  },
+  {
+    "path": "data/programs/windowsapps/microsoft.microsoftsolitairecollection_4.6.2201.0_arm__8wekyb3d8bbwe/win10/contrast-black/microsoftsolitaireapplist.scale-300_contrast-black.png",
+    "sha256": "155fa6d30c8fc4887e67fb109a9f7795dccf9f6f5e3c1c2855fdda4f71289817"
+  },
+  {
+    "path": "data/programs/windowsapps/microsoft.microsoftsolitairecollection_4.6.2201.0_arm__8wekyb3d8bbwe/win10/contrast-black/microsoftsolitaireapplist.scale-400_contrast-black.png",
+    "sha256": "7602f9eb01e73382e251a0cf10130946f7ea8bd7d2a66451360c469b4957d048"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.MicrosoftSolitaireCollection_4.6.2201.0_arm__8wekyb3d8bbwe/Win10/contrast-black/MicrosoftSolitaireAppList.targetsize-16_altform-unplated_contrast-black.png",
+    "sha256": "23b26a142c197da3b74232ad01786f9c563feabe1695992c3088bba747b1daac"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.MicrosoftSolitaireCollection_4.6.2201.0_arm__8wekyb3d8bbwe/Win10/contrast-black/MicrosoftSolitaireAppList.targetsize-20_altform-unplated_contrast-black.png",
+    "sha256": "c921c1d080f10a85482d812fec136558a9484523e6323776eced4491b154d30a"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.MicrosoftSolitaireCollection_4.6.2201.0_arm__8wekyb3d8bbwe/Win10/contrast-black/MicrosoftSolitaireAppList.targetsize-24_altform-unplated_contrast-black.png",
+    "sha256": "d35a2d0c9042b92322c33e6454fe38aa6fc3819830b43e82c70d0f1034a7b674"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.MicrosoftSolitaireCollection_4.6.2201.0_arm__8wekyb3d8bbwe/Win10/contrast-black/MicrosoftSolitaireAppList.targetsize-256_altform-unplated_contrast-black.png",
+    "sha256": "aef92835b3f1a579f75afa1f82800b0e0e8225b4830bbd91a17be1b6d8f6eefe"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.MicrosoftSolitaireCollection_4.6.2201.0_arm__8wekyb3d8bbwe/Win10/contrast-black/MicrosoftSolitaireAppList.targetsize-30_altform-unplated_contrast-black.png",
+    "sha256": "a31e24108f694768b1c82fa60c51b82a4d5b1ab494700c248124e9364120da6f"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.MicrosoftSolitaireCollection_4.6.2201.0_arm__8wekyb3d8bbwe/Win10/contrast-black/MicrosoftSolitaireAppList.targetsize-32_altform-unplated_contrast-black.png",
+    "sha256": "d68fb35e232f824f0006e352d117bf3a9ab830fd1bb28f47ed1c626e9b2caf52"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.MicrosoftSolitaireCollection_4.6.2201.0_arm__8wekyb3d8bbwe/Win10/contrast-black/MicrosoftSolitaireAppList.targetsize-36_altform-unplated_contrast-black.png",
+    "sha256": "ae084095243b8c20cdb2b176d1d0065345d37242053c8fa72ff1a9c71b40014f"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.MicrosoftSolitaireCollection_4.6.2201.0_arm__8wekyb3d8bbwe/Win10/contrast-black/MicrosoftSolitaireAppList.targetsize-40_altform-unplated_contrast-black.png",
+    "sha256": "ca0f824011dd54468b26f9199aac1b03edc6204e46c8f0fef42ebb3c9aa7aa6b"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.MicrosoftSolitaireCollection_4.6.2201.0_arm__8wekyb3d8bbwe/Win10/contrast-black/MicrosoftSolitaireAppList.targetsize-48_altform-unplated_contrast-black.png",
+    "sha256": "0a83700c0a1695443ee225c3b61704832c97dea92ee234094fe3a71a8eed93bc"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.MicrosoftSolitaireCollection_4.6.2201.0_arm__8wekyb3d8bbwe/Win10/contrast-black/MicrosoftSolitaireAppList.targetsize-60_altform-unplated_contrast-black.png",
+    "sha256": "6711d3f575f3b0c300caba6ea09f8385bf0ffdb47d979424cb23cc981fba1b91"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.MicrosoftSolitaireCollection_4.6.2201.0_arm__8wekyb3d8bbwe/Win10/contrast-black/MicrosoftSolitaireAppList.targetsize-64_altform-unplated_contrast-black.png",
+    "sha256": "884a6a640cae483d9fd79da936a6c9f5588911308cbe4cad9a0d78e10f1d84f1"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.MicrosoftSolitaireCollection_4.6.2201.0_arm__8wekyb3d8bbwe/Win10/contrast-black/MicrosoftSolitaireAppList.targetsize-72_altform-unplated_contrast-black.png",
+    "sha256": "2c6b1d637f80c21870dfcdd1742ad49e187df383051d4dd39a5cce939ec5e521"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.MicrosoftSolitaireCollection_4.6.2201.0_arm__8wekyb3d8bbwe/Win10/contrast-black/MicrosoftSolitaireAppList.targetsize-80_altform-unplated_contrast-black.png",
+    "sha256": "758df3fc49d1c0086eaf021829d616d93a7ad1b6d48c8875ddb9f1c559a6d023"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.MicrosoftSolitaireCollection_4.6.2201.0_arm__8wekyb3d8bbwe/Win10/contrast-black/MicrosoftSolitaireAppList.targetsize-96_altform-unplated_contrast-black.png",
+    "sha256": "29c427910ff26187709af6322790a64b49d144a35194f1d8fe094f278674fb88"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.MicrosoftSolitaireCollection_4.6.2201.0_arm__8wekyb3d8bbwe/Win10/contrast-black/MicrosoftSolitaireLargeTile.scale-100_contrast-black.png",
+    "sha256": "523576426a655dba64a733b9d5fa458bb8134be8961937021d019fc65eebdbd0"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/Microsoft.MicrosoftSolitaireCollection_4.6.2201.0_arm__8wekyb3d8bbwe/Win10/contrast-black/MicrosoftSolitaireLargeTile.scale-200_contrast-black.png",
+    "sha256": "e895f940a1ed8fc4f72711dbbb62680992dad7206779804f77c8b27709052a8c"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/Microsoft.MicrosoftSolitaireCollection_4.6.2201.0_arm__8wekyb3d8bbwe/Win10/contrast-black/MicrosoftSolitaireLargeTile.scale-240_contrast-black.png",
+    "sha256": "345835b4db1cc57cc5d886de87b4b58c7bbc6b53ec9b61d8dd6cb101fe7d351e"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/Microsoft.MicrosoftSolitaireCollection_4.6.2201.0_arm__8wekyb3d8bbwe/Win10/contrast-black/MicrosoftSolitaireLargeTile.scale-300_contrast-black.png",
+    "sha256": "a725d477e42b25c092057b3e42f0bec53dbdc0e476a2083a93aaa6067dcd2469"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/Microsoft.MicrosoftSolitaireCollection_4.6.2201.0_arm__8wekyb3d8bbwe/Win10/contrast-black/MicrosoftSolitaireLargeTile.scale-400_contrast-black.png",
+    "sha256": "1f0662935031794a61233fa6521b5dce6e0033f906234211f3a37606c6f398ae"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.MicrosoftSolitaireCollection_4.6.2201.0_arm__8wekyb3d8bbwe/Win10/contrast-black/MicrosoftSolitaireMedTile.scale-100_contrast-black.png",
+    "sha256": "2c443c1e2cdec5fca99a930c58da9176532630e8d4089fbd1a3482302d9590ea"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/Microsoft.MicrosoftSolitaireCollection_4.6.2201.0_arm__8wekyb3d8bbwe/Win10/contrast-black/MicrosoftSolitaireMedTile.scale-200_contrast-black.png",
+    "sha256": "d0255cf1048b341b9f13d1b6a5e165aeab129027c5b78172e43aeaf84792b62d"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/Microsoft.MicrosoftSolitaireCollection_4.6.2201.0_arm__8wekyb3d8bbwe/Win10/contrast-black/MicrosoftSolitaireMedTile.scale-240_contrast-black.png",
+    "sha256": "8471cc4a204324316019951ce60a68bbf3ef284247c883f58a924d0b76da1d01"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/Microsoft.MicrosoftSolitaireCollection_4.6.2201.0_arm__8wekyb3d8bbwe/Win10/contrast-black/MicrosoftSolitaireMedTile.scale-300_contrast-black.png",
+    "sha256": "72acce17079ecdaf8404b0764356e215c4a4e8928a6fa26dde2a158b63331d45"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/Microsoft.MicrosoftSolitaireCollection_4.6.2201.0_arm__8wekyb3d8bbwe/Win10/contrast-black/MicrosoftSolitaireMedTile.scale-400_contrast-black.png",
+    "sha256": "ce9640424db1f3936547747e4004cd51279bc0fb5a42803ec7399098f9d05b78"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.MicrosoftSolitaireCollection_4.6.2201.0_arm__8wekyb3d8bbwe/Win10/contrast-black/MicrosoftSolitaireSmallTile.scale-100_contrast-black.png",
+    "sha256": "274907bf7b26a1e7824d1627f51e70caab350fe587e85e9ef10e90933dab36ef"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/Microsoft.MicrosoftSolitaireCollection_4.6.2201.0_arm__8wekyb3d8bbwe/Win10/contrast-black/MicrosoftSolitaireSmallTile.scale-200_contrast-black.png",
+    "sha256": "d85cbeaf099cbadd6cd0dceb19bc0535357865cbd86a4b9ac225efd29f9684a0"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/Microsoft.MicrosoftSolitaireCollection_4.6.2201.0_arm__8wekyb3d8bbwe/Win10/contrast-black/MicrosoftSolitaireSmallTile.scale-240_contrast-black.png",
+    "sha256": "1e41f0094bc63ac326698618f1ad3ee8c42a886cd27a30748d345a7ae92fd75b"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/Microsoft.MicrosoftSolitaireCollection_4.6.2201.0_arm__8wekyb3d8bbwe/Win10/contrast-black/MicrosoftSolitaireSmallTile.scale-300_contrast-black.png",
+    "sha256": "8a9d6934e95beed0188e10e83a01d4b210838c3d6d63f17b5eef76980d071973"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/Microsoft.MicrosoftSolitaireCollection_4.6.2201.0_arm__8wekyb3d8bbwe/Win10/contrast-black/MicrosoftSolitaireSmallTile.scale-400_contrast-black.png",
+    "sha256": "2a155901b26367840b2c84d5a3bd5ca0018ea5900873a319ed20ea5465fbc004"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.MicrosoftSolitaireCollection_4.6.2201.0_arm__8wekyb3d8bbwe/Win10/contrast-black/MicrosoftSolitaireSplashScreen.scale-100_contrast-black.png",
+    "sha256": "1d1e59d0e00bc6c58b4d2ba2d475a7b32a65c1c5dc815925f39b4493f1997847"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/Microsoft.MicrosoftSolitaireCollection_4.6.2201.0_arm__8wekyb3d8bbwe/Win10/contrast-black/MicrosoftSolitaireSplashScreen.scale-200_contrast-black.png",
+    "sha256": "a4b53356e0a1e739e103934f027951bddd2781aabfde59e97330eeb664f1e5a2"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/Microsoft.MicrosoftSolitaireCollection_4.6.2201.0_arm__8wekyb3d8bbwe/Win10/contrast-black/MicrosoftSolitaireSplashScreen.scale-240_contrast-black.png",
+    "sha256": "a7bafce168d4869b92093bad4d81bbd2013f6a6d425cf6f17b935537fbf313cf"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/Microsoft.MicrosoftSolitaireCollection_4.6.2201.0_arm__8wekyb3d8bbwe/Win10/contrast-black/MicrosoftSolitaireSplashScreen.scale-300_contrast-black.png",
+    "sha256": "5914d8524e41fecae4e7d44fe8d63aaede2afcbed4deae44b419908cf4437e06"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/Microsoft.MicrosoftSolitaireCollection_4.6.2201.0_arm__8wekyb3d8bbwe/Win10/contrast-black/MicrosoftSolitaireSplashScreen.scale-400_contrast-black.png",
+    "sha256": "d49a28c5f11d198293a08d6db4bf75fc95d6d11f79a5fa22a4e20d598489e6a1"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.MicrosoftSolitaireCollection_4.6.2201.0_arm__8wekyb3d8bbwe/Win10/contrast-black/MicrosoftSolitaireStoreLogo.scale-100_contrast-black.png",
+    "sha256": "6e7e2852549b15349d6fae0285c000aaadd433b72e557f80b1fb2b9aff86c14b"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/Microsoft.MicrosoftSolitaireCollection_4.6.2201.0_arm__8wekyb3d8bbwe/Win10/contrast-black/MicrosoftSolitaireStoreLogo.scale-200_contrast-black.png",
+    "sha256": "5f02b0618a47e3860dd40ba0f2a4b2bfed2fc6d44d478a1ec7d7cae4ca85af76"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/Microsoft.MicrosoftSolitaireCollection_4.6.2201.0_arm__8wekyb3d8bbwe/Win10/contrast-black/MicrosoftSolitaireStoreLogo.scale-240_contrast-black.png",
+    "sha256": "9c83a63f8830638a11df5f99ff9d0907244f347c08a575da70e2f4e88832fd0f"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/Microsoft.MicrosoftSolitaireCollection_4.6.2201.0_arm__8wekyb3d8bbwe/Win10/contrast-black/MicrosoftSolitaireStoreLogo.scale-300_contrast-black.png",
+    "sha256": "b789e0fe7bb46e6f28e51418db23f4a896fa08f94d7dcc61ec3552b8b1e60d1e"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/Microsoft.MicrosoftSolitaireCollection_4.6.2201.0_arm__8wekyb3d8bbwe/Win10/contrast-black/MicrosoftSolitaireStoreLogo.scale-400_contrast-black.png",
+    "sha256": "8576ee4bcf72cc4e07159dee6ddc118d4d8fd7feab1732238ea4314b926d37e0"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.MicrosoftSolitaireCollection_4.6.2201.0_arm__8wekyb3d8bbwe/Win10/contrast-black/MicrosoftSolitaireWideTile.scale-100_contrast-black.png",
+    "sha256": "b0f694233a45709f576312a175ac8b6094d9d5f98bd91db524d08dc7ff3fb545"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/Microsoft.MicrosoftSolitaireCollection_4.6.2201.0_arm__8wekyb3d8bbwe/Win10/contrast-black/MicrosoftSolitaireWideTile.scale-200_contrast-black.png",
+    "sha256": "34fd5afe4da352f34e2cf24e213b738173dbcca332a03a8562431700a5bddff5"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/Microsoft.MicrosoftSolitaireCollection_4.6.2201.0_arm__8wekyb3d8bbwe/Win10/contrast-black/MicrosoftSolitaireWideTile.scale-240_contrast-black.png",
+    "sha256": "d93e33ea0f310793e7cf9968f33aacb525d9890069d8a35397ca41271dbbde5a"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/Microsoft.MicrosoftSolitaireCollection_4.6.2201.0_arm__8wekyb3d8bbwe/Win10/contrast-black/MicrosoftSolitaireWideTile.scale-300_contrast-black.png",
+    "sha256": "b37e6dd740f25115062337f45b11ba381de835acc4444fb20be698e5483b4e55"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/Microsoft.MicrosoftSolitaireCollection_4.6.2201.0_arm__8wekyb3d8bbwe/Win10/contrast-black/MicrosoftSolitaireWideTile.scale-400_contrast-black.png",
+    "sha256": "eec772be7c9ac43c766a2354b2f0dcd3b602d21c738791d38f32e0a18f36953b"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.MicrosoftSolitaireCollection_4.6.2201.0_arm__8wekyb3d8bbwe/Win10/contrast-white/MicrosoftSolitaireAppList.scale-100_contrast-white.png",
+    "sha256": "86675e03acca7da438da2f69c189084dc09df34cb6156a5267d70ec3cbafc5e5"
+  },
+  {
+    "path": "data/programs/windowsapps/microsoft.microsoftsolitairecollection_4.6.2201.0_arm__8wekyb3d8bbwe/win10/contrast-white/microsoftsolitaireapplist.scale-200_contrast-white.png",
+    "sha256": "bd41853e8efea2948c7bb36a00d6d7d3cd34f8035823daecceeb12d4b709dcbf"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/Microsoft.MicrosoftSolitaireCollection_4.6.2201.0_arm__8wekyb3d8bbwe/Win10/contrast-white/MicrosoftSolitaireAppList.scale-240_contrast-white.png",
+    "sha256": "046006ad0d524e96c3e045567962e65dd870834be861bf48d8efeab41881a7da"
+  },
+  {
+    "path": "data/programs/windowsapps/microsoft.microsoftsolitairecollection_4.6.2201.0_arm__8wekyb3d8bbwe/win10/contrast-white/microsoftsolitaireapplist.scale-300_contrast-white.png",
+    "sha256": "155fa6d30c8fc4887e67fb109a9f7795dccf9f6f5e3c1c2855fdda4f71289817"
+  },
+  {
+    "path": "data/programs/windowsapps/microsoft.microsoftsolitairecollection_4.6.2201.0_arm__8wekyb3d8bbwe/win10/contrast-white/microsoftsolitaireapplist.scale-400_contrast-white.png",
+    "sha256": "7602f9eb01e73382e251a0cf10130946f7ea8bd7d2a66451360c469b4957d048"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.MicrosoftSolitaireCollection_4.6.2201.0_arm__8wekyb3d8bbwe/Win10/contrast-white/MicrosoftSolitaireAppList.targetsize-16_altform-unplated_contrast-white.png",
+    "sha256": "23b26a142c197da3b74232ad01786f9c563feabe1695992c3088bba747b1daac"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.MicrosoftSolitaireCollection_4.6.2201.0_arm__8wekyb3d8bbwe/Win10/contrast-white/MicrosoftSolitaireAppList.targetsize-20_altform-unplated_contrast-white.png",
+    "sha256": "c921c1d080f10a85482d812fec136558a9484523e6323776eced4491b154d30a"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.MicrosoftSolitaireCollection_4.6.2201.0_arm__8wekyb3d8bbwe/Win10/contrast-white/MicrosoftSolitaireAppList.targetsize-24_altform-unplated_contrast-white.png",
+    "sha256": "d35a2d0c9042b92322c33e6454fe38aa6fc3819830b43e82c70d0f1034a7b674"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.MicrosoftSolitaireCollection_4.6.2201.0_arm__8wekyb3d8bbwe/Win10/contrast-white/MicrosoftSolitaireAppList.targetsize-256_altform-unplated_contrast-white.png",
+    "sha256": "aef92835b3f1a579f75afa1f82800b0e0e8225b4830bbd91a17be1b6d8f6eefe"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.MicrosoftSolitaireCollection_4.6.2201.0_arm__8wekyb3d8bbwe/Win10/contrast-white/MicrosoftSolitaireAppList.targetsize-30_altform-unplated_contrast-white.png",
+    "sha256": "a31e24108f694768b1c82fa60c51b82a4d5b1ab494700c248124e9364120da6f"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.MicrosoftSolitaireCollection_4.6.2201.0_arm__8wekyb3d8bbwe/Win10/contrast-white/MicrosoftSolitaireAppList.targetsize-32_altform-unplated_contrast-white.png",
+    "sha256": "d68fb35e232f824f0006e352d117bf3a9ab830fd1bb28f47ed1c626e9b2caf52"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.MicrosoftSolitaireCollection_4.6.2201.0_arm__8wekyb3d8bbwe/Win10/contrast-white/MicrosoftSolitaireAppList.targetsize-36_altform-unplated_contrast-white.png",
+    "sha256": "ae084095243b8c20cdb2b176d1d0065345d37242053c8fa72ff1a9c71b40014f"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.MicrosoftSolitaireCollection_4.6.2201.0_arm__8wekyb3d8bbwe/Win10/contrast-white/MicrosoftSolitaireAppList.targetsize-40_altform-unplated_contrast-white.png",
+    "sha256": "ca0f824011dd54468b26f9199aac1b03edc6204e46c8f0fef42ebb3c9aa7aa6b"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.MicrosoftSolitaireCollection_4.6.2201.0_arm__8wekyb3d8bbwe/Win10/contrast-white/MicrosoftSolitaireAppList.targetsize-48_altform-unplated_contrast-white.png",
+    "sha256": "0a83700c0a1695443ee225c3b61704832c97dea92ee234094fe3a71a8eed93bc"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.MicrosoftSolitaireCollection_4.6.2201.0_arm__8wekyb3d8bbwe/Win10/contrast-white/MicrosoftSolitaireAppList.targetsize-60_altform-unplated_contrast-white.png",
+    "sha256": "6711d3f575f3b0c300caba6ea09f8385bf0ffdb47d979424cb23cc981fba1b91"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.MicrosoftSolitaireCollection_4.6.2201.0_arm__8wekyb3d8bbwe/Win10/contrast-white/MicrosoftSolitaireAppList.targetsize-64_altform-unplated_contrast-white.png",
+    "sha256": "884a6a640cae483d9fd79da936a6c9f5588911308cbe4cad9a0d78e10f1d84f1"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.MicrosoftSolitaireCollection_4.6.2201.0_arm__8wekyb3d8bbwe/Win10/contrast-white/MicrosoftSolitaireAppList.targetsize-72_altform-unplated_contrast-white.png",
+    "sha256": "2c6b1d637f80c21870dfcdd1742ad49e187df383051d4dd39a5cce939ec5e521"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.MicrosoftSolitaireCollection_4.6.2201.0_arm__8wekyb3d8bbwe/Win10/contrast-white/MicrosoftSolitaireAppList.targetsize-80_altform-unplated_contrast-white.png",
+    "sha256": "758df3fc49d1c0086eaf021829d616d93a7ad1b6d48c8875ddb9f1c559a6d023"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.MicrosoftSolitaireCollection_4.6.2201.0_arm__8wekyb3d8bbwe/Win10/contrast-white/MicrosoftSolitaireAppList.targetsize-96_altform-unplated_contrast-white.png",
+    "sha256": "29c427910ff26187709af6322790a64b49d144a35194f1d8fe094f278674fb88"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.MicrosoftSolitaireCollection_4.6.2201.0_arm__8wekyb3d8bbwe/Win10/contrast-white/MicrosoftSolitaireLargeTile.scale-100_contrast-white.png",
+    "sha256": "523576426a655dba64a733b9d5fa458bb8134be8961937021d019fc65eebdbd0"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/Microsoft.MicrosoftSolitaireCollection_4.6.2201.0_arm__8wekyb3d8bbwe/Win10/contrast-white/MicrosoftSolitaireLargeTile.scale-200_contrast-white.png",
+    "sha256": "e895f940a1ed8fc4f72711dbbb62680992dad7206779804f77c8b27709052a8c"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/Microsoft.MicrosoftSolitaireCollection_4.6.2201.0_arm__8wekyb3d8bbwe/Win10/contrast-white/MicrosoftSolitaireLargeTile.scale-240_contrast-white.png",
+    "sha256": "345835b4db1cc57cc5d886de87b4b58c7bbc6b53ec9b61d8dd6cb101fe7d351e"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/Microsoft.MicrosoftSolitaireCollection_4.6.2201.0_arm__8wekyb3d8bbwe/Win10/contrast-white/MicrosoftSolitaireLargeTile.scale-300_contrast-white.png",
+    "sha256": "a725d477e42b25c092057b3e42f0bec53dbdc0e476a2083a93aaa6067dcd2469"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/Microsoft.MicrosoftSolitaireCollection_4.6.2201.0_arm__8wekyb3d8bbwe/Win10/contrast-white/MicrosoftSolitaireLargeTile.scale-400_contrast-white.png",
+    "sha256": "1f0662935031794a61233fa6521b5dce6e0033f906234211f3a37606c6f398ae"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.MicrosoftSolitaireCollection_4.6.2201.0_arm__8wekyb3d8bbwe/Win10/contrast-white/MicrosoftSolitaireMedTile.scale-100_contrast-white.png",
+    "sha256": "2c443c1e2cdec5fca99a930c58da9176532630e8d4089fbd1a3482302d9590ea"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/Microsoft.MicrosoftSolitaireCollection_4.6.2201.0_arm__8wekyb3d8bbwe/Win10/contrast-white/MicrosoftSolitaireMedTile.scale-200_contrast-white.png",
+    "sha256": "d0255cf1048b341b9f13d1b6a5e165aeab129027c5b78172e43aeaf84792b62d"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/Microsoft.MicrosoftSolitaireCollection_4.6.2201.0_arm__8wekyb3d8bbwe/Win10/contrast-white/MicrosoftSolitaireMedTile.scale-240_contrast-white.png",
+    "sha256": "8471cc4a204324316019951ce60a68bbf3ef284247c883f58a924d0b76da1d01"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/Microsoft.MicrosoftSolitaireCollection_4.6.2201.0_arm__8wekyb3d8bbwe/Win10/contrast-white/MicrosoftSolitaireMedTile.scale-300_contrast-white.png",
+    "sha256": "72acce17079ecdaf8404b0764356e215c4a4e8928a6fa26dde2a158b63331d45"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/Microsoft.MicrosoftSolitaireCollection_4.6.2201.0_arm__8wekyb3d8bbwe/Win10/contrast-white/MicrosoftSolitaireMedTile.scale-400_contrast-white.png",
+    "sha256": "ce9640424db1f3936547747e4004cd51279bc0fb5a42803ec7399098f9d05b78"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.MicrosoftSolitaireCollection_4.6.2201.0_arm__8wekyb3d8bbwe/Win10/contrast-white/MicrosoftSolitaireSmallTile.scale-100_contrast-white.png",
+    "sha256": "274907bf7b26a1e7824d1627f51e70caab350fe587e85e9ef10e90933dab36ef"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/Microsoft.MicrosoftSolitaireCollection_4.6.2201.0_arm__8wekyb3d8bbwe/Win10/contrast-white/MicrosoftSolitaireSmallTile.scale-200_contrast-white.png",
+    "sha256": "d85cbeaf099cbadd6cd0dceb19bc0535357865cbd86a4b9ac225efd29f9684a0"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/Microsoft.MicrosoftSolitaireCollection_4.6.2201.0_arm__8wekyb3d8bbwe/Win10/contrast-white/MicrosoftSolitaireSmallTile.scale-240_contrast-white.png",
+    "sha256": "1e41f0094bc63ac326698618f1ad3ee8c42a886cd27a30748d345a7ae92fd75b"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/Microsoft.MicrosoftSolitaireCollection_4.6.2201.0_arm__8wekyb3d8bbwe/Win10/contrast-white/MicrosoftSolitaireSmallTile.scale-300_contrast-white.png",
+    "sha256": "8a9d6934e95beed0188e10e83a01d4b210838c3d6d63f17b5eef76980d071973"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/Microsoft.MicrosoftSolitaireCollection_4.6.2201.0_arm__8wekyb3d8bbwe/Win10/contrast-white/MicrosoftSolitaireSmallTile.scale-400_contrast-white.png",
+    "sha256": "2a155901b26367840b2c84d5a3bd5ca0018ea5900873a319ed20ea5465fbc004"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.MicrosoftSolitaireCollection_4.6.2201.0_arm__8wekyb3d8bbwe/Win10/contrast-white/MicrosoftSolitaireSplashScreen.scale-100_contrast-white.png",
+    "sha256": "1d1e59d0e00bc6c58b4d2ba2d475a7b32a65c1c5dc815925f39b4493f1997847"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/Microsoft.MicrosoftSolitaireCollection_4.6.2201.0_arm__8wekyb3d8bbwe/Win10/contrast-white/MicrosoftSolitaireSplashScreen.scale-200_contrast-white.png",
+    "sha256": "a4b53356e0a1e739e103934f027951bddd2781aabfde59e97330eeb664f1e5a2"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/Microsoft.MicrosoftSolitaireCollection_4.6.2201.0_arm__8wekyb3d8bbwe/Win10/contrast-white/MicrosoftSolitaireSplashScreen.scale-240_contrast-white.png",
+    "sha256": "a7bafce168d4869b92093bad4d81bbd2013f6a6d425cf6f17b935537fbf313cf"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/Microsoft.MicrosoftSolitaireCollection_4.6.2201.0_arm__8wekyb3d8bbwe/Win10/contrast-white/MicrosoftSolitaireSplashScreen.scale-300_contrast-white.png",
+    "sha256": "5914d8524e41fecae4e7d44fe8d63aaede2afcbed4deae44b419908cf4437e06"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/Microsoft.MicrosoftSolitaireCollection_4.6.2201.0_arm__8wekyb3d8bbwe/Win10/contrast-white/MicrosoftSolitaireSplashScreen.scale-400_contrast-white.png",
+    "sha256": "d49a28c5f11d198293a08d6db4bf75fc95d6d11f79a5fa22a4e20d598489e6a1"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.MicrosoftSolitaireCollection_4.6.2201.0_arm__8wekyb3d8bbwe/Win10/contrast-white/MicrosoftSolitaireStoreLogo.scale-100_contrast-white.png",
+    "sha256": "6e7e2852549b15349d6fae0285c000aaadd433b72e557f80b1fb2b9aff86c14b"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/Microsoft.MicrosoftSolitaireCollection_4.6.2201.0_arm__8wekyb3d8bbwe/Win10/contrast-white/MicrosoftSolitaireStoreLogo.scale-200_contrast-white.png",
+    "sha256": "5f02b0618a47e3860dd40ba0f2a4b2bfed2fc6d44d478a1ec7d7cae4ca85af76"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/Microsoft.MicrosoftSolitaireCollection_4.6.2201.0_arm__8wekyb3d8bbwe/Win10/contrast-white/MicrosoftSolitaireStoreLogo.scale-240_contrast-white.png",
+    "sha256": "9c83a63f8830638a11df5f99ff9d0907244f347c08a575da70e2f4e88832fd0f"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/Microsoft.MicrosoftSolitaireCollection_4.6.2201.0_arm__8wekyb3d8bbwe/Win10/contrast-white/MicrosoftSolitaireStoreLogo.scale-300_contrast-white.png",
+    "sha256": "b789e0fe7bb46e6f28e51418db23f4a896fa08f94d7dcc61ec3552b8b1e60d1e"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/Microsoft.MicrosoftSolitaireCollection_4.6.2201.0_arm__8wekyb3d8bbwe/Win10/contrast-white/MicrosoftSolitaireStoreLogo.scale-400_contrast-white.png",
+    "sha256": "8576ee4bcf72cc4e07159dee6ddc118d4d8fd7feab1732238ea4314b926d37e0"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.MicrosoftSolitaireCollection_4.6.2201.0_arm__8wekyb3d8bbwe/Win10/contrast-white/MicrosoftSolitaireWideTile.scale-100_contrast-white.png",
+    "sha256": "b0f694233a45709f576312a175ac8b6094d9d5f98bd91db524d08dc7ff3fb545"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/Microsoft.MicrosoftSolitaireCollection_4.6.2201.0_arm__8wekyb3d8bbwe/Win10/contrast-white/MicrosoftSolitaireWideTile.scale-200_contrast-white.png",
+    "sha256": "34fd5afe4da352f34e2cf24e213b738173dbcca332a03a8562431700a5bddff5"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/Microsoft.MicrosoftSolitaireCollection_4.6.2201.0_arm__8wekyb3d8bbwe/Win10/contrast-white/MicrosoftSolitaireWideTile.scale-240_contrast-white.png",
+    "sha256": "d93e33ea0f310793e7cf9968f33aacb525d9890069d8a35397ca41271dbbde5a"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/Microsoft.MicrosoftSolitaireCollection_4.6.2201.0_arm__8wekyb3d8bbwe/Win10/contrast-white/MicrosoftSolitaireWideTile.scale-300_contrast-white.png",
+    "sha256": "b37e6dd740f25115062337f45b11ba381de835acc4444fb20be698e5483b4e55"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/Microsoft.MicrosoftSolitaireCollection_4.6.2201.0_arm__8wekyb3d8bbwe/Win10/contrast-white/MicrosoftSolitaireWideTile.scale-400_contrast-white.png",
+    "sha256": "eec772be7c9ac43c766a2354b2f0dcd3b602d21c738791d38f32e0a18f36953b"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.MicrosoftSolitaireCollection_4.6.2201.0_arm__8wekyb3d8bbwe/Win10/MicrosoftSolitaireAppList.scale-100.png",
+    "sha256": "86675e03acca7da438da2f69c189084dc09df34cb6156a5267d70ec3cbafc5e5"
+  },
+  {
+    "path": "data/programs/windowsapps/microsoft.microsoftsolitairecollection_4.6.2201.0_arm__8wekyb3d8bbwe/win10/microsoftsolitaireapplist.scale-200.png",
+    "sha256": "bd41853e8efea2948c7bb36a00d6d7d3cd34f8035823daecceeb12d4b709dcbf"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/Microsoft.MicrosoftSolitaireCollection_4.6.2201.0_arm__8wekyb3d8bbwe/Win10/MicrosoftSolitaireAppList.scale-240.png",
+    "sha256": "046006ad0d524e96c3e045567962e65dd870834be861bf48d8efeab41881a7da"
+  },
+  {
+    "path": "data/programs/windowsapps/microsoft.microsoftsolitairecollection_4.6.2201.0_arm__8wekyb3d8bbwe/win10/microsoftsolitaireapplist.scale-300.png",
+    "sha256": "155fa6d30c8fc4887e67fb109a9f7795dccf9f6f5e3c1c2855fdda4f71289817"
+  },
+  {
+    "path": "data/programs/windowsapps/microsoft.microsoftsolitairecollection_4.6.2201.0_arm__8wekyb3d8bbwe/win10/microsoftsolitaireapplist.scale-400.png",
+    "sha256": "7602f9eb01e73382e251a0cf10130946f7ea8bd7d2a66451360c469b4957d048"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.MicrosoftSolitaireCollection_4.6.2201.0_arm__8wekyb3d8bbwe/Win10/MicrosoftSolitaireAppList.targetsize-16.png",
+    "sha256": "23b26a142c197da3b74232ad01786f9c563feabe1695992c3088bba747b1daac"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.MicrosoftSolitaireCollection_4.6.2201.0_arm__8wekyb3d8bbwe/Win10/MicrosoftSolitaireAppList.targetsize-16_altform-unplated.png",
+    "sha256": "23b26a142c197da3b74232ad01786f9c563feabe1695992c3088bba747b1daac"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.MicrosoftSolitaireCollection_4.6.2201.0_arm__8wekyb3d8bbwe/Win10/MicrosoftSolitaireAppList.targetsize-16_contrast-black.png",
+    "sha256": "23b26a142c197da3b74232ad01786f9c563feabe1695992c3088bba747b1daac"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.MicrosoftSolitaireCollection_4.6.2201.0_arm__8wekyb3d8bbwe/Win10/MicrosoftSolitaireAppList.targetsize-16_contrast-white.png",
+    "sha256": "23b26a142c197da3b74232ad01786f9c563feabe1695992c3088bba747b1daac"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.MicrosoftSolitaireCollection_4.6.2201.0_arm__8wekyb3d8bbwe/Win10/MicrosoftSolitaireAppList.targetsize-20.png",
+    "sha256": "c921c1d080f10a85482d812fec136558a9484523e6323776eced4491b154d30a"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.MicrosoftSolitaireCollection_4.6.2201.0_arm__8wekyb3d8bbwe/Win10/MicrosoftSolitaireAppList.targetsize-20_altform-unplated.png",
+    "sha256": "c921c1d080f10a85482d812fec136558a9484523e6323776eced4491b154d30a"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.MicrosoftSolitaireCollection_4.6.2201.0_arm__8wekyb3d8bbwe/Win10/MicrosoftSolitaireAppList.targetsize-24.png",
+    "sha256": "d35a2d0c9042b92322c33e6454fe38aa6fc3819830b43e82c70d0f1034a7b674"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.MicrosoftSolitaireCollection_4.6.2201.0_arm__8wekyb3d8bbwe/Win10/MicrosoftSolitaireAppList.targetsize-24_altform-unplated.png",
+    "sha256": "d35a2d0c9042b92322c33e6454fe38aa6fc3819830b43e82c70d0f1034a7b674"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.MicrosoftSolitaireCollection_4.6.2201.0_arm__8wekyb3d8bbwe/Win10/MicrosoftSolitaireAppList.targetsize-24_contrast-black.png",
+    "sha256": "d35a2d0c9042b92322c33e6454fe38aa6fc3819830b43e82c70d0f1034a7b674"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.MicrosoftSolitaireCollection_4.6.2201.0_arm__8wekyb3d8bbwe/Win10/MicrosoftSolitaireAppList.targetsize-24_contrast-white.png",
+    "sha256": "d35a2d0c9042b92322c33e6454fe38aa6fc3819830b43e82c70d0f1034a7b674"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.MicrosoftSolitaireCollection_4.6.2201.0_arm__8wekyb3d8bbwe/Win10/MicrosoftSolitaireAppList.targetsize-256.png",
+    "sha256": "aef92835b3f1a579f75afa1f82800b0e0e8225b4830bbd91a17be1b6d8f6eefe"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.MicrosoftSolitaireCollection_4.6.2201.0_arm__8wekyb3d8bbwe/Win10/MicrosoftSolitaireAppList.targetsize-256_altform-unplated.png",
+    "sha256": "aef92835b3f1a579f75afa1f82800b0e0e8225b4830bbd91a17be1b6d8f6eefe"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.MicrosoftSolitaireCollection_4.6.2201.0_arm__8wekyb3d8bbwe/Win10/MicrosoftSolitaireAppList.targetsize-256_contrast-black.png",
+    "sha256": "aef92835b3f1a579f75afa1f82800b0e0e8225b4830bbd91a17be1b6d8f6eefe"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.MicrosoftSolitaireCollection_4.6.2201.0_arm__8wekyb3d8bbwe/Win10/MicrosoftSolitaireAppList.targetsize-256_contrast-white.png",
+    "sha256": "aef92835b3f1a579f75afa1f82800b0e0e8225b4830bbd91a17be1b6d8f6eefe"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.MicrosoftSolitaireCollection_4.6.2201.0_arm__8wekyb3d8bbwe/Win10/MicrosoftSolitaireAppList.targetsize-30.png",
+    "sha256": "a31e24108f694768b1c82fa60c51b82a4d5b1ab494700c248124e9364120da6f"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.MicrosoftSolitaireCollection_4.6.2201.0_arm__8wekyb3d8bbwe/Win10/MicrosoftSolitaireAppList.targetsize-30_altform-unplated.png",
+    "sha256": "a31e24108f694768b1c82fa60c51b82a4d5b1ab494700c248124e9364120da6f"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.MicrosoftSolitaireCollection_4.6.2201.0_arm__8wekyb3d8bbwe/Win10/MicrosoftSolitaireAppList.targetsize-32.png",
+    "sha256": "d68fb35e232f824f0006e352d117bf3a9ab830fd1bb28f47ed1c626e9b2caf52"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.MicrosoftSolitaireCollection_4.6.2201.0_arm__8wekyb3d8bbwe/Win10/MicrosoftSolitaireAppList.targetsize-32_altform-unplated.png",
+    "sha256": "d68fb35e232f824f0006e352d117bf3a9ab830fd1bb28f47ed1c626e9b2caf52"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.MicrosoftSolitaireCollection_4.6.2201.0_arm__8wekyb3d8bbwe/Win10/MicrosoftSolitaireAppList.targetsize-32_contrast-black.png",
+    "sha256": "d68fb35e232f824f0006e352d117bf3a9ab830fd1bb28f47ed1c626e9b2caf52"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.MicrosoftSolitaireCollection_4.6.2201.0_arm__8wekyb3d8bbwe/Win10/MicrosoftSolitaireAppList.targetsize-32_contrast-white.png",
+    "sha256": "d68fb35e232f824f0006e352d117bf3a9ab830fd1bb28f47ed1c626e9b2caf52"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.MicrosoftSolitaireCollection_4.6.2201.0_arm__8wekyb3d8bbwe/Win10/MicrosoftSolitaireAppList.targetsize-36.png",
+    "sha256": "ae084095243b8c20cdb2b176d1d0065345d37242053c8fa72ff1a9c71b40014f"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.MicrosoftSolitaireCollection_4.6.2201.0_arm__8wekyb3d8bbwe/Win10/MicrosoftSolitaireAppList.targetsize-36_altform-unplated.png",
+    "sha256": "ae084095243b8c20cdb2b176d1d0065345d37242053c8fa72ff1a9c71b40014f"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.MicrosoftSolitaireCollection_4.6.2201.0_arm__8wekyb3d8bbwe/Win10/MicrosoftSolitaireAppList.targetsize-40.png",
+    "sha256": "ca0f824011dd54468b26f9199aac1b03edc6204e46c8f0fef42ebb3c9aa7aa6b"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.MicrosoftSolitaireCollection_4.6.2201.0_arm__8wekyb3d8bbwe/Win10/MicrosoftSolitaireAppList.targetsize-40_altform-unplated.png",
+    "sha256": "ca0f824011dd54468b26f9199aac1b03edc6204e46c8f0fef42ebb3c9aa7aa6b"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.MicrosoftSolitaireCollection_4.6.2201.0_arm__8wekyb3d8bbwe/Win10/MicrosoftSolitaireAppList.targetsize-48.png",
+    "sha256": "0a83700c0a1695443ee225c3b61704832c97dea92ee234094fe3a71a8eed93bc"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.MicrosoftSolitaireCollection_4.6.2201.0_arm__8wekyb3d8bbwe/Win10/MicrosoftSolitaireAppList.targetsize-48_altform-unplated.png",
+    "sha256": "0a83700c0a1695443ee225c3b61704832c97dea92ee234094fe3a71a8eed93bc"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.MicrosoftSolitaireCollection_4.6.2201.0_arm__8wekyb3d8bbwe/Win10/MicrosoftSolitaireAppList.targetsize-48_contrast-black.png",
+    "sha256": "0a83700c0a1695443ee225c3b61704832c97dea92ee234094fe3a71a8eed93bc"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.MicrosoftSolitaireCollection_4.6.2201.0_arm__8wekyb3d8bbwe/Win10/MicrosoftSolitaireAppList.targetsize-48_contrast-white.png",
+    "sha256": "0a83700c0a1695443ee225c3b61704832c97dea92ee234094fe3a71a8eed93bc"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.MicrosoftSolitaireCollection_4.6.2201.0_arm__8wekyb3d8bbwe/Win10/MicrosoftSolitaireAppList.targetsize-60.png",
+    "sha256": "6711d3f575f3b0c300caba6ea09f8385bf0ffdb47d979424cb23cc981fba1b91"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.MicrosoftSolitaireCollection_4.6.2201.0_arm__8wekyb3d8bbwe/Win10/MicrosoftSolitaireAppList.targetsize-60_altform-unplated.png",
+    "sha256": "6711d3f575f3b0c300caba6ea09f8385bf0ffdb47d979424cb23cc981fba1b91"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.MicrosoftSolitaireCollection_4.6.2201.0_arm__8wekyb3d8bbwe/Win10/MicrosoftSolitaireAppList.targetsize-64.png",
+    "sha256": "884a6a640cae483d9fd79da936a6c9f5588911308cbe4cad9a0d78e10f1d84f1"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.MicrosoftSolitaireCollection_4.6.2201.0_arm__8wekyb3d8bbwe/Win10/MicrosoftSolitaireAppList.targetsize-64_altform-unplated.png",
+    "sha256": "884a6a640cae483d9fd79da936a6c9f5588911308cbe4cad9a0d78e10f1d84f1"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.MicrosoftSolitaireCollection_4.6.2201.0_arm__8wekyb3d8bbwe/Win10/MicrosoftSolitaireAppList.targetsize-72.png",
+    "sha256": "2c6b1d637f80c21870dfcdd1742ad49e187df383051d4dd39a5cce939ec5e521"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.MicrosoftSolitaireCollection_4.6.2201.0_arm__8wekyb3d8bbwe/Win10/MicrosoftSolitaireAppList.targetsize-72_altform-unplated.png",
+    "sha256": "2c6b1d637f80c21870dfcdd1742ad49e187df383051d4dd39a5cce939ec5e521"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.MicrosoftSolitaireCollection_4.6.2201.0_arm__8wekyb3d8bbwe/Win10/MicrosoftSolitaireAppList.targetsize-80.png",
+    "sha256": "758df3fc49d1c0086eaf021829d616d93a7ad1b6d48c8875ddb9f1c559a6d023"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.MicrosoftSolitaireCollection_4.6.2201.0_arm__8wekyb3d8bbwe/Win10/MicrosoftSolitaireAppList.targetsize-80_altform-unplated.png",
+    "sha256": "758df3fc49d1c0086eaf021829d616d93a7ad1b6d48c8875ddb9f1c559a6d023"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.MicrosoftSolitaireCollection_4.6.2201.0_arm__8wekyb3d8bbwe/Win10/MicrosoftSolitaireAppList.targetsize-96.png",
+    "sha256": "29c427910ff26187709af6322790a64b49d144a35194f1d8fe094f278674fb88"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.MicrosoftSolitaireCollection_4.6.2201.0_arm__8wekyb3d8bbwe/Win10/MicrosoftSolitaireAppList.targetsize-96_altform-unplated.png",
+    "sha256": "29c427910ff26187709af6322790a64b49d144a35194f1d8fe094f278674fb88"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.MicrosoftSolitaireCollection_4.6.2201.0_arm__8wekyb3d8bbwe/Win10/MicrosoftSolitaireLargeTile.scale-100.png",
+    "sha256": "523576426a655dba64a733b9d5fa458bb8134be8961937021d019fc65eebdbd0"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/Microsoft.MicrosoftSolitaireCollection_4.6.2201.0_arm__8wekyb3d8bbwe/Win10/MicrosoftSolitaireLargeTile.scale-200.png",
+    "sha256": "e895f940a1ed8fc4f72711dbbb62680992dad7206779804f77c8b27709052a8c"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/Microsoft.MicrosoftSolitaireCollection_4.6.2201.0_arm__8wekyb3d8bbwe/Win10/MicrosoftSolitaireLargeTile.scale-240.png",
+    "sha256": "345835b4db1cc57cc5d886de87b4b58c7bbc6b53ec9b61d8dd6cb101fe7d351e"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/Microsoft.MicrosoftSolitaireCollection_4.6.2201.0_arm__8wekyb3d8bbwe/Win10/MicrosoftSolitaireLargeTile.scale-300.png",
+    "sha256": "a725d477e42b25c092057b3e42f0bec53dbdc0e476a2083a93aaa6067dcd2469"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/Microsoft.MicrosoftSolitaireCollection_4.6.2201.0_arm__8wekyb3d8bbwe/Win10/MicrosoftSolitaireLargeTile.scale-400.png",
+    "sha256": "1f0662935031794a61233fa6521b5dce6e0033f906234211f3a37606c6f398ae"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.MicrosoftSolitaireCollection_4.6.2201.0_arm__8wekyb3d8bbwe/Win10/MicrosoftSolitaireMedTile.scale-100.png",
+    "sha256": "2c443c1e2cdec5fca99a930c58da9176532630e8d4089fbd1a3482302d9590ea"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/Microsoft.MicrosoftSolitaireCollection_4.6.2201.0_arm__8wekyb3d8bbwe/Win10/MicrosoftSolitaireMedTile.scale-200.png",
+    "sha256": "d0255cf1048b341b9f13d1b6a5e165aeab129027c5b78172e43aeaf84792b62d"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/Microsoft.MicrosoftSolitaireCollection_4.6.2201.0_arm__8wekyb3d8bbwe/Win10/MicrosoftSolitaireMedTile.scale-240.png",
+    "sha256": "8471cc4a204324316019951ce60a68bbf3ef284247c883f58a924d0b76da1d01"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/Microsoft.MicrosoftSolitaireCollection_4.6.2201.0_arm__8wekyb3d8bbwe/Win10/MicrosoftSolitaireMedTile.scale-300.png",
+    "sha256": "72acce17079ecdaf8404b0764356e215c4a4e8928a6fa26dde2a158b63331d45"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/Microsoft.MicrosoftSolitaireCollection_4.6.2201.0_arm__8wekyb3d8bbwe/Win10/MicrosoftSolitaireMedTile.scale-400.png",
+    "sha256": "ce9640424db1f3936547747e4004cd51279bc0fb5a42803ec7399098f9d05b78"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.MicrosoftSolitaireCollection_4.6.2201.0_arm__8wekyb3d8bbwe/Win10/MicrosoftSolitaireSmallTile.scale-100.png",
+    "sha256": "274907bf7b26a1e7824d1627f51e70caab350fe587e85e9ef10e90933dab36ef"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/Microsoft.MicrosoftSolitaireCollection_4.6.2201.0_arm__8wekyb3d8bbwe/Win10/MicrosoftSolitaireSmallTile.scale-200.png",
+    "sha256": "d85cbeaf099cbadd6cd0dceb19bc0535357865cbd86a4b9ac225efd29f9684a0"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/Microsoft.MicrosoftSolitaireCollection_4.6.2201.0_arm__8wekyb3d8bbwe/Win10/MicrosoftSolitaireSmallTile.scale-240.png",
+    "sha256": "1e41f0094bc63ac326698618f1ad3ee8c42a886cd27a30748d345a7ae92fd75b"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/Microsoft.MicrosoftSolitaireCollection_4.6.2201.0_arm__8wekyb3d8bbwe/Win10/MicrosoftSolitaireSmallTile.scale-300.png",
+    "sha256": "8a9d6934e95beed0188e10e83a01d4b210838c3d6d63f17b5eef76980d071973"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/Microsoft.MicrosoftSolitaireCollection_4.6.2201.0_arm__8wekyb3d8bbwe/Win10/MicrosoftSolitaireSmallTile.scale-400.png",
+    "sha256": "2a155901b26367840b2c84d5a3bd5ca0018ea5900873a319ed20ea5465fbc004"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.MicrosoftSolitaireCollection_4.6.2201.0_arm__8wekyb3d8bbwe/Win10/MicrosoftSolitaireSplashScreen.scale-100.png",
+    "sha256": "1d1e59d0e00bc6c58b4d2ba2d475a7b32a65c1c5dc815925f39b4493f1997847"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/Microsoft.MicrosoftSolitaireCollection_4.6.2201.0_arm__8wekyb3d8bbwe/Win10/MicrosoftSolitaireSplashScreen.scale-200.png",
+    "sha256": "a4b53356e0a1e739e103934f027951bddd2781aabfde59e97330eeb664f1e5a2"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/Microsoft.MicrosoftSolitaireCollection_4.6.2201.0_arm__8wekyb3d8bbwe/Win10/MicrosoftSolitaireSplashScreen.scale-240.png",
+    "sha256": "a7bafce168d4869b92093bad4d81bbd2013f6a6d425cf6f17b935537fbf313cf"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/Microsoft.MicrosoftSolitaireCollection_4.6.2201.0_arm__8wekyb3d8bbwe/Win10/MicrosoftSolitaireSplashScreen.scale-300.png",
+    "sha256": "5914d8524e41fecae4e7d44fe8d63aaede2afcbed4deae44b419908cf4437e06"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/Microsoft.MicrosoftSolitaireCollection_4.6.2201.0_arm__8wekyb3d8bbwe/Win10/MicrosoftSolitaireSplashScreen.scale-400.png",
+    "sha256": "d49a28c5f11d198293a08d6db4bf75fc95d6d11f79a5fa22a4e20d598489e6a1"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.MicrosoftSolitaireCollection_4.6.2201.0_arm__8wekyb3d8bbwe/Win10/MicrosoftSolitaireStoreLogo.scale-100.png",
+    "sha256": "6e7e2852549b15349d6fae0285c000aaadd433b72e557f80b1fb2b9aff86c14b"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/Microsoft.MicrosoftSolitaireCollection_4.6.2201.0_arm__8wekyb3d8bbwe/Win10/MicrosoftSolitaireStoreLogo.scale-200.png",
+    "sha256": "5f02b0618a47e3860dd40ba0f2a4b2bfed2fc6d44d478a1ec7d7cae4ca85af76"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/Microsoft.MicrosoftSolitaireCollection_4.6.2201.0_arm__8wekyb3d8bbwe/Win10/MicrosoftSolitaireStoreLogo.scale-240.png",
+    "sha256": "9c83a63f8830638a11df5f99ff9d0907244f347c08a575da70e2f4e88832fd0f"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/Microsoft.MicrosoftSolitaireCollection_4.6.2201.0_arm__8wekyb3d8bbwe/Win10/MicrosoftSolitaireStoreLogo.scale-300.png",
+    "sha256": "b789e0fe7bb46e6f28e51418db23f4a896fa08f94d7dcc61ec3552b8b1e60d1e"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/Microsoft.MicrosoftSolitaireCollection_4.6.2201.0_arm__8wekyb3d8bbwe/Win10/MicrosoftSolitaireStoreLogo.scale-400.png",
+    "sha256": "8576ee4bcf72cc4e07159dee6ddc118d4d8fd7feab1732238ea4314b926d37e0"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.MicrosoftSolitaireCollection_4.6.2201.0_arm__8wekyb3d8bbwe/Win10/MicrosoftSolitaireWideTile.scale-100.png",
+    "sha256": "b0f694233a45709f576312a175ac8b6094d9d5f98bd91db524d08dc7ff3fb545"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/Microsoft.MicrosoftSolitaireCollection_4.6.2201.0_arm__8wekyb3d8bbwe/Win10/MicrosoftSolitaireWideTile.scale-200.png",
+    "sha256": "34fd5afe4da352f34e2cf24e213b738173dbcca332a03a8562431700a5bddff5"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/Microsoft.MicrosoftSolitaireCollection_4.6.2201.0_arm__8wekyb3d8bbwe/Win10/MicrosoftSolitaireWideTile.scale-240.png",
+    "sha256": "d93e33ea0f310793e7cf9968f33aacb525d9890069d8a35397ca41271dbbde5a"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/Microsoft.MicrosoftSolitaireCollection_4.6.2201.0_arm__8wekyb3d8bbwe/Win10/MicrosoftSolitaireWideTile.scale-300.png",
+    "sha256": "b37e6dd740f25115062337f45b11ba381de835acc4444fb20be698e5483b4e55"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/Microsoft.MicrosoftSolitaireCollection_4.6.2201.0_arm__8wekyb3d8bbwe/Win10/MicrosoftSolitaireWideTile.scale-400.png",
+    "sha256": "eec772be7c9ac43c766a2354b2f0dcd3b602d21c738791d38f32e0a18f36953b"
+  },
+  {
     "path": "Data/Programs/WindowsApps/microsoft.microsoftwallet_2.3.17311.0_arm__8wekyb3d8bbwe/Assets/walletapplist.scale-200.png",
     "sha256": "849ac4430066c565a22f8685b9143b9d883cde684305cd769317b5e70f911d2e"
   },
@@ -2100,6 +2928,1050 @@
     "sha256": "48a6cfe5d753995161f205f95f9e018ec591a9746ba4eb43e1295b45eb264398"
   },
   {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.Excel_16002.13801.20040.0_arm__8wekyb3d8bbwe/images/contrast-black/ExcelAppList.scale-100.png",
+    "sha256": "79d2046bcd59e7c66d0e3374d54c3e4635433059ae3049876c49ffe1f51ee1ce"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.Excel_16002.13801.20040.0_arm__8wekyb3d8bbwe/images/contrast-black/ExcelAppList.scale-125.png",
+    "sha256": "e054af0f87bbbc18b6a6cbca59c04cf565defd975290d5c5d38390a9366a9b0f"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.Excel_16002.13801.20040.0_arm__8wekyb3d8bbwe/images/contrast-black/ExcelAppList.scale-150.png",
+    "sha256": "66f808fb4c36f965737cc616df50cb8d6fb7e3009fef1de188ad151399ad01bb"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.Excel_16002.13801.20040.0_arm__8wekyb3d8bbwe/images/contrast-black/ExcelAppList.scale-200.png",
+    "sha256": "ae7f70fde733a676bc6d3d76abd75eb2786d7fce291a1ecfb5e4f4019bc5d362"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.Excel_16002.13801.20040.0_arm__8wekyb3d8bbwe/images/contrast-black/ExcelAppList.scale-400.png",
+    "sha256": "52f757ddc5bb8bbeb8f460fdfab19c750935005ac048432d781c9addec5f5efb"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.Excel_16002.13801.20040.0_arm__8wekyb3d8bbwe/images/contrast-black/ExcelAppList.targetsize-16.png",
+    "sha256": "5a66945d784f7199114e9a8bbc12496545277f77ce1c02629746bdc42112c05e"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.Excel_16002.13801.20040.0_arm__8wekyb3d8bbwe/images/contrast-black/ExcelAppList.targetsize-16_altform-unplated.png",
+    "sha256": "fd0fff468a0b0aba6f065b86f997bcba5b31be3b5c4be48fb5dd9ae995ff2726"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.Excel_16002.13801.20040.0_arm__8wekyb3d8bbwe/images/contrast-black/ExcelAppList.targetsize-20_altform-unplated.png",
+    "sha256": "a1c1836653e71a0ca5b4bc10e1a780129de096680b538d9e809fe59d915af89c"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.Excel_16002.13801.20040.0_arm__8wekyb3d8bbwe/images/contrast-black/ExcelAppList.targetsize-24.png",
+    "sha256": "19793c0875971918fe375237f4b522a83822c6674d38f23b8a8f50ef1f5976ea"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.Excel_16002.13801.20040.0_arm__8wekyb3d8bbwe/images/contrast-black/ExcelAppList.targetsize-24_altform-unplated.png",
+    "sha256": "bf7f0b4ea4452fc76cf0e85c2edb312f7ef50e48be7cddf33a745020a85ae95b"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.Excel_16002.13801.20040.0_arm__8wekyb3d8bbwe/images/contrast-black/ExcelAppList.targetsize-256.png",
+    "sha256": "b42756076d9b7f5db0fb53061144b8c56678ac6d01d2446ffb29140c9d98f6fe"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.Excel_16002.13801.20040.0_arm__8wekyb3d8bbwe/images/contrast-black/ExcelAppList.targetsize-30_altform-unplated.png",
+    "sha256": "1e0b27cbfa27c1589de5d4ff4ac445363238a300695b257a704250118f0f416e"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.Excel_16002.13801.20040.0_arm__8wekyb3d8bbwe/images/contrast-black/ExcelAppList.targetsize-32.png",
+    "sha256": "2a5e9911f6c6e831efca1b0c8857d9e5ea647baf3943ad191fe1a1c24cbcaa0d"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.Excel_16002.13801.20040.0_arm__8wekyb3d8bbwe/images/contrast-black/ExcelAppList.targetsize-32_altform-unplated.png",
+    "sha256": "a22c7a1cdaf2231d443df07ecf0f0774ffdc87a72be9026369e5aa3f22147fbe"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.Excel_16002.13801.20040.0_arm__8wekyb3d8bbwe/images/contrast-black/ExcelAppList.targetsize-36_altform-unplated.png",
+    "sha256": "b7a0d627157564f2a9fb9f42bb30150a3e9b990f1738594724c08261fb4c330e"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.Excel_16002.13801.20040.0_arm__8wekyb3d8bbwe/images/contrast-black/ExcelAppList.targetsize-40_altform-unplated.png",
+    "sha256": "1778e9a2f78fbf41cdac861887ab08f4f04f04ed2e2a2c946bbd84ff3ac0a1f2"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.Excel_16002.13801.20040.0_arm__8wekyb3d8bbwe/images/contrast-black/ExcelAppList.targetsize-48.png",
+    "sha256": "720a78167ebc8d7f6bca70430e7d83fce764c3320967d2aad52c80c9c642eb02"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.Excel_16002.13801.20040.0_arm__8wekyb3d8bbwe/images/contrast-black/ExcelAppList.targetsize-48_altform-unplated.png",
+    "sha256": "c89cd1ba86a5083a862d948f6397db0159bfdec55376dd1237cf0b26c1cae081"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.Excel_16002.13801.20040.0_arm__8wekyb3d8bbwe/images/contrast-black/ExcelAppList.targetsize-60_altform-unplated.png",
+    "sha256": "e4e14101a80ddf7f9a08e7893474c50ee802f4b3297604b74a56695890d26247"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.Excel_16002.13801.20040.0_arm__8wekyb3d8bbwe/images/contrast-black/ExcelAppList.targetsize-72_altform-unplated.png",
+    "sha256": "8e9f859c32885d426944ff710075c2b702236a02a94ea80aeb3e3b98e85595c4"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.Excel_16002.13801.20040.0_arm__8wekyb3d8bbwe/images/contrast-black/ExcelMediumLogo.scale-100.png",
+    "sha256": "a0302dd5bdb535e9eda19698f5a5192ae9f6b54e806568fb7f2c97c95d6cdcbd"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.Excel_16002.13801.20040.0_arm__8wekyb3d8bbwe/images/contrast-black/ExcelMediumLogo.scale-125.png",
+    "sha256": "cd08cf2b2fdb5c4aa0d5abada4d48ed60877caf5fa63b3a54dc026f3f3cc630f"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.Excel_16002.13801.20040.0_arm__8wekyb3d8bbwe/images/contrast-black/ExcelMediumLogo.scale-150.png",
+    "sha256": "8abc8e36e5c29caefbf6f7ebb199d05f04baefc86e707f38fea46c1987e8e001"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.Excel_16002.13801.20040.0_arm__8wekyb3d8bbwe/images/contrast-black/ExcelMediumLogo.scale-200.png",
+    "sha256": "6ebc9d3d48691fb6123e6f0921212a00f718cbaf9b178b815e4f10abe55c84f2"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.Excel_16002.13801.20040.0_arm__8wekyb3d8bbwe/images/contrast-black/ExcelMediumLogo.scale-400.png",
+    "sha256": "884cf618e8d63aa373609d56a72f3c561fcc3cadf04579fbfc640f5f3f3b06a3"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.Excel_16002.13801.20040.0_arm__8wekyb3d8bbwe/images/contrast-black/ExcelSmallLogo.scale-100.png",
+    "sha256": "3e601749f0295b3769ea67c661def62524e25cf3985cba4519c86ceda67bdfc2"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.Excel_16002.13801.20040.0_arm__8wekyb3d8bbwe/images/contrast-black/ExcelSmallLogo.scale-125.png",
+    "sha256": "b04f18b763d6aef4c5368fe08184e37379700c906a484061329f1c26b8d0fe6e"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.Excel_16002.13801.20040.0_arm__8wekyb3d8bbwe/images/contrast-black/ExcelSmallLogo.scale-150.png",
+    "sha256": "d4fc1880020085ab0e4e591ca27c82de5087e480a3ad969aaffb0f52d26c8a93"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.Excel_16002.13801.20040.0_arm__8wekyb3d8bbwe/images/contrast-black/ExcelSmallLogo.scale-200.png",
+    "sha256": "a9a03aca537fc548393c1f305e609ea3b1a979448aad23354468a68287c99d8f"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.Excel_16002.13801.20040.0_arm__8wekyb3d8bbwe/images/contrast-black/ExcelSmallLogo.scale-400.png",
+    "sha256": "4f7100ebd74c3897a054b7b080ce252176c345f01f45756ba38fd0ada90a5d14"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.Excel_16002.13801.20040.0_arm__8wekyb3d8bbwe/images/contrast-black/ExcelSplashScreen.scale-100.png",
+    "sha256": "f4077b37ac034d7cd8df4f954cd807aa9139c1b813ce51bd762d1a40b6c973df"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.Excel_16002.13801.20040.0_arm__8wekyb3d8bbwe/images/contrast-black/ExcelSplashScreen.scale-125.png",
+    "sha256": "00f2c58ce772eba958e3434f35094887cb3aa5f419ba710a503db991c003ddf5"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.Excel_16002.13801.20040.0_arm__8wekyb3d8bbwe/images/contrast-black/ExcelSplashScreen.scale-150.png",
+    "sha256": "eae731abc030dabc7a95e5076c785e532f4253d5717b3893dab66037907ea156"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.Excel_16002.13801.20040.0_arm__8wekyb3d8bbwe/images/contrast-black/ExcelSplashScreen.scale-200.png",
+    "sha256": "17ad9a57440fb56d6b0c2ab6f4db66e6292a8cc66bc3f93a76362ae784a7e7e5"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.Excel_16002.13801.20040.0_arm__8wekyb3d8bbwe/images/contrast-black/ExcelSplashScreen.scale-250.png",
+    "sha256": "50e9c39ae83c7bdceb55ffc1af81082677bce23c1ee657bc184cb1dc5ed15970"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.Excel_16002.13801.20040.0_arm__8wekyb3d8bbwe/images/contrast-black/ExcelSplashScreen.scale-300.png",
+    "sha256": "567f6ec2cb6f426a1acb62ea3d6af45333466a4dc1840a75f5ae7f884f1f7be5"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.Excel_16002.13801.20040.0_arm__8wekyb3d8bbwe/images/contrast-black/ExcelSplashScreen.scale-400.png",
+    "sha256": "8e2e437f7dab004952e8f3e52e0fa137c613a419b64221f3c61e68bf5eb40e4c"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.Excel_16002.13801.20040.0_arm__8wekyb3d8bbwe/images/contrast-black/ExcelWideLogo.scale-100.png",
+    "sha256": "76df1f6655bb2a7c48a8833dfeba6555ce582bfa96d56c7878d85bc05dbc56c2"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.Excel_16002.13801.20040.0_arm__8wekyb3d8bbwe/images/contrast-black/ExcelWideLogo.scale-125.png",
+    "sha256": "1f09d1de60cc30521676e24c03ec1161fdf0dfb8d0bd463c64d0ce37b2e4d5d7"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.Excel_16002.13801.20040.0_arm__8wekyb3d8bbwe/images/contrast-black/ExcelWideLogo.scale-150.png",
+    "sha256": "a852e158e336ae3ae94c78ae3aff591bb6ab65a4f6a3d8c9014458618206cbaf"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.Excel_16002.13801.20040.0_arm__8wekyb3d8bbwe/images/contrast-black/ExcelWideLogo.scale-200.png",
+    "sha256": "5610d5269a977f328477274a2b5b1b50c2cd7d183879fdb599bb36f02b80489e"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.Excel_16002.13801.20040.0_arm__8wekyb3d8bbwe/images/contrast-black/ExcelWideLogo.scale-400.png",
+    "sha256": "312f3a853e77564d3706f2120d1ddd573f432c3a70d5a6d0decf9e3700901e14"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.Excel_16002.13801.20040.0_arm__8wekyb3d8bbwe/images/contrast-white/ExcelAppList.scale-100.png",
+    "sha256": "79d2046bcd59e7c66d0e3374d54c3e4635433059ae3049876c49ffe1f51ee1ce"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.Excel_16002.13801.20040.0_arm__8wekyb3d8bbwe/images/contrast-white/ExcelAppList.scale-125.png",
+    "sha256": "e054af0f87bbbc18b6a6cbca59c04cf565defd975290d5c5d38390a9366a9b0f"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.Excel_16002.13801.20040.0_arm__8wekyb3d8bbwe/images/contrast-white/ExcelAppList.scale-150.png",
+    "sha256": "66f808fb4c36f965737cc616df50cb8d6fb7e3009fef1de188ad151399ad01bb"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.Excel_16002.13801.20040.0_arm__8wekyb3d8bbwe/images/contrast-white/ExcelAppList.scale-200.png",
+    "sha256": "ae7f70fde733a676bc6d3d76abd75eb2786d7fce291a1ecfb5e4f4019bc5d362"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.Excel_16002.13801.20040.0_arm__8wekyb3d8bbwe/images/contrast-white/ExcelAppList.scale-400.png",
+    "sha256": "52f757ddc5bb8bbeb8f460fdfab19c750935005ac048432d781c9addec5f5efb"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.Excel_16002.13801.20040.0_arm__8wekyb3d8bbwe/images/contrast-white/ExcelAppList.targetsize-16.png",
+    "sha256": "5a66945d784f7199114e9a8bbc12496545277f77ce1c02629746bdc42112c05e"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.Excel_16002.13801.20040.0_arm__8wekyb3d8bbwe/images/contrast-white/ExcelAppList.targetsize-16_altform-unplated.png",
+    "sha256": "fd0fff468a0b0aba6f065b86f997bcba5b31be3b5c4be48fb5dd9ae995ff2726"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.Excel_16002.13801.20040.0_arm__8wekyb3d8bbwe/images/contrast-white/ExcelAppList.targetsize-20_altform-unplated.png",
+    "sha256": "a1c1836653e71a0ca5b4bc10e1a780129de096680b538d9e809fe59d915af89c"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.Excel_16002.13801.20040.0_arm__8wekyb3d8bbwe/images/contrast-white/ExcelAppList.targetsize-24.png",
+    "sha256": "19793c0875971918fe375237f4b522a83822c6674d38f23b8a8f50ef1f5976ea"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.Excel_16002.13801.20040.0_arm__8wekyb3d8bbwe/images/contrast-white/ExcelAppList.targetsize-24_altform-unplated.png",
+    "sha256": "bf7f0b4ea4452fc76cf0e85c2edb312f7ef50e48be7cddf33a745020a85ae95b"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.Excel_16002.13801.20040.0_arm__8wekyb3d8bbwe/images/contrast-white/ExcelAppList.targetsize-256.png",
+    "sha256": "b42756076d9b7f5db0fb53061144b8c56678ac6d01d2446ffb29140c9d98f6fe"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.Excel_16002.13801.20040.0_arm__8wekyb3d8bbwe/images/contrast-white/ExcelAppList.targetsize-30_altform-unplated.png",
+    "sha256": "1e0b27cbfa27c1589de5d4ff4ac445363238a300695b257a704250118f0f416e"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.Excel_16002.13801.20040.0_arm__8wekyb3d8bbwe/images/contrast-white/ExcelAppList.targetsize-32.png",
+    "sha256": "2a5e9911f6c6e831efca1b0c8857d9e5ea647baf3943ad191fe1a1c24cbcaa0d"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.Excel_16002.13801.20040.0_arm__8wekyb3d8bbwe/images/contrast-white/ExcelAppList.targetsize-32_altform-unplated.png",
+    "sha256": "a22c7a1cdaf2231d443df07ecf0f0774ffdc87a72be9026369e5aa3f22147fbe"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.Excel_16002.13801.20040.0_arm__8wekyb3d8bbwe/images/contrast-white/ExcelAppList.targetsize-36_altform-unplated.png",
+    "sha256": "b7a0d627157564f2a9fb9f42bb30150a3e9b990f1738594724c08261fb4c330e"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.Excel_16002.13801.20040.0_arm__8wekyb3d8bbwe/images/contrast-white/ExcelAppList.targetsize-40_altform-unplated.png",
+    "sha256": "1778e9a2f78fbf41cdac861887ab08f4f04f04ed2e2a2c946bbd84ff3ac0a1f2"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.Excel_16002.13801.20040.0_arm__8wekyb3d8bbwe/images/contrast-white/ExcelAppList.targetsize-48.png",
+    "sha256": "720a78167ebc8d7f6bca70430e7d83fce764c3320967d2aad52c80c9c642eb02"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.Excel_16002.13801.20040.0_arm__8wekyb3d8bbwe/images/contrast-white/ExcelAppList.targetsize-48_altform-unplated.png",
+    "sha256": "c89cd1ba86a5083a862d948f6397db0159bfdec55376dd1237cf0b26c1cae081"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.Excel_16002.13801.20040.0_arm__8wekyb3d8bbwe/images/contrast-white/ExcelAppList.targetsize-60_altform-unplated.png",
+    "sha256": "e4e14101a80ddf7f9a08e7893474c50ee802f4b3297604b74a56695890d26247"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.Excel_16002.13801.20040.0_arm__8wekyb3d8bbwe/images/contrast-white/ExcelAppList.targetsize-72_altform-unplated.png",
+    "sha256": "8e9f859c32885d426944ff710075c2b702236a02a94ea80aeb3e3b98e85595c4"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.Excel_16002.13801.20040.0_arm__8wekyb3d8bbwe/images/contrast-white/ExcelMediumLogo.scale-100.png",
+    "sha256": "a0302dd5bdb535e9eda19698f5a5192ae9f6b54e806568fb7f2c97c95d6cdcbd"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.Excel_16002.13801.20040.0_arm__8wekyb3d8bbwe/images/contrast-white/ExcelMediumLogo.scale-125.png",
+    "sha256": "cd08cf2b2fdb5c4aa0d5abada4d48ed60877caf5fa63b3a54dc026f3f3cc630f"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.Excel_16002.13801.20040.0_arm__8wekyb3d8bbwe/images/contrast-white/ExcelMediumLogo.scale-150.png",
+    "sha256": "8abc8e36e5c29caefbf6f7ebb199d05f04baefc86e707f38fea46c1987e8e001"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.Excel_16002.13801.20040.0_arm__8wekyb3d8bbwe/images/contrast-white/ExcelMediumLogo.scale-200.png",
+    "sha256": "6ebc9d3d48691fb6123e6f0921212a00f718cbaf9b178b815e4f10abe55c84f2"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.Excel_16002.13801.20040.0_arm__8wekyb3d8bbwe/images/contrast-white/ExcelMediumLogo.scale-400.png",
+    "sha256": "884cf618e8d63aa373609d56a72f3c561fcc3cadf04579fbfc640f5f3f3b06a3"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.Excel_16002.13801.20040.0_arm__8wekyb3d8bbwe/images/contrast-white/ExcelSmallLogo.scale-100.png",
+    "sha256": "3e601749f0295b3769ea67c661def62524e25cf3985cba4519c86ceda67bdfc2"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.Excel_16002.13801.20040.0_arm__8wekyb3d8bbwe/images/contrast-white/ExcelSmallLogo.scale-125.png",
+    "sha256": "b04f18b763d6aef4c5368fe08184e37379700c906a484061329f1c26b8d0fe6e"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.Excel_16002.13801.20040.0_arm__8wekyb3d8bbwe/images/contrast-white/ExcelSmallLogo.scale-150.png",
+    "sha256": "d4fc1880020085ab0e4e591ca27c82de5087e480a3ad969aaffb0f52d26c8a93"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.Excel_16002.13801.20040.0_arm__8wekyb3d8bbwe/images/contrast-white/ExcelSmallLogo.scale-200.png",
+    "sha256": "a9a03aca537fc548393c1f305e609ea3b1a979448aad23354468a68287c99d8f"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.Excel_16002.13801.20040.0_arm__8wekyb3d8bbwe/images/contrast-white/ExcelSmallLogo.scale-400.png",
+    "sha256": "4f7100ebd74c3897a054b7b080ce252176c345f01f45756ba38fd0ada90a5d14"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.Excel_16002.13801.20040.0_arm__8wekyb3d8bbwe/images/contrast-white/ExcelSplashScreen.scale-100.png",
+    "sha256": "f4077b37ac034d7cd8df4f954cd807aa9139c1b813ce51bd762d1a40b6c973df"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.Excel_16002.13801.20040.0_arm__8wekyb3d8bbwe/images/contrast-white/ExcelSplashScreen.scale-125.png",
+    "sha256": "00f2c58ce772eba958e3434f35094887cb3aa5f419ba710a503db991c003ddf5"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.Excel_16002.13801.20040.0_arm__8wekyb3d8bbwe/images/contrast-white/ExcelSplashScreen.scale-150.png",
+    "sha256": "eae731abc030dabc7a95e5076c785e532f4253d5717b3893dab66037907ea156"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.Excel_16002.13801.20040.0_arm__8wekyb3d8bbwe/images/contrast-white/ExcelSplashScreen.scale-200.png",
+    "sha256": "17ad9a57440fb56d6b0c2ab6f4db66e6292a8cc66bc3f93a76362ae784a7e7e5"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.Excel_16002.13801.20040.0_arm__8wekyb3d8bbwe/images/contrast-white/ExcelSplashScreen.scale-250.png",
+    "sha256": "50e9c39ae83c7bdceb55ffc1af81082677bce23c1ee657bc184cb1dc5ed15970"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.Excel_16002.13801.20040.0_arm__8wekyb3d8bbwe/images/contrast-white/ExcelSplashScreen.scale-300.png",
+    "sha256": "567f6ec2cb6f426a1acb62ea3d6af45333466a4dc1840a75f5ae7f884f1f7be5"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.Excel_16002.13801.20040.0_arm__8wekyb3d8bbwe/images/contrast-white/ExcelSplashScreen.scale-400.png",
+    "sha256": "8e2e437f7dab004952e8f3e52e0fa137c613a419b64221f3c61e68bf5eb40e4c"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.Excel_16002.13801.20040.0_arm__8wekyb3d8bbwe/images/contrast-white/ExcelWideLogo.scale-100.png",
+    "sha256": "76df1f6655bb2a7c48a8833dfeba6555ce582bfa96d56c7878d85bc05dbc56c2"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.Excel_16002.13801.20040.0_arm__8wekyb3d8bbwe/images/contrast-white/ExcelWideLogo.scale-125.png",
+    "sha256": "1f09d1de60cc30521676e24c03ec1161fdf0dfb8d0bd463c64d0ce37b2e4d5d7"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.Excel_16002.13801.20040.0_arm__8wekyb3d8bbwe/images/contrast-white/ExcelWideLogo.scale-150.png",
+    "sha256": "a852e158e336ae3ae94c78ae3aff591bb6ab65a4f6a3d8c9014458618206cbaf"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.Excel_16002.13801.20040.0_arm__8wekyb3d8bbwe/images/contrast-white/ExcelWideLogo.scale-200.png",
+    "sha256": "5610d5269a977f328477274a2b5b1b50c2cd7d183879fdb599bb36f02b80489e"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.Excel_16002.13801.20040.0_arm__8wekyb3d8bbwe/images/contrast-white/ExcelWideLogo.scale-400.png",
+    "sha256": "312f3a853e77564d3706f2120d1ddd573f432c3a70d5a6d0decf9e3700901e14"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.OneNote_16002.13530.20030.0_arm__8wekyb3d8bbwe/images/contrast-black/OneNoteAppList.scale-100.png",
+    "sha256": "151548f6228e3005b35b871756019c29bfddb950c8cc0686e26c8598b51a6c2e"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.OneNote_16002.13530.20030.0_arm__8wekyb3d8bbwe/images/contrast-black/OneNoteAppList.scale-125.png",
+    "sha256": "cf5b4cd16e7523c9a7b4b140d6331c78d425f871c1bfb124198ee99e8c7b9534"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.OneNote_16002.13530.20030.0_arm__8wekyb3d8bbwe/images/contrast-black/OneNoteAppList.scale-150.png",
+    "sha256": "a8bc28bc5954990a21454091d7e1b5bdb2d4e2a867e8341ff799cb544017c6f3"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.OneNote_16002.13530.20030.0_arm__8wekyb3d8bbwe/images/contrast-black/OneNoteAppList.scale-200.png",
+    "sha256": "8041b3c7dc768f8155eb91f1ee1e8748e0b70cd4e20525f544b0f6ede5f2dbed"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.OneNote_16002.13530.20030.0_arm__8wekyb3d8bbwe/images/contrast-black/OneNoteAppList.scale-400.png",
+    "sha256": "e47394955a285c2e80f28560bfcbc36361a25335a4b272266e3298e753dbba31"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.OneNote_16002.13530.20030.0_arm__8wekyb3d8bbwe/images/contrast-black/OneNoteAppList.targetsize-16.png",
+    "sha256": "c4a9fc48fbcea6452dd8bddfa59b5068e116d6c51900e5009165d20df1697044"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.OneNote_16002.13530.20030.0_arm__8wekyb3d8bbwe/images/contrast-black/OneNoteAppList.targetsize-16_altform-unplated.png",
+    "sha256": "917c50141eb8b2373fc053d6b4d6abb72dd0bbf776898c9d96a3705654cc542f"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.OneNote_16002.13530.20030.0_arm__8wekyb3d8bbwe/images/contrast-black/OneNoteAppList.targetsize-20_altform-unplated.png",
+    "sha256": "6f3d329b1179892a9eb08822ce9cf83c2a60fc3f7df55e6e3f7fd75748cb665d"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.OneNote_16002.13530.20030.0_arm__8wekyb3d8bbwe/images/contrast-black/OneNoteAppList.targetsize-24.png",
+    "sha256": "e533ef6f209ff3045d3cea18053713342c6e67da497b38570b6f3d1e7c2f0823"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.OneNote_16002.13530.20030.0_arm__8wekyb3d8bbwe/images/contrast-black/OneNoteAppList.targetsize-24_altform-unplated.png",
+    "sha256": "7f00d0199597d2522cba2947c77036e3891816a43605bf70e98094b895834bda"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.OneNote_16002.13530.20030.0_arm__8wekyb3d8bbwe/images/contrast-black/OneNoteAppList.targetsize-256.png",
+    "sha256": "49ff994be507258121388bc78e86d42f7a601584e364bf663300b58af35b6124"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.OneNote_16002.13530.20030.0_arm__8wekyb3d8bbwe/images/contrast-black/OneNoteAppList.targetsize-30_altform-unplated.png",
+    "sha256": "5cf982e10f65f8cdaa63ce5f06934883095759c3283badbc7c2d61fbecaba2db"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.OneNote_16002.13530.20030.0_arm__8wekyb3d8bbwe/images/contrast-black/OneNoteAppList.targetsize-32.png",
+    "sha256": "9dc5ff67590d3d84a32a8132baddda4bf4da44c0b8c8db5d901ed8b423ed8b94"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.OneNote_16002.13530.20030.0_arm__8wekyb3d8bbwe/images/contrast-black/OneNoteAppList.targetsize-32_altform-unplated.png",
+    "sha256": "ce517badd531547f6fc022238004e5f47b4698314a7c75ab6f662fc0c098f45e"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.OneNote_16002.13530.20030.0_arm__8wekyb3d8bbwe/images/contrast-black/OneNoteAppList.targetsize-36_altform-unplated.png",
+    "sha256": "029f2358b116a73691614d9c863f25bb4bc84a550de7ad701fb900f54ac57d96"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.OneNote_16002.13530.20030.0_arm__8wekyb3d8bbwe/images/contrast-black/OneNoteAppList.targetsize-40_altform-unplated.png",
+    "sha256": "79c2e2bd12081cda46b8d5e1db639993f74b392a9c0f99c2876597e24c9a1bef"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.OneNote_16002.13530.20030.0_arm__8wekyb3d8bbwe/images/contrast-black/OneNoteAppList.targetsize-48.png",
+    "sha256": "c5398588f3b9f3f490db5f136c2f6b376e53753c8cac83c110970476d7a1f2b1"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.OneNote_16002.13530.20030.0_arm__8wekyb3d8bbwe/images/contrast-black/OneNoteAppList.targetsize-48_altform-unplated.png",
+    "sha256": "16d3a52ad013e9ea241b64d2146245dd6857113ccffbfce19e532b62bd705ec7"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.OneNote_16002.13530.20030.0_arm__8wekyb3d8bbwe/images/contrast-black/OneNoteAppList.targetsize-54_altform-unplated.png",
+    "sha256": "a502c7e4129b94543b10e2652284d4466a7f18890eca3ff11510ba50062171c9"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.OneNote_16002.13530.20030.0_arm__8wekyb3d8bbwe/images/contrast-black/OneNoteAppList.targetsize-60_altform-unplated.png",
+    "sha256": "c151b3c6abd3bc8d02af4bd5f5d79b67aa82b829ee03c1b7138621fedafb285a"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.OneNote_16002.13530.20030.0_arm__8wekyb3d8bbwe/images/contrast-black/OneNoteAppList.targetsize-64_altform-unplated.png",
+    "sha256": "6fe471c615ea11bd312301768548e3cb5a22bed4e2ddf5cc97685f3f6fb051af"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.OneNote_16002.13530.20030.0_arm__8wekyb3d8bbwe/images/contrast-black/OneNoteAppList.targetsize-72_altform-unplated.png",
+    "sha256": "4a4cc25357ebdf9537fc99b53f220c7d250d2b06834f36de253c00b3ab35079e"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.OneNote_16002.13530.20030.0_arm__8wekyb3d8bbwe/images/contrast-black/OneNoteAppList.targetsize-80_altform-unplated.png",
+    "sha256": "9cea2bf77a3765a606fc798c6885a1af520b6f3c9c671143c079cc302dc1b02b"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.OneNote_16002.13530.20030.0_arm__8wekyb3d8bbwe/images/contrast-black/OneNoteAppList.targetsize-96_altform-unplated.png",
+    "sha256": "4a317bd37da8db6c71b89bfc86d2e1f465e5f81a2e0cc06ccd8809ab85d974e3"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.OneNote_16002.13530.20030.0_arm__8wekyb3d8bbwe/images/contrast-black/OneNoteMediumTile.scale-100.png",
+    "sha256": "d1c8498d5c05d17f346adc2a1231a866837aa0b19005551dbdfe43f87d78f068"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.OneNote_16002.13530.20030.0_arm__8wekyb3d8bbwe/images/contrast-black/OneNoteMediumTile.scale-125.png",
+    "sha256": "c09ec1f845adf0ffc8ba00235203f54814e879f86d4720f49325a4236938cba9"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.OneNote_16002.13530.20030.0_arm__8wekyb3d8bbwe/images/contrast-black/OneNoteMediumTile.scale-150.png",
+    "sha256": "993057c28ec7a28430fe586e0473e5bd69157500e2ff8b61ba479dbbe35e5959"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.OneNote_16002.13530.20030.0_arm__8wekyb3d8bbwe/images/contrast-black/OneNoteMediumTile.scale-200.png",
+    "sha256": "311317902e03ce00a937270834b598751a3c52e62e3df15d9cc0ce6938f602c6"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.OneNote_16002.13530.20030.0_arm__8wekyb3d8bbwe/images/contrast-black/OneNoteMediumTile.scale-400.png",
+    "sha256": "1c45c9c8f1ed9983c4a2b27238f0bf3b0d6ecce49af4bdeec6fbbcbd145c7b31"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.OneNote_16002.13530.20030.0_arm__8wekyb3d8bbwe/images/contrast-black/OneNoteSmallTile.scale-100.png",
+    "sha256": "0aed5334c2b167141c64cbb34984047467b1d7578250a09cf7f745ab9c28afba"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.OneNote_16002.13530.20030.0_arm__8wekyb3d8bbwe/images/contrast-black/OneNoteSmallTile.scale-125.png",
+    "sha256": "3fa402669678d440916fa732a82d5fdebba98ebc69979191e55017e2ec5910c8"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.OneNote_16002.13530.20030.0_arm__8wekyb3d8bbwe/images/contrast-black/OneNoteSmallTile.scale-150.png",
+    "sha256": "0796c07c7275a9826120d759b3fc1c426030edbf5ae952b8ba9a11e929f40b77"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.OneNote_16002.13530.20030.0_arm__8wekyb3d8bbwe/images/contrast-black/OneNoteSmallTile.scale-200.png",
+    "sha256": "d0213393c6d5ea82a0c50d2b3ae24166b0256de284783f3b02588f6369d7fff3"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.OneNote_16002.13530.20030.0_arm__8wekyb3d8bbwe/images/contrast-black/OneNoteSmallTile.scale-400.png",
+    "sha256": "b74be93d4302b5c29333641a8ae64986fcb299d22df62fc89bb963f38c429ba2"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.OneNote_16002.13530.20030.0_arm__8wekyb3d8bbwe/images/contrast-black/OneNoteSplashLogo.scale-100.png",
+    "sha256": "c6079d65033de716af3be7943f623150976d84104e668ec3514f3dff73a3dc66"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.OneNote_16002.13530.20030.0_arm__8wekyb3d8bbwe/images/contrast-black/OneNoteSplashLogo.scale-125.png",
+    "sha256": "d4b4fe122219f989fd770ac91ea563b42589fee9a406c1c407f1bdb0759bfad3"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.OneNote_16002.13530.20030.0_arm__8wekyb3d8bbwe/images/contrast-black/OneNoteSplashLogo.scale-150.png",
+    "sha256": "9b785f30ef3c4cfe77cc0ab06aaa9550d03d478c98762a977aa0284408ca14f6"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.OneNote_16002.13530.20030.0_arm__8wekyb3d8bbwe/images/contrast-black/OneNoteSplashLogo.scale-200.png",
+    "sha256": "320690f8f0ce379a74c01de69aadc9106f83d9914226436dc74fcfb3e605955f"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.OneNote_16002.13530.20030.0_arm__8wekyb3d8bbwe/images/contrast-black/OneNoteSplashLogo.scale-250.png",
+    "sha256": "e13cbe05915c1fa7b7073a9e2dd1fdda2a768051491f740ba375616eb181027e"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.OneNote_16002.13530.20030.0_arm__8wekyb3d8bbwe/images/contrast-black/OneNoteSplashLogo.scale-300.png",
+    "sha256": "4481e48825b9bb00d15f0a064ba6cc3267bb92b40f12977e975aad170b15f272"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.OneNote_16002.13530.20030.0_arm__8wekyb3d8bbwe/images/contrast-black/OneNoteSplashLogo.scale-400.png",
+    "sha256": "754a2aaa2041054309948e35c0f9d624cfd10ddb3349359b2e06c0a8b1491212"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.OneNote_16002.13530.20030.0_arm__8wekyb3d8bbwe/images/contrast-black/OneNoteWideTile.scale-100.png",
+    "sha256": "8b314215aaedec3e5eaf310551b6fe900b4a7e940f9de69ad5a3e8a104f4a1a4"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.OneNote_16002.13530.20030.0_arm__8wekyb3d8bbwe/images/contrast-black/OneNoteWideTile.scale-125.png",
+    "sha256": "65bbb3a0e9a8a6d71c149dda3464279f43642b53ff030268a7cf96f690b5baec"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.OneNote_16002.13530.20030.0_arm__8wekyb3d8bbwe/images/contrast-black/OneNoteWideTile.scale-150.png",
+    "sha256": "7f9d57fb3183c0ab978d958e7dcf8228d7ec77aad0ad07cf5a5daecf7f02be9e"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.OneNote_16002.13530.20030.0_arm__8wekyb3d8bbwe/images/contrast-black/OneNoteWideTile.scale-200.png",
+    "sha256": "e14b8156b669a6241bcb8fcfec5526acc54817d20de23cd6b895718e51431bff"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.OneNote_16002.13530.20030.0_arm__8wekyb3d8bbwe/images/contrast-black/OneNoteWideTile.scale-400.png",
+    "sha256": "f127338c12bf36c06457e83e46bab8ccf9a67930ce300b18d5a890c925755e1e"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.OneNote_16002.13530.20030.0_arm__8wekyb3d8bbwe/images/contrast-white/OneNoteAppList.scale-100.png",
+    "sha256": "151548f6228e3005b35b871756019c29bfddb950c8cc0686e26c8598b51a6c2e"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.OneNote_16002.13530.20030.0_arm__8wekyb3d8bbwe/images/contrast-white/OneNoteAppList.scale-125.png",
+    "sha256": "cf5b4cd16e7523c9a7b4b140d6331c78d425f871c1bfb124198ee99e8c7b9534"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.OneNote_16002.13530.20030.0_arm__8wekyb3d8bbwe/images/contrast-white/OneNoteAppList.scale-150.png",
+    "sha256": "a8bc28bc5954990a21454091d7e1b5bdb2d4e2a867e8341ff799cb544017c6f3"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.OneNote_16002.13530.20030.0_arm__8wekyb3d8bbwe/images/contrast-white/OneNoteAppList.scale-200.png",
+    "sha256": "8041b3c7dc768f8155eb91f1ee1e8748e0b70cd4e20525f544b0f6ede5f2dbed"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.OneNote_16002.13530.20030.0_arm__8wekyb3d8bbwe/images/contrast-white/OneNoteAppList.scale-400.png",
+    "sha256": "e47394955a285c2e80f28560bfcbc36361a25335a4b272266e3298e753dbba31"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.OneNote_16002.13530.20030.0_arm__8wekyb3d8bbwe/images/contrast-white/OneNoteAppList.targetsize-16.png",
+    "sha256": "c4a9fc48fbcea6452dd8bddfa59b5068e116d6c51900e5009165d20df1697044"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.OneNote_16002.13530.20030.0_arm__8wekyb3d8bbwe/images/contrast-white/OneNoteAppList.targetsize-16_altform-unplated.png",
+    "sha256": "917c50141eb8b2373fc053d6b4d6abb72dd0bbf776898c9d96a3705654cc542f"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.OneNote_16002.13530.20030.0_arm__8wekyb3d8bbwe/images/contrast-white/OneNoteAppList.targetsize-20_altform-unplated.png",
+    "sha256": "6f3d329b1179892a9eb08822ce9cf83c2a60fc3f7df55e6e3f7fd75748cb665d"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.OneNote_16002.13530.20030.0_arm__8wekyb3d8bbwe/images/contrast-white/OneNoteAppList.targetsize-24.png",
+    "sha256": "e533ef6f209ff3045d3cea18053713342c6e67da497b38570b6f3d1e7c2f0823"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.OneNote_16002.13530.20030.0_arm__8wekyb3d8bbwe/images/contrast-white/OneNoteAppList.targetsize-24_altform-unplated.png",
+    "sha256": "7f00d0199597d2522cba2947c77036e3891816a43605bf70e98094b895834bda"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.OneNote_16002.13530.20030.0_arm__8wekyb3d8bbwe/images/contrast-white/OneNoteAppList.targetsize-256.png",
+    "sha256": "49ff994be507258121388bc78e86d42f7a601584e364bf663300b58af35b6124"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.OneNote_16002.13530.20030.0_arm__8wekyb3d8bbwe/images/contrast-white/OneNoteAppList.targetsize-256_altform-unplated.png",
+    "sha256": "b7206e64ea14e1c5a702b649e5d90a2c00c329304730e8be1e247539539067ab"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.OneNote_16002.13530.20030.0_arm__8wekyb3d8bbwe/images/contrast-white/OneNoteAppList.targetsize-30_altform-unplated.png",
+    "sha256": "5cf982e10f65f8cdaa63ce5f06934883095759c3283badbc7c2d61fbecaba2db"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.OneNote_16002.13530.20030.0_arm__8wekyb3d8bbwe/images/contrast-white/OneNoteAppList.targetsize-32.png",
+    "sha256": "9dc5ff67590d3d84a32a8132baddda4bf4da44c0b8c8db5d901ed8b423ed8b94"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.OneNote_16002.13530.20030.0_arm__8wekyb3d8bbwe/images/contrast-white/OneNoteAppList.targetsize-32_altform-unplated.png",
+    "sha256": "ce517badd531547f6fc022238004e5f47b4698314a7c75ab6f662fc0c098f45e"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.OneNote_16002.13530.20030.0_arm__8wekyb3d8bbwe/images/contrast-white/OneNoteAppList.targetsize-36_altform-unplated.png",
+    "sha256": "029f2358b116a73691614d9c863f25bb4bc84a550de7ad701fb900f54ac57d96"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.OneNote_16002.13530.20030.0_arm__8wekyb3d8bbwe/images/contrast-white/OneNoteAppList.targetsize-40_altform-unplated.png",
+    "sha256": "79c2e2bd12081cda46b8d5e1db639993f74b392a9c0f99c2876597e24c9a1bef"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.OneNote_16002.13530.20030.0_arm__8wekyb3d8bbwe/images/contrast-white/OneNoteAppList.targetsize-48.png",
+    "sha256": "c5398588f3b9f3f490db5f136c2f6b376e53753c8cac83c110970476d7a1f2b1"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.OneNote_16002.13530.20030.0_arm__8wekyb3d8bbwe/images/contrast-white/OneNoteAppList.targetsize-48_altform-unplated.png",
+    "sha256": "16d3a52ad013e9ea241b64d2146245dd6857113ccffbfce19e532b62bd705ec7"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.OneNote_16002.13530.20030.0_arm__8wekyb3d8bbwe/images/contrast-white/OneNoteAppList.targetsize-54_altform-unplated.png",
+    "sha256": "a502c7e4129b94543b10e2652284d4466a7f18890eca3ff11510ba50062171c9"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.OneNote_16002.13530.20030.0_arm__8wekyb3d8bbwe/images/contrast-white/OneNoteAppList.targetsize-60_altform-unplated.png",
+    "sha256": "c151b3c6abd3bc8d02af4bd5f5d79b67aa82b829ee03c1b7138621fedafb285a"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.OneNote_16002.13530.20030.0_arm__8wekyb3d8bbwe/images/contrast-white/OneNoteAppList.targetsize-64_altform-unplated.png",
+    "sha256": "6fe471c615ea11bd312301768548e3cb5a22bed4e2ddf5cc97685f3f6fb051af"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.OneNote_16002.13530.20030.0_arm__8wekyb3d8bbwe/images/contrast-white/OneNoteAppList.targetsize-72_altform-unplated.png",
+    "sha256": "4a4cc25357ebdf9537fc99b53f220c7d250d2b06834f36de253c00b3ab35079e"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.OneNote_16002.13530.20030.0_arm__8wekyb3d8bbwe/images/contrast-white/OneNoteAppList.targetsize-80_altform-unplated.png",
+    "sha256": "9cea2bf77a3765a606fc798c6885a1af520b6f3c9c671143c079cc302dc1b02b"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.OneNote_16002.13530.20030.0_arm__8wekyb3d8bbwe/images/contrast-white/OneNoteAppList.targetsize-96_altform-unplated.png",
+    "sha256": "4a317bd37da8db6c71b89bfc86d2e1f465e5f81a2e0cc06ccd8809ab85d974e3"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.OneNote_16002.13530.20030.0_arm__8wekyb3d8bbwe/images/contrast-white/OneNoteMediumTile.scale-100.png",
+    "sha256": "d1c8498d5c05d17f346adc2a1231a866837aa0b19005551dbdfe43f87d78f068"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.OneNote_16002.13530.20030.0_arm__8wekyb3d8bbwe/images/contrast-white/OneNoteMediumTile.scale-125.png",
+    "sha256": "c09ec1f845adf0ffc8ba00235203f54814e879f86d4720f49325a4236938cba9"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.OneNote_16002.13530.20030.0_arm__8wekyb3d8bbwe/images/contrast-white/OneNoteMediumTile.scale-150.png",
+    "sha256": "993057c28ec7a28430fe586e0473e5bd69157500e2ff8b61ba479dbbe35e5959"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.OneNote_16002.13530.20030.0_arm__8wekyb3d8bbwe/images/contrast-white/OneNoteMediumTile.scale-200.png",
+    "sha256": "311317902e03ce00a937270834b598751a3c52e62e3df15d9cc0ce6938f602c6"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.OneNote_16002.13530.20030.0_arm__8wekyb3d8bbwe/images/contrast-white/OneNoteMediumTile.scale-400.png",
+    "sha256": "1c45c9c8f1ed9983c4a2b27238f0bf3b0d6ecce49af4bdeec6fbbcbd145c7b31"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.OneNote_16002.13530.20030.0_arm__8wekyb3d8bbwe/images/contrast-white/OneNoteSmallTile.scale-100.png",
+    "sha256": "0aed5334c2b167141c64cbb34984047467b1d7578250a09cf7f745ab9c28afba"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.OneNote_16002.13530.20030.0_arm__8wekyb3d8bbwe/images/contrast-white/OneNoteSmallTile.scale-125.png",
+    "sha256": "3fa402669678d440916fa732a82d5fdebba98ebc69979191e55017e2ec5910c8"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.OneNote_16002.13530.20030.0_arm__8wekyb3d8bbwe/images/contrast-white/OneNoteSmallTile.scale-150.png",
+    "sha256": "0796c07c7275a9826120d759b3fc1c426030edbf5ae952b8ba9a11e929f40b77"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.OneNote_16002.13530.20030.0_arm__8wekyb3d8bbwe/images/contrast-white/OneNoteSmallTile.scale-200.png",
+    "sha256": "d0213393c6d5ea82a0c50d2b3ae24166b0256de284783f3b02588f6369d7fff3"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.OneNote_16002.13530.20030.0_arm__8wekyb3d8bbwe/images/contrast-white/OneNoteSmallTile.scale-400.png",
+    "sha256": "b74be93d4302b5c29333641a8ae64986fcb299d22df62fc89bb963f38c429ba2"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.OneNote_16002.13530.20030.0_arm__8wekyb3d8bbwe/images/contrast-white/OneNoteSplashLogo.scale-100.png",
+    "sha256": "c6079d65033de716af3be7943f623150976d84104e668ec3514f3dff73a3dc66"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.OneNote_16002.13530.20030.0_arm__8wekyb3d8bbwe/images/contrast-white/OneNoteSplashLogo.scale-125.png",
+    "sha256": "d4b4fe122219f989fd770ac91ea563b42589fee9a406c1c407f1bdb0759bfad3"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.OneNote_16002.13530.20030.0_arm__8wekyb3d8bbwe/images/contrast-white/OneNoteSplashLogo.scale-150.png",
+    "sha256": "9b785f30ef3c4cfe77cc0ab06aaa9550d03d478c98762a977aa0284408ca14f6"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.OneNote_16002.13530.20030.0_arm__8wekyb3d8bbwe/images/contrast-white/OneNoteSplashLogo.scale-200.png",
+    "sha256": "320690f8f0ce379a74c01de69aadc9106f83d9914226436dc74fcfb3e605955f"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.OneNote_16002.13530.20030.0_arm__8wekyb3d8bbwe/images/contrast-white/OneNoteSplashLogo.scale-250.png",
+    "sha256": "e13cbe05915c1fa7b7073a9e2dd1fdda2a768051491f740ba375616eb181027e"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.OneNote_16002.13530.20030.0_arm__8wekyb3d8bbwe/images/contrast-white/OneNoteSplashLogo.scale-300.png",
+    "sha256": "4481e48825b9bb00d15f0a064ba6cc3267bb92b40f12977e975aad170b15f272"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.OneNote_16002.13530.20030.0_arm__8wekyb3d8bbwe/images/contrast-white/OneNoteSplashLogo.scale-400.png",
+    "sha256": "754a2aaa2041054309948e35c0f9d624cfd10ddb3349359b2e06c0a8b1491212"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.OneNote_16002.13530.20030.0_arm__8wekyb3d8bbwe/images/contrast-white/OneNoteWideTile.scale-100.png",
+    "sha256": "8b314215aaedec3e5eaf310551b6fe900b4a7e940f9de69ad5a3e8a104f4a1a4"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.OneNote_16002.13530.20030.0_arm__8wekyb3d8bbwe/images/contrast-white/OneNoteWideTile.scale-125.png",
+    "sha256": "65bbb3a0e9a8a6d71c149dda3464279f43642b53ff030268a7cf96f690b5baec"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.OneNote_16002.13530.20030.0_arm__8wekyb3d8bbwe/images/contrast-white/OneNoteWideTile.scale-150.png",
+    "sha256": "7f9d57fb3183c0ab978d958e7dcf8228d7ec77aad0ad07cf5a5daecf7f02be9e"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.OneNote_16002.13530.20030.0_arm__8wekyb3d8bbwe/images/contrast-white/OneNoteWideTile.scale-200.png",
+    "sha256": "e14b8156b669a6241bcb8fcfec5526acc54817d20de23cd6b895718e51431bff"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.OneNote_16002.13530.20030.0_arm__8wekyb3d8bbwe/images/contrast-white/OneNoteWideTile.scale-400.png",
+    "sha256": "f127338c12bf36c06457e83e46bab8ccf9a67930ce300b18d5a890c925755e1e"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.Word_16002.13801.20040.0_arm__8wekyb3d8bbwe/images/contrast-black/WordImAppList.scale-100.png",
+    "sha256": "56125317a4840a88fdffb804c327c106ac6c2a02b2308670f9b66324e83f0a12"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.Word_16002.13801.20040.0_arm__8wekyb3d8bbwe/images/contrast-black/WordImAppList.scale-125.png",
+    "sha256": "4a32fbf2e4f23cd7c8553fbcf0ef59c3d957dcd2a2a1907fa2e3ddba9b963e1e"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.Word_16002.13801.20040.0_arm__8wekyb3d8bbwe/images/contrast-black/WordImAppList.scale-150.png",
+    "sha256": "99d4f0d8b78449f68b9ca04e5130d1dfa173b1671d9d8b85196d82d44b7510cb"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.Word_16002.13801.20040.0_arm__8wekyb3d8bbwe/images/contrast-black/WordImAppList.scale-200.png",
+    "sha256": "789a52d2d30cc542d6b2bd20cf5dabf5783b2b16a1e7adebbd31353743b05bfc"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.Word_16002.13801.20040.0_arm__8wekyb3d8bbwe/images/contrast-black/WordImAppList.scale-400.png",
+    "sha256": "050d7bd740aef66e1ba7e1c611061f2ac304551e92cba00bf28ef7efa1eccfdc"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.Word_16002.13801.20040.0_arm__8wekyb3d8bbwe/images/contrast-black/WordImAppList.targetsize-16.png",
+    "sha256": "2623c03efd806d99ba9d0dd1e7cc9d0b140754502c2fe82bb60312aa700ac693"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.Word_16002.13801.20040.0_arm__8wekyb3d8bbwe/images/contrast-black/WordImAppList.targetsize-16_altform-unplated.png",
+    "sha256": "5dd59826672099d25062f1718af2865e2eba647336ae86528c88c9e636a7cba9"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.Word_16002.13801.20040.0_arm__8wekyb3d8bbwe/images/contrast-black/WordImAppList.targetsize-20_altform-unplated.png",
+    "sha256": "2ad3c78d1cb4bc871b97808a7b78ee1c2de24edfbf7227dad5b92b527065ea05"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.Word_16002.13801.20040.0_arm__8wekyb3d8bbwe/images/contrast-black/WordImAppList.targetsize-24.png",
+    "sha256": "8d791bd71ff4bb9865ff600fc8f3e3a5a04aefada3234cc186b66b8ef3ff66be"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.Word_16002.13801.20040.0_arm__8wekyb3d8bbwe/images/contrast-black/WordImAppList.targetsize-24_altform-unplated.png",
+    "sha256": "1f6851b6aeae699806693ef3b2d8ed87b4bab0cf98a12ca4343b838da0f5545f"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.Word_16002.13801.20040.0_arm__8wekyb3d8bbwe/images/contrast-black/WordImAppList.targetsize-256.png",
+    "sha256": "043a46ec06f15a0dfbecad3ea145f3af2a709c3d19173d826960de80167e9ad6"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.Word_16002.13801.20040.0_arm__8wekyb3d8bbwe/images/contrast-black/WordImAppList.targetsize-30_altform-unplated.png",
+    "sha256": "5d1877358676e4b724daf01059f3e403e6cdf32891634718b347ac4aa02a0877"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.Word_16002.13801.20040.0_arm__8wekyb3d8bbwe/images/contrast-black/WordImAppList.targetsize-32.png",
+    "sha256": "3b6bbce1aea081d72b50886cfa12c47e16a1f5c4024598db027d099a50b7828a"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.Word_16002.13801.20040.0_arm__8wekyb3d8bbwe/images/contrast-black/WordImAppList.targetsize-32_altform-unplated.png",
+    "sha256": "6552c6ff1489b1d5284b47dd04dc87e190b6b5c635942d89f32d650170936de2"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.Word_16002.13801.20040.0_arm__8wekyb3d8bbwe/images/contrast-black/WordImAppList.targetsize-36_altform-unplated.png",
+    "sha256": "492a53450efe4fdc587151d715568b009fcbb13bbe179634345fa432bb87fd3a"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.Word_16002.13801.20040.0_arm__8wekyb3d8bbwe/images/contrast-black/WordImAppList.targetsize-40_altform-unplated.png",
+    "sha256": "482208f5c193cc4d0d3ecdaf7c12248bd79655572e69c3b520d915e42c3c4ae4"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.Word_16002.13801.20040.0_arm__8wekyb3d8bbwe/images/contrast-black/WordImAppList.targetsize-48.png",
+    "sha256": "cb1c501cf3605a3e4bef1e535bb09d15691f288babea49f14680aab8178039b1"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.Word_16002.13801.20040.0_arm__8wekyb3d8bbwe/images/contrast-black/WordImAppList.targetsize-48_altform-unplated.png",
+    "sha256": "d9b598daad712ebe80379dc39e00a1614e5aa7a0592d43abc181cf5688c04d21"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.Word_16002.13801.20040.0_arm__8wekyb3d8bbwe/images/contrast-black/WordImAppList.targetsize-60_altform-unplated.png",
+    "sha256": "5287cb3bf89701feaea4c84a8f7100ce40712f63d37efe51470876b7428fc30a"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.Word_16002.13801.20040.0_arm__8wekyb3d8bbwe/images/contrast-black/WordImAppList.targetsize-72_altform-unplated.png",
+    "sha256": "f4cd72939f7a94361656de87ea897729bfdd9f1d9acd4830ff732b7d4503e86d"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.Word_16002.13801.20040.0_arm__8wekyb3d8bbwe/images/contrast-black/WordImMediumLogo.scale-100.png",
+    "sha256": "30f919ecea78a77653676ed915ce4b931e92f78e8af61d2d99bbca4feccafb60"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.Word_16002.13801.20040.0_arm__8wekyb3d8bbwe/images/contrast-black/WordImMediumLogo.scale-125.png",
+    "sha256": "852bd2c9f4bfd09c200e413672d7a4a3166145328b1a0ea12db4d40f8592944a"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.Word_16002.13801.20040.0_arm__8wekyb3d8bbwe/images/contrast-black/WordImMediumLogo.scale-150.png",
+    "sha256": "41ed8355812b2e11423d45f1aa7d1ae10655eebd0a50f9ed52b15f84cc69b43e"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.Word_16002.13801.20040.0_arm__8wekyb3d8bbwe/images/contrast-black/WordImMediumLogo.scale-200.png",
+    "sha256": "f4b3cf6b3d622bda514a1f97655dfdea346c225c76387c3ac45234523631d4b0"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.Word_16002.13801.20040.0_arm__8wekyb3d8bbwe/images/contrast-black/WordImMediumLogo.scale-400.png",
+    "sha256": "8cee0ef176b4ea4e686f65505820702ce6f48f5d19cd05fdd55eaa48cd5e3b09"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.Word_16002.13801.20040.0_arm__8wekyb3d8bbwe/images/contrast-black/WordImSmallLogo.scale-100.png",
+    "sha256": "33d1bb92503fe0f7176a0f6087b5a6a2479f2b2499285bdfb6b58a6b577322a1"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.Word_16002.13801.20040.0_arm__8wekyb3d8bbwe/images/contrast-black/WordImSmallLogo.scale-125.png",
+    "sha256": "337af31c031ba493b18c64f26be9b82223d92af4b3f541fd0630a858f8754c61"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.Word_16002.13801.20040.0_arm__8wekyb3d8bbwe/images/contrast-black/WordImSmallLogo.scale-150.png",
+    "sha256": "61bd6800f812d617683a759b3a064423f2d7ed492918100df71347b3509dd040"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.Word_16002.13801.20040.0_arm__8wekyb3d8bbwe/images/contrast-black/WordImSmallLogo.scale-200.png",
+    "sha256": "5c19132cc72afdc911fa533d1ad4f27612e6a7f89e9bbbe0d0698cb9cd016449"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.Word_16002.13801.20040.0_arm__8wekyb3d8bbwe/images/contrast-black/WordImSmallLogo.scale-400.png",
+    "sha256": "777074c19c5c459cda50435279eaa6a32d1332d824bd55ead2623863c5d7933f"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.Word_16002.13801.20040.0_arm__8wekyb3d8bbwe/images/contrast-black/WordImSplash.scale-100.png",
+    "sha256": "f031865c6183ef297b93e3189f2d542c7892e9bd725c31d4a1223e085b37e3c3"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.Word_16002.13801.20040.0_arm__8wekyb3d8bbwe/images/contrast-black/WordImSplash.scale-125.png",
+    "sha256": "7d48502a9941c51453eb485d81c9dfc629034b0054437dcacb965c8855dcf730"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.Word_16002.13801.20040.0_arm__8wekyb3d8bbwe/images/contrast-black/WordImSplash.scale-150.png",
+    "sha256": "edc6ad593191caae4d947538dd1ef5118f06e1d0d5e9439a58b060927db09f10"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.Word_16002.13801.20040.0_arm__8wekyb3d8bbwe/images/contrast-black/WordImSplash.scale-200.png",
+    "sha256": "7e33406b7266c305a38e5ce14e658d714985b5e93a89ddd26bd045eb90ebad61"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.Word_16002.13801.20040.0_arm__8wekyb3d8bbwe/images/contrast-black/WordImSplash.scale-250.png",
+    "sha256": "6b4efd33e3bb57b2d1fa821e3aed03027a0140b030bf5acbe740e6906832f163"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.Word_16002.13801.20040.0_arm__8wekyb3d8bbwe/images/contrast-black/WordImSplash.scale-300.png",
+    "sha256": "f121730c58def7e886ff545b97c2c5b30fa8408b8920a26573405fa659b915a6"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.Word_16002.13801.20040.0_arm__8wekyb3d8bbwe/images/contrast-black/WordImSplash.scale-400.png",
+    "sha256": "d3258765768478e2a543ce73011bc36cf7596a5ea303387836745733a7121da1"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.Word_16002.13801.20040.0_arm__8wekyb3d8bbwe/images/contrast-black/WordImWideLogo.scale-100.png",
+    "sha256": "1fc2cb9ee37738288b9f1df3f45e51ec505b02bf4d8c54281b652855397dc566"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.Word_16002.13801.20040.0_arm__8wekyb3d8bbwe/images/contrast-black/WordImWideLogo.scale-125.png",
+    "sha256": "0995d58d5bf4dd277ec7020fcc096ed4ce54a0df2091620d9b07eefbc5dc5735"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.Word_16002.13801.20040.0_arm__8wekyb3d8bbwe/images/contrast-black/WordImWideLogo.scale-150.png",
+    "sha256": "c26de4a379842a24800afd22754d5f750ed4bb3801bbc85e136e25adc0bbc5b1"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.Word_16002.13801.20040.0_arm__8wekyb3d8bbwe/images/contrast-black/WordImWideLogo.scale-200.png",
+    "sha256": "c1ddf7efabce7a27fcebcdaa4226b7839e6338c0bd6dd2e2556bedd6c2d8509a"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.Word_16002.13801.20040.0_arm__8wekyb3d8bbwe/images/contrast-black/WordImWideLogo.scale-400.png",
+    "sha256": "3449f111f5ae86619afba57cec040b8d5c4a9f25b31a0a37257b27d1d52e8ed9"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.Word_16002.13801.20040.0_arm__8wekyb3d8bbwe/images/contrast-white/WordImAppList.scale-100.png",
+    "sha256": "56125317a4840a88fdffb804c327c106ac6c2a02b2308670f9b66324e83f0a12"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.Word_16002.13801.20040.0_arm__8wekyb3d8bbwe/images/contrast-white/WordImAppList.scale-125.png",
+    "sha256": "4a32fbf2e4f23cd7c8553fbcf0ef59c3d957dcd2a2a1907fa2e3ddba9b963e1e"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.Word_16002.13801.20040.0_arm__8wekyb3d8bbwe/images/contrast-white/WordImAppList.scale-150.png",
+    "sha256": "99d4f0d8b78449f68b9ca04e5130d1dfa173b1671d9d8b85196d82d44b7510cb"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.Word_16002.13801.20040.0_arm__8wekyb3d8bbwe/images/contrast-white/WordImAppList.scale-200.png",
+    "sha256": "789a52d2d30cc542d6b2bd20cf5dabf5783b2b16a1e7adebbd31353743b05bfc"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.Word_16002.13801.20040.0_arm__8wekyb3d8bbwe/images/contrast-white/WordImAppList.scale-400.png",
+    "sha256": "050d7bd740aef66e1ba7e1c611061f2ac304551e92cba00bf28ef7efa1eccfdc"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.Word_16002.13801.20040.0_arm__8wekyb3d8bbwe/images/contrast-white/WordImAppList.targetsize-16.png",
+    "sha256": "2623c03efd806d99ba9d0dd1e7cc9d0b140754502c2fe82bb60312aa700ac693"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.Word_16002.13801.20040.0_arm__8wekyb3d8bbwe/images/contrast-white/WordImAppList.targetsize-16_altform-unplated.png",
+    "sha256": "5dd59826672099d25062f1718af2865e2eba647336ae86528c88c9e636a7cba9"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.Word_16002.13801.20040.0_arm__8wekyb3d8bbwe/images/contrast-white/WordImAppList.targetsize-20_altform-unplated.png",
+    "sha256": "2ad3c78d1cb4bc871b97808a7b78ee1c2de24edfbf7227dad5b92b527065ea05"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.Word_16002.13801.20040.0_arm__8wekyb3d8bbwe/images/contrast-white/WordImAppList.targetsize-24.png",
+    "sha256": "8d791bd71ff4bb9865ff600fc8f3e3a5a04aefada3234cc186b66b8ef3ff66be"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.Word_16002.13801.20040.0_arm__8wekyb3d8bbwe/images/contrast-white/WordImAppList.targetsize-24_altform-unplated.png",
+    "sha256": "1f6851b6aeae699806693ef3b2d8ed87b4bab0cf98a12ca4343b838da0f5545f"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.Word_16002.13801.20040.0_arm__8wekyb3d8bbwe/images/contrast-white/WordImAppList.targetsize-256.png",
+    "sha256": "043a46ec06f15a0dfbecad3ea145f3af2a709c3d19173d826960de80167e9ad6"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.Word_16002.13801.20040.0_arm__8wekyb3d8bbwe/images/contrast-white/WordImAppList.targetsize-30_altform-unplated.png",
+    "sha256": "5d1877358676e4b724daf01059f3e403e6cdf32891634718b347ac4aa02a0877"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.Word_16002.13801.20040.0_arm__8wekyb3d8bbwe/images/contrast-white/WordImAppList.targetsize-32.png",
+    "sha256": "3b6bbce1aea081d72b50886cfa12c47e16a1f5c4024598db027d099a50b7828a"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.Word_16002.13801.20040.0_arm__8wekyb3d8bbwe/images/contrast-white/WordImAppList.targetsize-32_altform-unplated.png",
+    "sha256": "6552c6ff1489b1d5284b47dd04dc87e190b6b5c635942d89f32d650170936de2"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.Word_16002.13801.20040.0_arm__8wekyb3d8bbwe/images/contrast-white/WordImAppList.targetsize-36_altform-unplated.png",
+    "sha256": "492a53450efe4fdc587151d715568b009fcbb13bbe179634345fa432bb87fd3a"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.Word_16002.13801.20040.0_arm__8wekyb3d8bbwe/images/contrast-white/WordImAppList.targetsize-40_altform-unplated.png",
+    "sha256": "482208f5c193cc4d0d3ecdaf7c12248bd79655572e69c3b520d915e42c3c4ae4"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.Word_16002.13801.20040.0_arm__8wekyb3d8bbwe/images/contrast-white/WordImAppList.targetsize-48.png",
+    "sha256": "cb1c501cf3605a3e4bef1e535bb09d15691f288babea49f14680aab8178039b1"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.Word_16002.13801.20040.0_arm__8wekyb3d8bbwe/images/contrast-white/WordImAppList.targetsize-48_altform-unplated.png",
+    "sha256": "d9b598daad712ebe80379dc39e00a1614e5aa7a0592d43abc181cf5688c04d21"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.Word_16002.13801.20040.0_arm__8wekyb3d8bbwe/images/contrast-white/WordImAppList.targetsize-60_altform-unplated.png",
+    "sha256": "5287cb3bf89701feaea4c84a8f7100ce40712f63d37efe51470876b7428fc30a"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.Word_16002.13801.20040.0_arm__8wekyb3d8bbwe/images/contrast-white/WordImAppList.targetsize-72_altform-unplated.png",
+    "sha256": "f4cd72939f7a94361656de87ea897729bfdd9f1d9acd4830ff732b7d4503e86d"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.Word_16002.13801.20040.0_arm__8wekyb3d8bbwe/images/contrast-white/WordImMediumLogo.scale-100.png",
+    "sha256": "30f919ecea78a77653676ed915ce4b931e92f78e8af61d2d99bbca4feccafb60"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.Word_16002.13801.20040.0_arm__8wekyb3d8bbwe/images/contrast-white/WordImMediumLogo.scale-125.png",
+    "sha256": "852bd2c9f4bfd09c200e413672d7a4a3166145328b1a0ea12db4d40f8592944a"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.Word_16002.13801.20040.0_arm__8wekyb3d8bbwe/images/contrast-white/WordImMediumLogo.scale-150.png",
+    "sha256": "41ed8355812b2e11423d45f1aa7d1ae10655eebd0a50f9ed52b15f84cc69b43e"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.Word_16002.13801.20040.0_arm__8wekyb3d8bbwe/images/contrast-white/WordImMediumLogo.scale-200.png",
+    "sha256": "f4b3cf6b3d622bda514a1f97655dfdea346c225c76387c3ac45234523631d4b0"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.Word_16002.13801.20040.0_arm__8wekyb3d8bbwe/images/contrast-white/WordImMediumLogo.scale-400.png",
+    "sha256": "8cee0ef176b4ea4e686f65505820702ce6f48f5d19cd05fdd55eaa48cd5e3b09"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.Word_16002.13801.20040.0_arm__8wekyb3d8bbwe/images/contrast-white/WordImSmallLogo.scale-100.png",
+    "sha256": "33d1bb92503fe0f7176a0f6087b5a6a2479f2b2499285bdfb6b58a6b577322a1"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.Word_16002.13801.20040.0_arm__8wekyb3d8bbwe/images/contrast-white/WordImSmallLogo.scale-125.png",
+    "sha256": "337af31c031ba493b18c64f26be9b82223d92af4b3f541fd0630a858f8754c61"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.Word_16002.13801.20040.0_arm__8wekyb3d8bbwe/images/contrast-white/WordImSmallLogo.scale-150.png",
+    "sha256": "61bd6800f812d617683a759b3a064423f2d7ed492918100df71347b3509dd040"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.Word_16002.13801.20040.0_arm__8wekyb3d8bbwe/images/contrast-white/WordImSmallLogo.scale-200.png",
+    "sha256": "5c19132cc72afdc911fa533d1ad4f27612e6a7f89e9bbbe0d0698cb9cd016449"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.Word_16002.13801.20040.0_arm__8wekyb3d8bbwe/images/contrast-white/WordImSmallLogo.scale-400.png",
+    "sha256": "777074c19c5c459cda50435279eaa6a32d1332d824bd55ead2623863c5d7933f"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.Word_16002.13801.20040.0_arm__8wekyb3d8bbwe/images/contrast-white/WordImSplash.scale-100.png",
+    "sha256": "f031865c6183ef297b93e3189f2d542c7892e9bd725c31d4a1223e085b37e3c3"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.Word_16002.13801.20040.0_arm__8wekyb3d8bbwe/images/contrast-white/WordImSplash.scale-125.png",
+    "sha256": "7d48502a9941c51453eb485d81c9dfc629034b0054437dcacb965c8855dcf730"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.Word_16002.13801.20040.0_arm__8wekyb3d8bbwe/images/contrast-white/WordImSplash.scale-150.png",
+    "sha256": "edc6ad593191caae4d947538dd1ef5118f06e1d0d5e9439a58b060927db09f10"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.Word_16002.13801.20040.0_arm__8wekyb3d8bbwe/images/contrast-white/WordImSplash.scale-200.png",
+    "sha256": "7e33406b7266c305a38e5ce14e658d714985b5e93a89ddd26bd045eb90ebad61"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.Word_16002.13801.20040.0_arm__8wekyb3d8bbwe/images/contrast-white/WordImSplash.scale-250.png",
+    "sha256": "6b4efd33e3bb57b2d1fa821e3aed03027a0140b030bf5acbe740e6906832f163"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.Word_16002.13801.20040.0_arm__8wekyb3d8bbwe/images/contrast-white/WordImSplash.scale-300.png",
+    "sha256": "f121730c58def7e886ff545b97c2c5b30fa8408b8920a26573405fa659b915a6"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.Word_16002.13801.20040.0_arm__8wekyb3d8bbwe/images/contrast-white/WordImSplash.scale-400.png",
+    "sha256": "d3258765768478e2a543ce73011bc36cf7596a5ea303387836745733a7121da1"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.Word_16002.13801.20040.0_arm__8wekyb3d8bbwe/images/contrast-white/WordImWideLogo.scale-100.png",
+    "sha256": "1fc2cb9ee37738288b9f1df3f45e51ec505b02bf4d8c54281b652855397dc566"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.Word_16002.13801.20040.0_arm__8wekyb3d8bbwe/images/contrast-white/WordImWideLogo.scale-125.png",
+    "sha256": "0995d58d5bf4dd277ec7020fcc096ed4ce54a0df2091620d9b07eefbc5dc5735"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.Word_16002.13801.20040.0_arm__8wekyb3d8bbwe/images/contrast-white/WordImWideLogo.scale-150.png",
+    "sha256": "c26de4a379842a24800afd22754d5f750ed4bb3801bbc85e136e25adc0bbc5b1"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.Word_16002.13801.20040.0_arm__8wekyb3d8bbwe/images/contrast-white/WordImWideLogo.scale-200.png",
+    "sha256": "c1ddf7efabce7a27fcebcdaa4226b7839e6338c0bd6dd2e2556bedd6c2d8509a"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.Office.Word_16002.13801.20040.0_arm__8wekyb3d8bbwe/images/contrast-white/WordImWideLogo.scale-400.png",
+    "sha256": "3449f111f5ae86619afba57cec040b8d5c4a9f25b31a0a37257b27d1d52e8ed9"
+  },
+  {
     "path": "Data/Programs/WindowsApps/Microsoft.People_10.2.2001.2000_arm__8wekyb3d8bbwe/Assets/PeopleAppList.scale-200.png",
     "sha256": "83c1be609448228c53adf5dbb8399c2d6fa0390e928af31a6393215a350cdda2"
   },
@@ -2158,6 +4030,18 @@
   {
     "path": "Data/Programs/WindowsApps/Microsoft.People_10.2.2001.2000_arm__8wekyb3d8bbwe/Assets/PeopleWideTile.scale-200.png",
     "sha256": "b1b24a14cac80edd6a58b3fac69b133105f43ef2b799a601918551bfb3b651f7"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/Microsoft.PrintDialog_1.0.13169.318_arm__8wekyb3d8bbwe/Assets/Logo.png",
+    "sha256": "1ece2fc42203f02b39b7d7e190cfea67f9cfc0cab3557f219f327d33fa4575bf"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/Microsoft.PrintDialog_1.0.13169.318_arm__8wekyb3d8bbwe/Assets/SmallLogo.png",
+    "sha256": "498daee8ec9ff71a7f1780393d5f68ea2308b2b7e18227ee6c3f71f723d664e1"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/Microsoft.PrintDialog_1.0.13169.318_arm__8wekyb3d8bbwe/Assets/StoreLogo.png",
+    "sha256": "0e69c26e7a31046a2114d374048b70d969ba7e3bbb97151df47318513cf6dee2"
   },
   {
     "path": "Data/Programs/WindowsApps/Microsoft.Tonepicker_1.0.13169.318_arm__8wekyb3d8bbwe/Assets/MedLogo.png",
@@ -5052,8 +6936,168 @@
     "sha256": "107475f1638cb5da1f40756603e51b4c4d4c84d455c86fecb8606ed63274fe9a"
   },
   {
+    "path": "data/Programs/WindowsApps/Microsoft.WindowsStore_11805.1001.42.0_arm__8wekyb3d8bbwe/Assets/AppTiles/contrast-black/StoreAppList.scale-200.png",
+    "sha256": "8eb098f6d91d2f80475b28167736faab943548bfb02d3d31d3ddc5cdf292d801"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.WindowsStore_11805.1001.42.0_arm__8wekyb3d8bbwe/Assets/AppTiles/contrast-black/StoreAppList.targetsize-16.png",
+    "sha256": "c40e57ffac2ee10c05356e3004433444d6a0bb70749cac67a65e41c5da090655"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.WindowsStore_11805.1001.42.0_arm__8wekyb3d8bbwe/Assets/AppTiles/contrast-black/StoreAppList.targetsize-20.png",
+    "sha256": "ffcb043947fb9482543d6ede247aa93c4eaf8aa6fbb19ed8d870bde2bab9d4b4"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.WindowsStore_11805.1001.42.0_arm__8wekyb3d8bbwe/Assets/AppTiles/contrast-black/StoreAppList.targetsize-24.png",
+    "sha256": "940e8fde8941f1596bc0ecc47bd74a3552f76106baa8337808406681e5d09aca"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.WindowsStore_11805.1001.42.0_arm__8wekyb3d8bbwe/Assets/AppTiles/contrast-black/StoreAppList.targetsize-256.png",
+    "sha256": "d47ba46bcf61b2c89baf11d67c007ec8524374af3f211458bf5d1466e534b664"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.WindowsStore_11805.1001.42.0_arm__8wekyb3d8bbwe/Assets/AppTiles/contrast-black/StoreAppList.targetsize-30.png",
+    "sha256": "c2fe05c0483e16e425ec7a1760c890b28dfd27e78feb3f82781917fd807986e8"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.WindowsStore_11805.1001.42.0_arm__8wekyb3d8bbwe/Assets/AppTiles/contrast-black/StoreAppList.targetsize-32.png",
+    "sha256": "eb43dec8fcc4f5f636913de5049c87c0e0eeb147c4cc1edd8eb00e5a970ff988"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.WindowsStore_11805.1001.42.0_arm__8wekyb3d8bbwe/Assets/AppTiles/contrast-black/StoreAppList.targetsize-36.png",
+    "sha256": "41ca3fa4691ab4d9c92501c4053cb7005a2f89932b58584d490237f5aa915961"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.WindowsStore_11805.1001.42.0_arm__8wekyb3d8bbwe/Assets/AppTiles/contrast-black/StoreAppList.targetsize-40.png",
+    "sha256": "fee2922a068b920ca25944eb45bd2b3d42ef4fe968829b5a9426c9c71df81b7e"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.WindowsStore_11805.1001.42.0_arm__8wekyb3d8bbwe/Assets/AppTiles/contrast-black/StoreAppList.targetsize-48.png",
+    "sha256": "4eeca8525fb97b63895628d2842762b809a388461d2fc8f8f6085a2ea8b56bc1"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.WindowsStore_11805.1001.42.0_arm__8wekyb3d8bbwe/Assets/AppTiles/contrast-black/StoreAppList.targetsize-60.png",
+    "sha256": "e055b7e65b938f1ac86ef493f2b14863db94f49ad5c4eac290f65c29e7a5c8eb"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.WindowsStore_11805.1001.42.0_arm__8wekyb3d8bbwe/Assets/AppTiles/contrast-black/StoreAppList.targetsize-64.png",
+    "sha256": "bf194129b1fe22299eb59315a145c1bfd3568e58396c3924674efadb99bc0b39"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.WindowsStore_11805.1001.42.0_arm__8wekyb3d8bbwe/Assets/AppTiles/contrast-black/StoreAppList.targetsize-72.png",
+    "sha256": "b524773498f39de54e6989bcbd7a14897b3cdf4ed7d51ff9dbc5dde9ea6809db"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.WindowsStore_11805.1001.42.0_arm__8wekyb3d8bbwe/Assets/AppTiles/contrast-black/StoreAppList.targetsize-80.png",
+    "sha256": "9883be8267c0a02455d445daa0fcd381c4eca3cc68560bf3ef1f2c2ed8c83edd"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.WindowsStore_11805.1001.42.0_arm__8wekyb3d8bbwe/Assets/AppTiles/contrast-black/StoreAppList.targetsize-96.png",
+    "sha256": "bc72082b328d54108e0022f0f78be81fd8970c874ab2b5df08d141bd83d0c71f"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.WindowsStore_11805.1001.42.0_arm__8wekyb3d8bbwe/Assets/AppTiles/contrast-black/StoreLargeTile.scale-200.png",
+    "sha256": "3fc57f4381965cff3fe2feb939c77469b74d8912a43fd9a90174b51c6d801922"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.WindowsStore_11805.1001.42.0_arm__8wekyb3d8bbwe/Assets/AppTiles/contrast-black/StoreLogo.png",
+    "sha256": "f544e7e891b618f164741b4efaa5dbf52b56ce86d77196339b3d24656a4c16f0"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.WindowsStore_11805.1001.42.0_arm__8wekyb3d8bbwe/Assets/AppTiles/contrast-black/StoreMedTile.scale-200.png",
+    "sha256": "efe23e41d94d0e5b9e651dad5ae46fcdc3d8b39ed374db56bac9487a04046128"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.WindowsStore_11805.1001.42.0_arm__8wekyb3d8bbwe/Assets/AppTiles/contrast-black/StoreSmallTile.scale-200.png",
+    "sha256": "b968c7f3df0a37bd09d29e3fb88163825877e634c3f1860e3573123577407d8b"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.WindowsStore_11805.1001.42.0_arm__8wekyb3d8bbwe/Assets/AppTiles/contrast-black/StoreWideTile.scale-200.png",
+    "sha256": "451bf7940e6cd1f27f489fdbf6eb254c1801155b95e53dfd5c66ebf4a0fe9744"
+  },
+  {
     "path": "Data/Programs/WindowsApps/Microsoft.WindowsStore_11805.1001.42.0_arm__8wekyb3d8bbwe/Assets/AppTiles/contrast-white/splashscreen.scale-200.png",
     "sha256": "107475f1638cb5da1f40756603e51b4c4d4c84d455c86fecb8606ed63274fe9a"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.WindowsStore_11805.1001.42.0_arm__8wekyb3d8bbwe/Assets/AppTiles/contrast-white/StoreAppList.scale-200.png",
+    "sha256": "8eb098f6d91d2f80475b28167736faab943548bfb02d3d31d3ddc5cdf292d801"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.WindowsStore_11805.1001.42.0_arm__8wekyb3d8bbwe/Assets/AppTiles/contrast-white/StoreAppList.targetsize-16.png",
+    "sha256": "c40e57ffac2ee10c05356e3004433444d6a0bb70749cac67a65e41c5da090655"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.WindowsStore_11805.1001.42.0_arm__8wekyb3d8bbwe/Assets/AppTiles/contrast-white/StoreAppList.targetsize-20.png",
+    "sha256": "ffcb043947fb9482543d6ede247aa93c4eaf8aa6fbb19ed8d870bde2bab9d4b4"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.WindowsStore_11805.1001.42.0_arm__8wekyb3d8bbwe/Assets/AppTiles/contrast-white/StoreAppList.targetsize-24.png",
+    "sha256": "940e8fde8941f1596bc0ecc47bd74a3552f76106baa8337808406681e5d09aca"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.WindowsStore_11805.1001.42.0_arm__8wekyb3d8bbwe/Assets/AppTiles/contrast-white/StoreAppList.targetsize-256.png",
+    "sha256": "d47ba46bcf61b2c89baf11d67c007ec8524374af3f211458bf5d1466e534b664"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.WindowsStore_11805.1001.42.0_arm__8wekyb3d8bbwe/Assets/AppTiles/contrast-white/StoreAppList.targetsize-30.png",
+    "sha256": "c2fe05c0483e16e425ec7a1760c890b28dfd27e78feb3f82781917fd807986e8"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.WindowsStore_11805.1001.42.0_arm__8wekyb3d8bbwe/Assets/AppTiles/contrast-white/StoreAppList.targetsize-32.png",
+    "sha256": "eb43dec8fcc4f5f636913de5049c87c0e0eeb147c4cc1edd8eb00e5a970ff988"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.WindowsStore_11805.1001.42.0_arm__8wekyb3d8bbwe/Assets/AppTiles/contrast-white/StoreAppList.targetsize-36.png",
+    "sha256": "41ca3fa4691ab4d9c92501c4053cb7005a2f89932b58584d490237f5aa915961"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.WindowsStore_11805.1001.42.0_arm__8wekyb3d8bbwe/Assets/AppTiles/contrast-white/StoreAppList.targetsize-40.png",
+    "sha256": "fee2922a068b920ca25944eb45bd2b3d42ef4fe968829b5a9426c9c71df81b7e"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.WindowsStore_11805.1001.42.0_arm__8wekyb3d8bbwe/Assets/AppTiles/contrast-white/StoreAppList.targetsize-48.png",
+    "sha256": "4eeca8525fb97b63895628d2842762b809a388461d2fc8f8f6085a2ea8b56bc1"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.WindowsStore_11805.1001.42.0_arm__8wekyb3d8bbwe/Assets/AppTiles/contrast-white/StoreAppList.targetsize-60.png",
+    "sha256": "e055b7e65b938f1ac86ef493f2b14863db94f49ad5c4eac290f65c29e7a5c8eb"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.WindowsStore_11805.1001.42.0_arm__8wekyb3d8bbwe/Assets/AppTiles/contrast-white/StoreAppList.targetsize-64.png",
+    "sha256": "bf194129b1fe22299eb59315a145c1bfd3568e58396c3924674efadb99bc0b39"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.WindowsStore_11805.1001.42.0_arm__8wekyb3d8bbwe/Assets/AppTiles/contrast-white/StoreAppList.targetsize-72.png",
+    "sha256": "b524773498f39de54e6989bcbd7a14897b3cdf4ed7d51ff9dbc5dde9ea6809db"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.WindowsStore_11805.1001.42.0_arm__8wekyb3d8bbwe/Assets/AppTiles/contrast-white/StoreAppList.targetsize-80.png",
+    "sha256": "9883be8267c0a02455d445daa0fcd381c4eca3cc68560bf3ef1f2c2ed8c83edd"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.WindowsStore_11805.1001.42.0_arm__8wekyb3d8bbwe/Assets/AppTiles/contrast-white/StoreAppList.targetsize-96.png",
+    "sha256": "bc72082b328d54108e0022f0f78be81fd8970c874ab2b5df08d141bd83d0c71f"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.WindowsStore_11805.1001.42.0_arm__8wekyb3d8bbwe/Assets/AppTiles/contrast-white/StoreLargeTile.scale-200.png",
+    "sha256": "3fc57f4381965cff3fe2feb939c77469b74d8912a43fd9a90174b51c6d801922"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.WindowsStore_11805.1001.42.0_arm__8wekyb3d8bbwe/Assets/AppTiles/contrast-white/StoreLogo.png",
+    "sha256": "f544e7e891b618f164741b4efaa5dbf52b56ce86d77196339b3d24656a4c16f0"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.WindowsStore_11805.1001.42.0_arm__8wekyb3d8bbwe/Assets/AppTiles/contrast-white/StoreMedTile.scale-200.png",
+    "sha256": "efe23e41d94d0e5b9e651dad5ae46fcdc3d8b39ed374db56bac9487a04046128"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.WindowsStore_11805.1001.42.0_arm__8wekyb3d8bbwe/Assets/AppTiles/contrast-white/StoreSmallTile.scale-200.png",
+    "sha256": "b968c7f3df0a37bd09d29e3fb88163825877e634c3f1860e3573123577407d8b"
+  },
+  {
+    "path": "data/Programs/WindowsApps/Microsoft.WindowsStore_11805.1001.42.0_arm__8wekyb3d8bbwe/Assets/AppTiles/contrast-white/StoreWideTile.scale-200.png",
+    "sha256": "451bf7940e6cd1f27f489fdbf6eb254c1801155b95e53dfd5c66ebf4a0fe9744"
   },
   {
     "path": "Data/Programs/WindowsApps/Microsoft.WindowsStore_11805.1001.42.0_arm__8wekyb3d8bbwe/Assets/AppTiles/SplashScreen.scale-200.png",
@@ -5137,151 +7181,727 @@
   },
   {
     "path": "Data/Programs/WindowsApps/microsoft.xboxapp_48.54.25001.0_arm__8wekyb3d8bbwe/Assets/gamesxboxhubapplist.png",
-    "sha256": "b2487ef32958450f77bf68d559288cccec214c5e13f25ce6e6678967064bda82"
+    "sha256": "e85ad7e41ede013ab7248ef794f92a561b6ab041b4be0c3cf0e820d71f86e8ca"
   },
   {
     "path": "Data/Programs/WindowsApps/microsoft.xboxapp_48.54.25001.0_arm__8wekyb3d8bbwe/Assets/gamesxboxhubapplist.scale-100.png",
-    "sha256": "b2487ef32958450f77bf68d559288cccec214c5e13f25ce6e6678967064bda82"
+    "sha256": "e85ad7e41ede013ab7248ef794f92a561b6ab041b4be0c3cf0e820d71f86e8ca"
+  },
+  {
+    "path": "data/programs/windowsapps/microsoft.xboxapp_48.54.25001.0_arm__8wekyb3d8bbwe/assets/gamesxboxhubapplist.scale-100_contrast-high.png",
+    "sha256": "e85ad7e41ede013ab7248ef794f92a561b6ab041b4be0c3cf0e820d71f86e8ca"
+  },
+  {
+    "path": "data/programs/windowsapps/microsoft.xboxapp_48.54.25001.0_arm__8wekyb3d8bbwe/assets/gamesxboxhubapplist.scale-100_contrast-white.png",
+    "sha256": "e85ad7e41ede013ab7248ef794f92a561b6ab041b4be0c3cf0e820d71f86e8ca"
+  },
+  {
+    "path": "data/programs/windowsapps/microsoft.xboxapp_48.54.25001.0_arm__8wekyb3d8bbwe/assets/gamesxboxhubapplist.scale-200.png",
+    "sha256": "b6012f44fa3ce27a7982194e0289ff25d30d5931006deaafc97383d8e5db9081"
+  },
+  {
+    "path": "data/programs/windowsapps/microsoft.xboxapp_48.54.25001.0_arm__8wekyb3d8bbwe/assets/gamesxboxhubapplist.scale-200_contrast-high.png",
+    "sha256": "b6012f44fa3ce27a7982194e0289ff25d30d5931006deaafc97383d8e5db9081"
+  },
+  {
+    "path": "data/programs/windowsapps/microsoft.xboxapp_48.54.25001.0_arm__8wekyb3d8bbwe/assets/gamesxboxhubapplist.scale-200_contrast-white.png",
+    "sha256": "b6012f44fa3ce27a7982194e0289ff25d30d5931006deaafc97383d8e5db9081"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/Microsoft.XboxApp_48.54.25001.0_arm__8wekyb3d8bbwe/Assets/GamesXboxHubAppList.scale-240.png",
+    "sha256": "70650bf83115e52419ae9f3498b6bc29bb5ebca13dd9ba888928c65f926ab241"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/Microsoft.XboxApp_48.54.25001.0_arm__8wekyb3d8bbwe/Assets/GamesXboxHubAppList.scale-240_contrast-high.png",
+    "sha256": "70650bf83115e52419ae9f3498b6bc29bb5ebca13dd9ba888928c65f926ab241"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/Microsoft.XboxApp_48.54.25001.0_arm__8wekyb3d8bbwe/Assets/GamesXboxHubAppList.scale-240_contrast-white.png",
+    "sha256": "70650bf83115e52419ae9f3498b6bc29bb5ebca13dd9ba888928c65f926ab241"
+  },
+  {
+    "path": "data/programs/windowsapps/microsoft.xboxapp_48.54.25001.0_arm__8wekyb3d8bbwe/assets/gamesxboxhubapplist.scale-300.png",
+    "sha256": "43859855a77a6159c90ce8c7ff5b997e236041f8a9e9fe833cb31b3304363e26"
+  },
+  {
+    "path": "data/programs/windowsapps/microsoft.xboxapp_48.54.25001.0_arm__8wekyb3d8bbwe/assets/gamesxboxhubapplist.scale-300_contrast-high.png",
+    "sha256": "43859855a77a6159c90ce8c7ff5b997e236041f8a9e9fe833cb31b3304363e26"
+  },
+  {
+    "path": "data/programs/windowsapps/microsoft.xboxapp_48.54.25001.0_arm__8wekyb3d8bbwe/assets/gamesxboxhubapplist.scale-300_contrast-white.png",
+    "sha256": "43859855a77a6159c90ce8c7ff5b997e236041f8a9e9fe833cb31b3304363e26"
+  },
+  {
+    "path": "data/programs/windowsapps/microsoft.xboxapp_48.54.25001.0_arm__8wekyb3d8bbwe/assets/gamesxboxhubapplist.scale-400.png",
+    "sha256": "e13023261028b7556fcedff6075adef7cc877ac11a4ebfe4590b21622b84075c"
+  },
+  {
+    "path": "data/programs/windowsapps/microsoft.xboxapp_48.54.25001.0_arm__8wekyb3d8bbwe/assets/gamesxboxhubapplist.scale-400_contrast-high.png",
+    "sha256": "e13023261028b7556fcedff6075adef7cc877ac11a4ebfe4590b21622b84075c"
+  },
+  {
+    "path": "data/programs/windowsapps/microsoft.xboxapp_48.54.25001.0_arm__8wekyb3d8bbwe/assets/gamesxboxhubapplist.scale-400_contrast-white.png",
+    "sha256": "e13023261028b7556fcedff6075adef7cc877ac11a4ebfe4590b21622b84075c"
   },
   {
     "path": "Data/Programs/WindowsApps/microsoft.xboxapp_48.54.25001.0_arm__8wekyb3d8bbwe/Assets/gamesxboxhubapplist.targetsize-16_altform-unplated.png",
-    "sha256": "0c86a876424ac5c7615cdedd0789a5d35d02e37c6335d32d762b6492ed755253"
+    "sha256": "946c7ec61de3f512d3ae2f3d6ea963f0a4c37d7046634af85297ad96012935c3"
+  },
+  {
+    "path": "data/programs/windowsapps/microsoft.xboxapp_48.54.25001.0_arm__8wekyb3d8bbwe/assets/gamesxboxhubapplist.targetsize-16_altform-unplated_contrast-high.png",
+    "sha256": "946c7ec61de3f512d3ae2f3d6ea963f0a4c37d7046634af85297ad96012935c3"
+  },
+  {
+    "path": "data/programs/windowsapps/microsoft.xboxapp_48.54.25001.0_arm__8wekyb3d8bbwe/assets/gamesxboxhubapplist.targetsize-16_altform-unplated_contrast-white.png",
+    "sha256": "946c7ec61de3f512d3ae2f3d6ea963f0a4c37d7046634af85297ad96012935c3"
   },
   {
     "path": "Data/Programs/WindowsApps/microsoft.xboxapp_48.54.25001.0_arm__8wekyb3d8bbwe/Assets/gamesxboxhubapplist.targetsize-20.png",
-    "sha256": "9241aa81ea81f3270c6316ea02e573ab991ec26ac0417715755ea5ec65d1ff17"
+    "sha256": "cfb2c5ea3747443a642fe4cc43e67607a771daae6c846e74fc7a0430817137c7"
   },
   {
     "path": "Data/Programs/WindowsApps/microsoft.xboxapp_48.54.25001.0_arm__8wekyb3d8bbwe/Assets/gamesxboxhubapplist.targetsize-20_altform-unplated.png",
-    "sha256": "9241aa81ea81f3270c6316ea02e573ab991ec26ac0417715755ea5ec65d1ff17"
+    "sha256": "cfb2c5ea3747443a642fe4cc43e67607a771daae6c846e74fc7a0430817137c7"
+  },
+  {
+    "path": "data/programs/windowsapps/microsoft.xboxapp_48.54.25001.0_arm__8wekyb3d8bbwe/assets/gamesxboxhubapplist.targetsize-20_altform-unplated_contrast-high.png",
+    "sha256": "cfb2c5ea3747443a642fe4cc43e67607a771daae6c846e74fc7a0430817137c7"
+  },
+  {
+    "path": "data/programs/windowsapps/microsoft.xboxapp_48.54.25001.0_arm__8wekyb3d8bbwe/assets/gamesxboxhubapplist.targetsize-20_altform-unplated_contrast-white.png",
+    "sha256": "cfb2c5ea3747443a642fe4cc43e67607a771daae6c846e74fc7a0430817137c7"
+  },
+  {
+    "path": "data/programs/windowsapps/microsoft.xboxapp_48.54.25001.0_arm__8wekyb3d8bbwe/assets/gamesxboxhubapplist.targetsize-20_contrast-high.png",
+    "sha256": "cfb2c5ea3747443a642fe4cc43e67607a771daae6c846e74fc7a0430817137c7"
+  },
+  {
+    "path": "data/programs/windowsapps/microsoft.xboxapp_48.54.25001.0_arm__8wekyb3d8bbwe/assets/gamesxboxhubapplist.targetsize-20_contrast-white.png",
+    "sha256": "cfb2c5ea3747443a642fe4cc43e67607a771daae6c846e74fc7a0430817137c7"
   },
   {
     "path": "Data/Programs/WindowsApps/microsoft.xboxapp_48.54.25001.0_arm__8wekyb3d8bbwe/Assets/gamesxboxhubapplist.targetsize-24_altform-unplated.png",
-    "sha256": "1dd53f6f7ae1c14f0b100c271dd294ecf2d3e08c4dbf8e34953179c44213b703"
+    "sha256": "cda9c488b2b2cea63d63389c36d1bf9fc475c423f4008ef6dfdd5f653dd58eec"
+  },
+  {
+    "path": "data/programs/windowsapps/microsoft.xboxapp_48.54.25001.0_arm__8wekyb3d8bbwe/assets/gamesxboxhubapplist.targetsize-24_altform-unplated_contrast-high.png",
+    "sha256": "cda9c488b2b2cea63d63389c36d1bf9fc475c423f4008ef6dfdd5f653dd58eec"
+  },
+  {
+    "path": "data/programs/windowsapps/microsoft.xboxapp_48.54.25001.0_arm__8wekyb3d8bbwe/assets/gamesxboxhubapplist.targetsize-24_altform-unplated_contrast-white.png",
+    "sha256": "cda9c488b2b2cea63d63389c36d1bf9fc475c423f4008ef6dfdd5f653dd58eec"
   },
   {
     "path": "Data/Programs/WindowsApps/microsoft.xboxapp_48.54.25001.0_arm__8wekyb3d8bbwe/Assets/gamesxboxhubapplist.targetsize-256_altform-unplated.png",
-    "sha256": "b58fca4e4303be8d05e8f8f7e57fe6b23a7bd207251dfe4ea23be6613cbcaed3"
+    "sha256": "128f43c2dcc3d97ab779b44a140345f56244c41baf29bf5803671bf440e8924b"
+  },
+  {
+    "path": "data/programs/windowsapps/microsoft.xboxapp_48.54.25001.0_arm__8wekyb3d8bbwe/assets/gamesxboxhubapplist.targetsize-256_altform-unplated_contrast-high.png",
+    "sha256": "128f43c2dcc3d97ab779b44a140345f56244c41baf29bf5803671bf440e8924b"
+  },
+  {
+    "path": "data/programs/windowsapps/microsoft.xboxapp_48.54.25001.0_arm__8wekyb3d8bbwe/assets/gamesxboxhubapplist.targetsize-256_altform-unplated_contrast-white.png",
+    "sha256": "128f43c2dcc3d97ab779b44a140345f56244c41baf29bf5803671bf440e8924b"
   },
   {
     "path": "Data/Programs/WindowsApps/microsoft.xboxapp_48.54.25001.0_arm__8wekyb3d8bbwe/Assets/gamesxboxhubapplist.targetsize-30_altform-unplated.png",
-    "sha256": "98699d301ecdfa5763d29fdba7e1fceb26675df8c023f74f9e84935bc721747b"
+    "sha256": "c0701a30afccfb2cc9c72f09770d912d0a91de4783eaad52da39e9174b2ab0ce"
+  },
+  {
+    "path": "data/programs/windowsapps/microsoft.xboxapp_48.54.25001.0_arm__8wekyb3d8bbwe/assets/gamesxboxhubapplist.targetsize-30_altform-unplated_contrast-high.png",
+    "sha256": "c0701a30afccfb2cc9c72f09770d912d0a91de4783eaad52da39e9174b2ab0ce"
+  },
+  {
+    "path": "data/programs/windowsapps/microsoft.xboxapp_48.54.25001.0_arm__8wekyb3d8bbwe/assets/gamesxboxhubapplist.targetsize-30_altform-unplated_contrast-white.png",
+    "sha256": "c0701a30afccfb2cc9c72f09770d912d0a91de4783eaad52da39e9174b2ab0ce"
   },
   {
     "path": "Data/Programs/WindowsApps/microsoft.xboxapp_48.54.25001.0_arm__8wekyb3d8bbwe/Assets/gamesxboxhubapplist.targetsize-32.png",
-    "sha256": "35eae0dd5084e339e92ca891a6e3943ff037e73cad9a70ea1096c539e6a344dc"
+    "sha256": "386299738cb39d3d4f89f8e58e551391d6b30b53075dba89155513638fa17fdc"
   },
   {
     "path": "Data/Programs/WindowsApps/microsoft.xboxapp_48.54.25001.0_arm__8wekyb3d8bbwe/Assets/gamesxboxhubapplist.targetsize-32_altform-unplated.png",
-    "sha256": "35eae0dd5084e339e92ca891a6e3943ff037e73cad9a70ea1096c539e6a344dc"
+    "sha256": "386299738cb39d3d4f89f8e58e551391d6b30b53075dba89155513638fa17fdc"
+  },
+  {
+    "path": "data/programs/windowsapps/microsoft.xboxapp_48.54.25001.0_arm__8wekyb3d8bbwe/assets/gamesxboxhubapplist.targetsize-32_altform-unplated_contrast-high.png",
+    "sha256": "386299738cb39d3d4f89f8e58e551391d6b30b53075dba89155513638fa17fdc"
+  },
+  {
+    "path": "data/programs/windowsapps/microsoft.xboxapp_48.54.25001.0_arm__8wekyb3d8bbwe/assets/gamesxboxhubapplist.targetsize-32_altform-unplated_contrast-white.png",
+    "sha256": "386299738cb39d3d4f89f8e58e551391d6b30b53075dba89155513638fa17fdc"
+  },
+  {
+    "path": "data/programs/windowsapps/microsoft.xboxapp_48.54.25001.0_arm__8wekyb3d8bbwe/assets/gamesxboxhubapplist.targetsize-32_contrast-high.png",
+    "sha256": "386299738cb39d3d4f89f8e58e551391d6b30b53075dba89155513638fa17fdc"
+  },
+  {
+    "path": "data/programs/windowsapps/microsoft.xboxapp_48.54.25001.0_arm__8wekyb3d8bbwe/assets/gamesxboxhubapplist.targetsize-32_contrast-white.png",
+    "sha256": "386299738cb39d3d4f89f8e58e551391d6b30b53075dba89155513638fa17fdc"
   },
   {
     "path": "Data/Programs/WindowsApps/microsoft.xboxapp_48.54.25001.0_arm__8wekyb3d8bbwe/Assets/gamesxboxhubapplist.targetsize-36.png",
-    "sha256": "54d4d207597d11f328eb24df46ec73a1331dcd13ffe94042e33bb6c9283c86c3"
+    "sha256": "ac139469d4df26a594ceca4fe2e079e97297ce800d3cd9d5cd4f2bb3fe19b2b5"
   },
   {
     "path": "Data/Programs/WindowsApps/microsoft.xboxapp_48.54.25001.0_arm__8wekyb3d8bbwe/Assets/gamesxboxhubapplist.targetsize-36_altform-unplated.png",
-    "sha256": "54d4d207597d11f328eb24df46ec73a1331dcd13ffe94042e33bb6c9283c86c3"
+    "sha256": "ac139469d4df26a594ceca4fe2e079e97297ce800d3cd9d5cd4f2bb3fe19b2b5"
+  },
+  {
+    "path": "data/programs/windowsapps/microsoft.xboxapp_48.54.25001.0_arm__8wekyb3d8bbwe/assets/gamesxboxhubapplist.targetsize-36_altform-unplated_contrast-high.png",
+    "sha256": "ac139469d4df26a594ceca4fe2e079e97297ce800d3cd9d5cd4f2bb3fe19b2b5"
+  },
+  {
+    "path": "data/programs/windowsapps/microsoft.xboxapp_48.54.25001.0_arm__8wekyb3d8bbwe/assets/gamesxboxhubapplist.targetsize-36_altform-unplated_contrast-white.png",
+    "sha256": "ac139469d4df26a594ceca4fe2e079e97297ce800d3cd9d5cd4f2bb3fe19b2b5"
+  },
+  {
+    "path": "data/programs/windowsapps/microsoft.xboxapp_48.54.25001.0_arm__8wekyb3d8bbwe/assets/gamesxboxhubapplist.targetsize-36_contrast-high.png",
+    "sha256": "ac139469d4df26a594ceca4fe2e079e97297ce800d3cd9d5cd4f2bb3fe19b2b5"
+  },
+  {
+    "path": "data/programs/windowsapps/microsoft.xboxapp_48.54.25001.0_arm__8wekyb3d8bbwe/assets/gamesxboxhubapplist.targetsize-36_contrast-white.png",
+    "sha256": "ac139469d4df26a594ceca4fe2e079e97297ce800d3cd9d5cd4f2bb3fe19b2b5"
   },
   {
     "path": "Data/Programs/WindowsApps/microsoft.xboxapp_48.54.25001.0_arm__8wekyb3d8bbwe/Assets/gamesxboxhubapplist.targetsize-40.png",
-    "sha256": "2f513f31d925ecdf1c5d8141d38508c3e2d21b685f916b4cda4be8ae2a9427eb"
+    "sha256": "6a9ab87e5e7ba7186dbb6d313d1870f4df043acae2f3f0d7591dd957f9a98391"
   },
   {
     "path": "Data/Programs/WindowsApps/microsoft.xboxapp_48.54.25001.0_arm__8wekyb3d8bbwe/Assets/gamesxboxhubapplist.targetsize-40_altform-unplated.png",
-    "sha256": "2f513f31d925ecdf1c5d8141d38508c3e2d21b685f916b4cda4be8ae2a9427eb"
+    "sha256": "6a9ab87e5e7ba7186dbb6d313d1870f4df043acae2f3f0d7591dd957f9a98391"
+  },
+  {
+    "path": "data/programs/windowsapps/microsoft.xboxapp_48.54.25001.0_arm__8wekyb3d8bbwe/assets/gamesxboxhubapplist.targetsize-40_altform-unplated_contrast-high.png",
+    "sha256": "6a9ab87e5e7ba7186dbb6d313d1870f4df043acae2f3f0d7591dd957f9a98391"
+  },
+  {
+    "path": "data/programs/windowsapps/microsoft.xboxapp_48.54.25001.0_arm__8wekyb3d8bbwe/assets/gamesxboxhubapplist.targetsize-40_altform-unplated_contrast-white.png",
+    "sha256": "6a9ab87e5e7ba7186dbb6d313d1870f4df043acae2f3f0d7591dd957f9a98391"
+  },
+  {
+    "path": "data/programs/windowsapps/microsoft.xboxapp_48.54.25001.0_arm__8wekyb3d8bbwe/assets/gamesxboxhubapplist.targetsize-40_contrast-high.png",
+    "sha256": "6a9ab87e5e7ba7186dbb6d313d1870f4df043acae2f3f0d7591dd957f9a98391"
+  },
+  {
+    "path": "data/programs/windowsapps/microsoft.xboxapp_48.54.25001.0_arm__8wekyb3d8bbwe/assets/gamesxboxhubapplist.targetsize-40_contrast-white.png",
+    "sha256": "6a9ab87e5e7ba7186dbb6d313d1870f4df043acae2f3f0d7591dd957f9a98391"
   },
   {
     "path": "Data/Programs/WindowsApps/microsoft.xboxapp_48.54.25001.0_arm__8wekyb3d8bbwe/Assets/gamesxboxhubapplist.targetsize-48_altform-unplated.png",
-    "sha256": "d3605aa62dfd2d192403da718381913b3abe299b2ed85f84c0f96da2b10b3f82"
+    "sha256": "443b14354708f3cc76f334128c3b6a98ae72fb71c4164aa86fbf7e47e12924b3"
+  },
+  {
+    "path": "data/programs/windowsapps/microsoft.xboxapp_48.54.25001.0_arm__8wekyb3d8bbwe/assets/gamesxboxhubapplist.targetsize-48_altform-unplated_contrast-high.png",
+    "sha256": "443b14354708f3cc76f334128c3b6a98ae72fb71c4164aa86fbf7e47e12924b3"
+  },
+  {
+    "path": "data/programs/windowsapps/microsoft.xboxapp_48.54.25001.0_arm__8wekyb3d8bbwe/assets/gamesxboxhubapplist.targetsize-48_altform-unplated_contrast-white.png",
+    "sha256": "443b14354708f3cc76f334128c3b6a98ae72fb71c4164aa86fbf7e47e12924b3"
   },
   {
     "path": "Data/Programs/WindowsApps/microsoft.xboxapp_48.54.25001.0_arm__8wekyb3d8bbwe/Assets/gamesxboxhubapplist.targetsize-60.png",
-    "sha256": "dd4bcafd93ab4c6bc170847c4fc7fdfbf7f39313bd7d7acda2ed18defd540699"
+    "sha256": "e20ace6bb592d1010a437ddd1cf00bbafe87576c5ed538618859c94f35256708"
   },
   {
     "path": "Data/Programs/WindowsApps/microsoft.xboxapp_48.54.25001.0_arm__8wekyb3d8bbwe/Assets/gamesxboxhubapplist.targetsize-60_altform-unplated.png",
-    "sha256": "dd4bcafd93ab4c6bc170847c4fc7fdfbf7f39313bd7d7acda2ed18defd540699"
+    "sha256": "e20ace6bb592d1010a437ddd1cf00bbafe87576c5ed538618859c94f35256708"
+  },
+  {
+    "path": "data/programs/windowsapps/microsoft.xboxapp_48.54.25001.0_arm__8wekyb3d8bbwe/assets/gamesxboxhubapplist.targetsize-60_altform-unplated_contrast-high.png",
+    "sha256": "e20ace6bb592d1010a437ddd1cf00bbafe87576c5ed538618859c94f35256708"
+  },
+  {
+    "path": "data/programs/windowsapps/microsoft.xboxapp_48.54.25001.0_arm__8wekyb3d8bbwe/assets/gamesxboxhubapplist.targetsize-60_altform-unplated_contrast-white.png",
+    "sha256": "e20ace6bb592d1010a437ddd1cf00bbafe87576c5ed538618859c94f35256708"
+  },
+  {
+    "path": "data/programs/windowsapps/microsoft.xboxapp_48.54.25001.0_arm__8wekyb3d8bbwe/assets/gamesxboxhubapplist.targetsize-60_contrast-high.png",
+    "sha256": "e20ace6bb592d1010a437ddd1cf00bbafe87576c5ed538618859c94f35256708"
+  },
+  {
+    "path": "data/programs/windowsapps/microsoft.xboxapp_48.54.25001.0_arm__8wekyb3d8bbwe/assets/gamesxboxhubapplist.targetsize-60_contrast-white.png",
+    "sha256": "e20ace6bb592d1010a437ddd1cf00bbafe87576c5ed538618859c94f35256708"
   },
   {
     "path": "Data/Programs/WindowsApps/microsoft.xboxapp_48.54.25001.0_arm__8wekyb3d8bbwe/Assets/gamesxboxhubapplist.targetsize-64.png",
-    "sha256": "dd80ad759a985d01a90d0f54a065c54fe04a2c982bbe649988e93a98bca83b66"
+    "sha256": "72deed5982fa5a0dbdd7ef9d2cdb7c95ec424ec46ce095e69a40b01d17797ca4"
   },
   {
     "path": "Data/Programs/WindowsApps/microsoft.xboxapp_48.54.25001.0_arm__8wekyb3d8bbwe/Assets/gamesxboxhubapplist.targetsize-64_altform-unplated.png",
-    "sha256": "dd80ad759a985d01a90d0f54a065c54fe04a2c982bbe649988e93a98bca83b66"
+    "sha256": "72deed5982fa5a0dbdd7ef9d2cdb7c95ec424ec46ce095e69a40b01d17797ca4"
+  },
+  {
+    "path": "data/programs/windowsapps/microsoft.xboxapp_48.54.25001.0_arm__8wekyb3d8bbwe/assets/gamesxboxhubapplist.targetsize-64_altform-unplated_contrast-high.png",
+    "sha256": "72deed5982fa5a0dbdd7ef9d2cdb7c95ec424ec46ce095e69a40b01d17797ca4"
+  },
+  {
+    "path": "data/programs/windowsapps/microsoft.xboxapp_48.54.25001.0_arm__8wekyb3d8bbwe/assets/gamesxboxhubapplist.targetsize-64_altform-unplated_contrast-white.png",
+    "sha256": "72deed5982fa5a0dbdd7ef9d2cdb7c95ec424ec46ce095e69a40b01d17797ca4"
+  },
+  {
+    "path": "data/programs/windowsapps/microsoft.xboxapp_48.54.25001.0_arm__8wekyb3d8bbwe/assets/gamesxboxhubapplist.targetsize-64_contrast-high.png",
+    "sha256": "72deed5982fa5a0dbdd7ef9d2cdb7c95ec424ec46ce095e69a40b01d17797ca4"
+  },
+  {
+    "path": "data/programs/windowsapps/microsoft.xboxapp_48.54.25001.0_arm__8wekyb3d8bbwe/assets/gamesxboxhubapplist.targetsize-64_contrast-white.png",
+    "sha256": "72deed5982fa5a0dbdd7ef9d2cdb7c95ec424ec46ce095e69a40b01d17797ca4"
   },
   {
     "path": "Data/Programs/WindowsApps/microsoft.xboxapp_48.54.25001.0_arm__8wekyb3d8bbwe/Assets/gamesxboxhubapplist.targetsize-72.png",
-    "sha256": "911162bc15eb620d4d688a0e5e7c92b598c5aaf9570e518863eb32ba6f8bd78e"
+    "sha256": "de65ffb0c25f565ba8fd39a120634eff7651f22424eb2dd54f0b0ebbf5e59370"
   },
   {
     "path": "Data/Programs/WindowsApps/microsoft.xboxapp_48.54.25001.0_arm__8wekyb3d8bbwe/Assets/gamesxboxhubapplist.targetsize-72_altform-unplated.png",
-    "sha256": "911162bc15eb620d4d688a0e5e7c92b598c5aaf9570e518863eb32ba6f8bd78e"
+    "sha256": "de65ffb0c25f565ba8fd39a120634eff7651f22424eb2dd54f0b0ebbf5e59370"
+  },
+  {
+    "path": "data/programs/windowsapps/microsoft.xboxapp_48.54.25001.0_arm__8wekyb3d8bbwe/assets/gamesxboxhubapplist.targetsize-72_altform-unplated_contrast-high.png",
+    "sha256": "de65ffb0c25f565ba8fd39a120634eff7651f22424eb2dd54f0b0ebbf5e59370"
+  },
+  {
+    "path": "data/programs/windowsapps/microsoft.xboxapp_48.54.25001.0_arm__8wekyb3d8bbwe/assets/gamesxboxhubapplist.targetsize-72_altform-unplated_contrast-white.png",
+    "sha256": "de65ffb0c25f565ba8fd39a120634eff7651f22424eb2dd54f0b0ebbf5e59370"
+  },
+  {
+    "path": "data/programs/windowsapps/microsoft.xboxapp_48.54.25001.0_arm__8wekyb3d8bbwe/assets/gamesxboxhubapplist.targetsize-72_contrast-high.png",
+    "sha256": "de65ffb0c25f565ba8fd39a120634eff7651f22424eb2dd54f0b0ebbf5e59370"
+  },
+  {
+    "path": "data/programs/windowsapps/microsoft.xboxapp_48.54.25001.0_arm__8wekyb3d8bbwe/assets/gamesxboxhubapplist.targetsize-72_contrast-white.png",
+    "sha256": "de65ffb0c25f565ba8fd39a120634eff7651f22424eb2dd54f0b0ebbf5e59370"
   },
   {
     "path": "Data/Programs/WindowsApps/microsoft.xboxapp_48.54.25001.0_arm__8wekyb3d8bbwe/Assets/gamesxboxhubapplist.targetsize-80.png",
-    "sha256": "05f77a719372abcdc13f3b3edcb082503afc2416013b4983f7425e77857eb4c2"
+    "sha256": "6a64ed49cec058047557091639da866eaa7c27994c65043197cc919d8e57be29"
   },
   {
     "path": "Data/Programs/WindowsApps/microsoft.xboxapp_48.54.25001.0_arm__8wekyb3d8bbwe/Assets/gamesxboxhubapplist.targetsize-80_altform-unplated.png",
-    "sha256": "05f77a719372abcdc13f3b3edcb082503afc2416013b4983f7425e77857eb4c2"
+    "sha256": "6a64ed49cec058047557091639da866eaa7c27994c65043197cc919d8e57be29"
+  },
+  {
+    "path": "data/programs/windowsapps/microsoft.xboxapp_48.54.25001.0_arm__8wekyb3d8bbwe/assets/gamesxboxhubapplist.targetsize-80_altform-unplated_contrast-high.png",
+    "sha256": "6a64ed49cec058047557091639da866eaa7c27994c65043197cc919d8e57be29"
+  },
+  {
+    "path": "data/programs/windowsapps/microsoft.xboxapp_48.54.25001.0_arm__8wekyb3d8bbwe/assets/gamesxboxhubapplist.targetsize-80_altform-unplated_contrast-white.png",
+    "sha256": "6a64ed49cec058047557091639da866eaa7c27994c65043197cc919d8e57be29"
+  },
+  {
+    "path": "data/programs/windowsapps/microsoft.xboxapp_48.54.25001.0_arm__8wekyb3d8bbwe/assets/gamesxboxhubapplist.targetsize-80_contrast-high.png",
+    "sha256": "6a64ed49cec058047557091639da866eaa7c27994c65043197cc919d8e57be29"
+  },
+  {
+    "path": "data/programs/windowsapps/microsoft.xboxapp_48.54.25001.0_arm__8wekyb3d8bbwe/assets/gamesxboxhubapplist.targetsize-80_contrast-white.png",
+    "sha256": "6a64ed49cec058047557091639da866eaa7c27994c65043197cc919d8e57be29"
   },
   {
     "path": "Data/Programs/WindowsApps/microsoft.xboxapp_48.54.25001.0_arm__8wekyb3d8bbwe/Assets/gamesxboxhubapplist.targetsize-96.png",
-    "sha256": "c4a93e84ec6909e5a974c3715c0e2120388013dbfc273934bc4de99d750e48f2"
+    "sha256": "8d76aca85f6482118fd75b62859d4253db2c34dec65675cd3a0c96c6deb72cc6"
   },
   {
     "path": "Data/Programs/WindowsApps/microsoft.xboxapp_48.54.25001.0_arm__8wekyb3d8bbwe/Assets/gamesxboxhubapplist.targetsize-96_altform-unplated.png",
-    "sha256": "c4a93e84ec6909e5a974c3715c0e2120388013dbfc273934bc4de99d750e48f2"
+    "sha256": "8d76aca85f6482118fd75b62859d4253db2c34dec65675cd3a0c96c6deb72cc6"
+  },
+  {
+    "path": "data/programs/windowsapps/microsoft.xboxapp_48.54.25001.0_arm__8wekyb3d8bbwe/assets/gamesxboxhubapplist.targetsize-96_altform-unplated_contrast-high.png",
+    "sha256": "8d76aca85f6482118fd75b62859d4253db2c34dec65675cd3a0c96c6deb72cc6"
+  },
+  {
+    "path": "data/programs/windowsapps/microsoft.xboxapp_48.54.25001.0_arm__8wekyb3d8bbwe/assets/gamesxboxhubapplist.targetsize-96_altform-unplated_contrast-white.png",
+    "sha256": "8d76aca85f6482118fd75b62859d4253db2c34dec65675cd3a0c96c6deb72cc6"
+  },
+  {
+    "path": "data/programs/windowsapps/microsoft.xboxapp_48.54.25001.0_arm__8wekyb3d8bbwe/assets/gamesxboxhubapplist.targetsize-96_contrast-high.png",
+    "sha256": "8d76aca85f6482118fd75b62859d4253db2c34dec65675cd3a0c96c6deb72cc6"
+  },
+  {
+    "path": "data/programs/windowsapps/microsoft.xboxapp_48.54.25001.0_arm__8wekyb3d8bbwe/assets/gamesxboxhubapplist.targetsize-96_contrast-white.png",
+    "sha256": "8d76aca85f6482118fd75b62859d4253db2c34dec65675cd3a0c96c6deb72cc6"
   },
   {
     "path": "Data/Programs/WindowsApps/microsoft.xboxapp_48.54.25001.0_arm__8wekyb3d8bbwe/Assets/gamesxboxhublargetile.png",
-    "sha256": "bad1096f818b1c252504fe2719ec0dcb92c11eb71657906d097a6553e338b2d2"
+    "sha256": "8ce4c45d815a0e6847dd088cac450286cec67b76e739a509c8b822b5c83e20fe"
   },
   {
     "path": "Data/Programs/WindowsApps/microsoft.xboxapp_48.54.25001.0_arm__8wekyb3d8bbwe/Assets/gamesxboxhublargetile.scale-100.png",
-    "sha256": "bad1096f818b1c252504fe2719ec0dcb92c11eb71657906d097a6553e338b2d2"
+    "sha256": "8ce4c45d815a0e6847dd088cac450286cec67b76e739a509c8b822b5c83e20fe"
+  },
+  {
+    "path": "data/programs/windowsapps/microsoft.xboxapp_48.54.25001.0_arm__8wekyb3d8bbwe/assets/gamesxboxhublargetile.scale-100_contrast-high.png",
+    "sha256": "8ce4c45d815a0e6847dd088cac450286cec67b76e739a509c8b822b5c83e20fe"
+  },
+  {
+    "path": "data/programs/windowsapps/microsoft.xboxapp_48.54.25001.0_arm__8wekyb3d8bbwe/assets/gamesxboxhublargetile.scale-100_contrast-white.png",
+    "sha256": "8ce4c45d815a0e6847dd088cac450286cec67b76e739a509c8b822b5c83e20fe"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/Microsoft.XboxApp_48.54.25001.0_arm__8wekyb3d8bbwe/Assets/GamesXboxHubLargeTile.scale-200.png",
+    "sha256": "9079f4ac63f4614a0fe12ed2c185b8603f60eac9fc29bec1381f08ca1a48b687"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/Microsoft.XboxApp_48.54.25001.0_arm__8wekyb3d8bbwe/Assets/GamesXboxHubLargeTile.scale-200_contrast-high.png",
+    "sha256": "9079f4ac63f4614a0fe12ed2c185b8603f60eac9fc29bec1381f08ca1a48b687"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/Microsoft.XboxApp_48.54.25001.0_arm__8wekyb3d8bbwe/Assets/GamesXboxHubLargeTile.scale-200_contrast-white.png",
+    "sha256": "9079f4ac63f4614a0fe12ed2c185b8603f60eac9fc29bec1381f08ca1a48b687"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/Microsoft.XboxApp_48.54.25001.0_arm__8wekyb3d8bbwe/Assets/GamesXboxHubLargeTile.scale-240.png",
+    "sha256": "650df8ec4ad9b86c4a86a70b8522827b243c7090f51d63b1f8509391ce9541e8"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/Microsoft.XboxApp_48.54.25001.0_arm__8wekyb3d8bbwe/Assets/GamesXboxHubLargeTile.scale-240_contrast-high.png",
+    "sha256": "650df8ec4ad9b86c4a86a70b8522827b243c7090f51d63b1f8509391ce9541e8"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/Microsoft.XboxApp_48.54.25001.0_arm__8wekyb3d8bbwe/Assets/GamesXboxHubLargeTile.scale-240_contrast-white.png",
+    "sha256": "650df8ec4ad9b86c4a86a70b8522827b243c7090f51d63b1f8509391ce9541e8"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/Microsoft.XboxApp_48.54.25001.0_arm__8wekyb3d8bbwe/Assets/GamesXboxHubLargeTile.scale-300.png",
+    "sha256": "a95a35db78d661d77fa2202c20a0010417263e37989e8e93777eaa51629b0f73"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/Microsoft.XboxApp_48.54.25001.0_arm__8wekyb3d8bbwe/Assets/GamesXboxHubLargeTile.scale-300_contrast-high.png",
+    "sha256": "a95a35db78d661d77fa2202c20a0010417263e37989e8e93777eaa51629b0f73"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/Microsoft.XboxApp_48.54.25001.0_arm__8wekyb3d8bbwe/Assets/GamesXboxHubLargeTile.scale-300_contrast-white.png",
+    "sha256": "a95a35db78d661d77fa2202c20a0010417263e37989e8e93777eaa51629b0f73"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/Microsoft.XboxApp_48.54.25001.0_arm__8wekyb3d8bbwe/Assets/GamesXboxHubLargeTile.scale-400.png",
+    "sha256": "67b829060ba385e5f0ef78bbe39e667a4537c24b2cd9e1ec48c56b51c89af8e9"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/Microsoft.XboxApp_48.54.25001.0_arm__8wekyb3d8bbwe/Assets/GamesXboxHubLargeTile.scale-400_contrast-high.png",
+    "sha256": "67b829060ba385e5f0ef78bbe39e667a4537c24b2cd9e1ec48c56b51c89af8e9"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/Microsoft.XboxApp_48.54.25001.0_arm__8wekyb3d8bbwe/Assets/GamesXboxHubLargeTile.scale-400_contrast-white.png",
+    "sha256": "67b829060ba385e5f0ef78bbe39e667a4537c24b2cd9e1ec48c56b51c89af8e9"
   },
   {
     "path": "Data/Programs/WindowsApps/microsoft.xboxapp_48.54.25001.0_arm__8wekyb3d8bbwe/Assets/gamesxboxhubmedtile.png",
-    "sha256": "9d3bbc5ccd9700ac4ba3d8f6d98319533b78417893a0c095f95f4d6048c0e96f"
+    "sha256": "eaeaf6fd756d9ab72b838e0f336f385d3c6bd5984f4cc917e3b027a6f2332aa1"
   },
   {
     "path": "Data/Programs/WindowsApps/microsoft.xboxapp_48.54.25001.0_arm__8wekyb3d8bbwe/Assets/gamesxboxhubmedtile.scale-100.png",
-    "sha256": "9d3bbc5ccd9700ac4ba3d8f6d98319533b78417893a0c095f95f4d6048c0e96f"
+    "sha256": "eaeaf6fd756d9ab72b838e0f336f385d3c6bd5984f4cc917e3b027a6f2332aa1"
+  },
+  {
+    "path": "data/programs/windowsapps/microsoft.xboxapp_48.54.25001.0_arm__8wekyb3d8bbwe/assets/gamesxboxhubmedtile.scale-100_contrast-high.png",
+    "sha256": "eaeaf6fd756d9ab72b838e0f336f385d3c6bd5984f4cc917e3b027a6f2332aa1"
+  },
+  {
+    "path": "data/programs/windowsapps/microsoft.xboxapp_48.54.25001.0_arm__8wekyb3d8bbwe/assets/gamesxboxhubmedtile.scale-100_contrast-white.png",
+    "sha256": "eaeaf6fd756d9ab72b838e0f336f385d3c6bd5984f4cc917e3b027a6f2332aa1"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/Microsoft.XboxApp_48.54.25001.0_arm__8wekyb3d8bbwe/Assets/GamesXboxHubMedTile.scale-200.png",
+    "sha256": "e85d10266ed2ab619702e35bd11c942113f7fa6729ea1ff6e64438c5e0d2d8e1"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/Microsoft.XboxApp_48.54.25001.0_arm__8wekyb3d8bbwe/Assets/GamesXboxHubMedTile.scale-200_contrast-high.png",
+    "sha256": "e85d10266ed2ab619702e35bd11c942113f7fa6729ea1ff6e64438c5e0d2d8e1"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/Microsoft.XboxApp_48.54.25001.0_arm__8wekyb3d8bbwe/Assets/GamesXboxHubMedTile.scale-200_contrast-white.png",
+    "sha256": "e85d10266ed2ab619702e35bd11c942113f7fa6729ea1ff6e64438c5e0d2d8e1"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/Microsoft.XboxApp_48.54.25001.0_arm__8wekyb3d8bbwe/Assets/GamesXboxHubMedTile.scale-240.png",
+    "sha256": "a46728c931b98819bd717f1408a9b048805a918ad6f2b6fc2df9185875503257"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/Microsoft.XboxApp_48.54.25001.0_arm__8wekyb3d8bbwe/Assets/GamesXboxHubMedTile.scale-240_contrast-high.png",
+    "sha256": "a46728c931b98819bd717f1408a9b048805a918ad6f2b6fc2df9185875503257"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/Microsoft.XboxApp_48.54.25001.0_arm__8wekyb3d8bbwe/Assets/GamesXboxHubMedTile.scale-240_contrast-white.png",
+    "sha256": "a46728c931b98819bd717f1408a9b048805a918ad6f2b6fc2df9185875503257"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/Microsoft.XboxApp_48.54.25001.0_arm__8wekyb3d8bbwe/Assets/GamesXboxHubMedTile.scale-300.png",
+    "sha256": "34225e78aa398bb563fa59c5c81c40b4ba0a91dd886cf7edf32aa0e3afaff9cd"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/Microsoft.XboxApp_48.54.25001.0_arm__8wekyb3d8bbwe/Assets/GamesXboxHubMedTile.scale-300_contrast-high.png",
+    "sha256": "34225e78aa398bb563fa59c5c81c40b4ba0a91dd886cf7edf32aa0e3afaff9cd"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/Microsoft.XboxApp_48.54.25001.0_arm__8wekyb3d8bbwe/Assets/GamesXboxHubMedTile.scale-300_contrast-white.png",
+    "sha256": "34225e78aa398bb563fa59c5c81c40b4ba0a91dd886cf7edf32aa0e3afaff9cd"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/Microsoft.XboxApp_48.54.25001.0_arm__8wekyb3d8bbwe/Assets/GamesXboxHubMedTile.scale-400.png",
+    "sha256": "68b97aee0f56c0cea58c2ba4e2bcc6fa763367d2eb648334b87c5243bee7ceb0"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/Microsoft.XboxApp_48.54.25001.0_arm__8wekyb3d8bbwe/Assets/GamesXboxHubMedTile.scale-400_contrast-high.png",
+    "sha256": "68b97aee0f56c0cea58c2ba4e2bcc6fa763367d2eb648334b87c5243bee7ceb0"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/Microsoft.XboxApp_48.54.25001.0_arm__8wekyb3d8bbwe/Assets/GamesXboxHubMedTile.scale-400_contrast-white.png",
+    "sha256": "68b97aee0f56c0cea58c2ba4e2bcc6fa763367d2eb648334b87c5243bee7ceb0"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/Microsoft.XboxApp_48.54.25001.0_arm__8wekyb3d8bbwe/Assets/GamesXboxHubSmallTile.png",
+    "sha256": "75624f60ae770318810e71b68d9e926c1a38a326345affefe0a8829ae8a5ca58"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/Microsoft.XboxApp_48.54.25001.0_arm__8wekyb3d8bbwe/Assets/GamesXboxHubSmallTile.scale-100.png",
+    "sha256": "75624f60ae770318810e71b68d9e926c1a38a326345affefe0a8829ae8a5ca58"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/Microsoft.XboxApp_48.54.25001.0_arm__8wekyb3d8bbwe/Assets/GamesXboxHubSmallTile.scale-100_contrast-high.png",
+    "sha256": "75624f60ae770318810e71b68d9e926c1a38a326345affefe0a8829ae8a5ca58"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/Microsoft.XboxApp_48.54.25001.0_arm__8wekyb3d8bbwe/Assets/GamesXboxHubSmallTile.scale-100_contrast-white.png",
+    "sha256": "75624f60ae770318810e71b68d9e926c1a38a326345affefe0a8829ae8a5ca58"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/Microsoft.XboxApp_48.54.25001.0_arm__8wekyb3d8bbwe/Assets/GamesXboxHubSmallTile.scale-200.png",
+    "sha256": "71efc90696f6447bfbd4901333faf9a7c2b7e7732a67f1079ed13355bbeb285b"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/Microsoft.XboxApp_48.54.25001.0_arm__8wekyb3d8bbwe/Assets/GamesXboxHubSmallTile.scale-200_contrast-high.png",
+    "sha256": "71efc90696f6447bfbd4901333faf9a7c2b7e7732a67f1079ed13355bbeb285b"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/Microsoft.XboxApp_48.54.25001.0_arm__8wekyb3d8bbwe/Assets/GamesXboxHubSmallTile.scale-200_contrast-white.png",
+    "sha256": "71efc90696f6447bfbd4901333faf9a7c2b7e7732a67f1079ed13355bbeb285b"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/Microsoft.XboxApp_48.54.25001.0_arm__8wekyb3d8bbwe/Assets/GamesXboxHubSmallTile.scale-240.png",
+    "sha256": "a26eb6c581ad414c747a533a7a9b25e064189a52100924dd8fd5b0a5e2af72cf"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/Microsoft.XboxApp_48.54.25001.0_arm__8wekyb3d8bbwe/Assets/GamesXboxHubSmallTile.scale-240_contrast-high.png",
+    "sha256": "a26eb6c581ad414c747a533a7a9b25e064189a52100924dd8fd5b0a5e2af72cf"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/Microsoft.XboxApp_48.54.25001.0_arm__8wekyb3d8bbwe/Assets/GamesXboxHubSmallTile.scale-240_contrast-white.png",
+    "sha256": "a26eb6c581ad414c747a533a7a9b25e064189a52100924dd8fd5b0a5e2af72cf"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/Microsoft.XboxApp_48.54.25001.0_arm__8wekyb3d8bbwe/Assets/GamesXboxHubSmallTile.scale-300.png",
+    "sha256": "60c48a65ef2c36a345807bf0df87ebf5a83eb287bc04f428e1d71e41632a0d16"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/Microsoft.XboxApp_48.54.25001.0_arm__8wekyb3d8bbwe/Assets/GamesXboxHubSmallTile.scale-300_contrast-high.png",
+    "sha256": "60c48a65ef2c36a345807bf0df87ebf5a83eb287bc04f428e1d71e41632a0d16"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/Microsoft.XboxApp_48.54.25001.0_arm__8wekyb3d8bbwe/Assets/GamesXboxHubSmallTile.scale-300_contrast-white.png",
+    "sha256": "60c48a65ef2c36a345807bf0df87ebf5a83eb287bc04f428e1d71e41632a0d16"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/Microsoft.XboxApp_48.54.25001.0_arm__8wekyb3d8bbwe/Assets/GamesXboxHubSmallTile.scale-400.png",
+    "sha256": "b72ece7b21fb358eb48122063e87e96d4052e8bdb9b8bd3ef7e582e1b9dc68d7"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/Microsoft.XboxApp_48.54.25001.0_arm__8wekyb3d8bbwe/Assets/GamesXboxHubSmallTile.scale-400_contrast-high.png",
+    "sha256": "b72ece7b21fb358eb48122063e87e96d4052e8bdb9b8bd3ef7e582e1b9dc68d7"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/Microsoft.XboxApp_48.54.25001.0_arm__8wekyb3d8bbwe/Assets/GamesXboxHubSmallTile.scale-400_contrast-white.png",
+    "sha256": "b72ece7b21fb358eb48122063e87e96d4052e8bdb9b8bd3ef7e582e1b9dc68d7"
   },
   {
     "path": "Data/Programs/WindowsApps/microsoft.xboxapp_48.54.25001.0_arm__8wekyb3d8bbwe/Assets/gamesxboxhubsplashscreen.png",
-    "sha256": "bfc7104a1dce00b41669a413fe14d70bb0b192da05da97fe10714155334a399e"
+    "sha256": "41f953b0cdb80577af49e29940a092b3d01fc21b965711a6fa27713154dd039a"
   },
   {
     "path": "Data/Programs/WindowsApps/microsoft.xboxapp_48.54.25001.0_arm__8wekyb3d8bbwe/Assets/gamesxboxhubsplashscreen.scale-100.png",
-    "sha256": "bfc7104a1dce00b41669a413fe14d70bb0b192da05da97fe10714155334a399e"
+    "sha256": "41f953b0cdb80577af49e29940a092b3d01fc21b965711a6fa27713154dd039a"
   },
   {
     "path": "Data/Programs/WindowsApps/microsoft.xboxapp_48.54.25001.0_arm__8wekyb3d8bbwe/Assets/gamesxboxhubsplashscreen.scale-100_contrast-high.png",
-    "sha256": "bfc7104a1dce00b41669a413fe14d70bb0b192da05da97fe10714155334a399e"
+    "sha256": "41f953b0cdb80577af49e29940a092b3d01fc21b965711a6fa27713154dd039a"
   },
   {
     "path": "Data/Programs/WindowsApps/microsoft.xboxapp_48.54.25001.0_arm__8wekyb3d8bbwe/Assets/gamesxboxhubsplashscreen.scale-100_contrast-white.png",
-    "sha256": "bfc7104a1dce00b41669a413fe14d70bb0b192da05da97fe10714155334a399e"
+    "sha256": "41f953b0cdb80577af49e29940a092b3d01fc21b965711a6fa27713154dd039a"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/Microsoft.XboxApp_48.54.25001.0_arm__8wekyb3d8bbwe/Assets/GamesXboxHubSplashScreen.scale-200.png",
+    "sha256": "8f27536d6813d71fa417cc06eb0c8d13c232e55856de1f663736d40acadaf726"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/Microsoft.XboxApp_48.54.25001.0_arm__8wekyb3d8bbwe/Assets/GamesXboxHubSplashScreen.scale-200_contrast-high.png",
+    "sha256": "8f27536d6813d71fa417cc06eb0c8d13c232e55856de1f663736d40acadaf726"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/Microsoft.XboxApp_48.54.25001.0_arm__8wekyb3d8bbwe/Assets/GamesXboxHubSplashScreen.scale-200_contrast-white.png",
+    "sha256": "8f27536d6813d71fa417cc06eb0c8d13c232e55856de1f663736d40acadaf726"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/Microsoft.XboxApp_48.54.25001.0_arm__8wekyb3d8bbwe/Assets/GamesXboxHubSplashScreen.scale-240.png",
+    "sha256": "b8321048194ca54f56073d085ed2e28763790afdc0c16667b99784efa822b777"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/Microsoft.XboxApp_48.54.25001.0_arm__8wekyb3d8bbwe/Assets/GamesXboxHubSplashScreen.scale-240_contrast-high.png",
+    "sha256": "b8321048194ca54f56073d085ed2e28763790afdc0c16667b99784efa822b777"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/Microsoft.XboxApp_48.54.25001.0_arm__8wekyb3d8bbwe/Assets/GamesXboxHubSplashScreen.scale-240_contrast-white.png",
+    "sha256": "b8321048194ca54f56073d085ed2e28763790afdc0c16667b99784efa822b777"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/Microsoft.XboxApp_48.54.25001.0_arm__8wekyb3d8bbwe/Assets/GamesXboxHubSplashScreen.scale-300.png",
+    "sha256": "fa2aeb92b6602f4bfd8ce7492baa31dc243c3662a5e4127a208a3f816a3f6f63"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/Microsoft.XboxApp_48.54.25001.0_arm__8wekyb3d8bbwe/Assets/GamesXboxHubSplashScreen.scale-300_contrast-high.png",
+    "sha256": "fa2aeb92b6602f4bfd8ce7492baa31dc243c3662a5e4127a208a3f816a3f6f63"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/Microsoft.XboxApp_48.54.25001.0_arm__8wekyb3d8bbwe/Assets/GamesXboxHubSplashScreen.scale-300_contrast-white.png",
+    "sha256": "fa2aeb92b6602f4bfd8ce7492baa31dc243c3662a5e4127a208a3f816a3f6f63"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/Microsoft.XboxApp_48.54.25001.0_arm__8wekyb3d8bbwe/Assets/GamesXboxHubSplashScreen.scale-400.png",
+    "sha256": "cb1a478b3eb9355a236d5666eae396d1766923b0aad04471bf52abb01fd0b62e"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/Microsoft.XboxApp_48.54.25001.0_arm__8wekyb3d8bbwe/Assets/GamesXboxHubSplashScreen.scale-400_contrast-high.png",
+    "sha256": "cb1a478b3eb9355a236d5666eae396d1766923b0aad04471bf52abb01fd0b62e"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/Microsoft.XboxApp_48.54.25001.0_arm__8wekyb3d8bbwe/Assets/GamesXboxHubSplashScreen.scale-400_contrast-white.png",
+    "sha256": "cb1a478b3eb9355a236d5666eae396d1766923b0aad04471bf52abb01fd0b62e"
   },
   {
     "path": "Data/Programs/WindowsApps/microsoft.xboxapp_48.54.25001.0_arm__8wekyb3d8bbwe/Assets/gamesxboxhubstorelogo.png",
-    "sha256": "85b25229a920c6db61da53545a0fb4a0e77c7f72176bfc282449e48d49deebb8"
+    "sha256": "1dee579b731bbab5e2f24c76302cf2139b5db32e65f938a98bfef8fc01d8d4db"
   },
   {
     "path": "Data/Programs/WindowsApps/microsoft.xboxapp_48.54.25001.0_arm__8wekyb3d8bbwe/Assets/gamesxboxhubstorelogo.scale-100.png",
-    "sha256": "85b25229a920c6db61da53545a0fb4a0e77c7f72176bfc282449e48d49deebb8"
+    "sha256": "1dee579b731bbab5e2f24c76302cf2139b5db32e65f938a98bfef8fc01d8d4db"
+  },
+  {
+    "path": "data/programs/windowsapps/microsoft.xboxapp_48.54.25001.0_arm__8wekyb3d8bbwe/assets/gamesxboxhubstorelogo.scale-100_contrast-high.png",
+    "sha256": "1dee579b731bbab5e2f24c76302cf2139b5db32e65f938a98bfef8fc01d8d4db"
+  },
+  {
+    "path": "data/programs/windowsapps/microsoft.xboxapp_48.54.25001.0_arm__8wekyb3d8bbwe/assets/gamesxboxhubstorelogo.scale-100_contrast-white.png",
+    "sha256": "1dee579b731bbab5e2f24c76302cf2139b5db32e65f938a98bfef8fc01d8d4db"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/Microsoft.XboxApp_48.54.25001.0_arm__8wekyb3d8bbwe/Assets/GamesXboxHubStoreLogo.scale-200.png",
+    "sha256": "90e1eb10d5b96a9642a58c5bb12a16f45ba0d1161865f039d1230e92dd0fe649"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/Microsoft.XboxApp_48.54.25001.0_arm__8wekyb3d8bbwe/Assets/GamesXboxHubStoreLogo.scale-200_contrast-high.png",
+    "sha256": "90e1eb10d5b96a9642a58c5bb12a16f45ba0d1161865f039d1230e92dd0fe649"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/Microsoft.XboxApp_48.54.25001.0_arm__8wekyb3d8bbwe/Assets/GamesXboxHubStoreLogo.scale-200_contrast-white.png",
+    "sha256": "90e1eb10d5b96a9642a58c5bb12a16f45ba0d1161865f039d1230e92dd0fe649"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/Microsoft.XboxApp_48.54.25001.0_arm__8wekyb3d8bbwe/Assets/GamesXboxHubStoreLogo.scale-240.png",
+    "sha256": "e749deb538d35ea52635a4335ad6ea241f6cf2069684124ecd15f234bfa679fd"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/Microsoft.XboxApp_48.54.25001.0_arm__8wekyb3d8bbwe/Assets/GamesXboxHubStoreLogo.scale-240_contrast-high.png",
+    "sha256": "e749deb538d35ea52635a4335ad6ea241f6cf2069684124ecd15f234bfa679fd"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/Microsoft.XboxApp_48.54.25001.0_arm__8wekyb3d8bbwe/Assets/GamesXboxHubStoreLogo.scale-240_contrast-white.png",
+    "sha256": "e749deb538d35ea52635a4335ad6ea241f6cf2069684124ecd15f234bfa679fd"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/Microsoft.XboxApp_48.54.25001.0_arm__8wekyb3d8bbwe/Assets/GamesXboxHubStoreLogo.scale-300.png",
+    "sha256": "38c75f3a63b7c1dcd3ed07cf76fc0b6ab5f05e931812cf42df5cb5bcfa3e6e5e"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/Microsoft.XboxApp_48.54.25001.0_arm__8wekyb3d8bbwe/Assets/GamesXboxHubStoreLogo.scale-300_contrast-high.png",
+    "sha256": "38c75f3a63b7c1dcd3ed07cf76fc0b6ab5f05e931812cf42df5cb5bcfa3e6e5e"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/Microsoft.XboxApp_48.54.25001.0_arm__8wekyb3d8bbwe/Assets/GamesXboxHubStoreLogo.scale-300_contrast-white.png",
+    "sha256": "38c75f3a63b7c1dcd3ed07cf76fc0b6ab5f05e931812cf42df5cb5bcfa3e6e5e"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/Microsoft.XboxApp_48.54.25001.0_arm__8wekyb3d8bbwe/Assets/GamesXboxHubStoreLogo.scale-400.png",
+    "sha256": "39f8347f26b2aac03152fffcb258db89cffd6d2aa3569302842d13bffc97cb2e"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/Microsoft.XboxApp_48.54.25001.0_arm__8wekyb3d8bbwe/Assets/GamesXboxHubStoreLogo.scale-400_contrast-high.png",
+    "sha256": "39f8347f26b2aac03152fffcb258db89cffd6d2aa3569302842d13bffc97cb2e"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/Microsoft.XboxApp_48.54.25001.0_arm__8wekyb3d8bbwe/Assets/GamesXboxHubStoreLogo.scale-400_contrast-white.png",
+    "sha256": "39f8347f26b2aac03152fffcb258db89cffd6d2aa3569302842d13bffc97cb2e"
   },
   {
     "path": "Data/Programs/WindowsApps/microsoft.xboxapp_48.54.25001.0_arm__8wekyb3d8bbwe/Assets/gamesxboxhubwidetile.png",
-    "sha256": "41ab9f24e367db7a5ff644bb77615322c32ebf3e239c0fc95de17db594674649"
+    "sha256": "b535b1612f0e15bce0b0eab50c70173026597eb6a5c46c37a3b8c54fdf634ed0"
   },
   {
     "path": "Data/Programs/WindowsApps/microsoft.xboxapp_48.54.25001.0_arm__8wekyb3d8bbwe/Assets/gamesxboxhubwidetile.scale-100.png",
-    "sha256": "41ab9f24e367db7a5ff644bb77615322c32ebf3e239c0fc95de17db594674649"
+    "sha256": "b535b1612f0e15bce0b0eab50c70173026597eb6a5c46c37a3b8c54fdf634ed0"
+  },
+  {
+    "path": "data/programs/windowsapps/microsoft.xboxapp_48.54.25001.0_arm__8wekyb3d8bbwe/assets/gamesxboxhubwidetile.scale-100_contrast-high.png",
+    "sha256": "b535b1612f0e15bce0b0eab50c70173026597eb6a5c46c37a3b8c54fdf634ed0"
+  },
+  {
+    "path": "data/programs/windowsapps/microsoft.xboxapp_48.54.25001.0_arm__8wekyb3d8bbwe/assets/gamesxboxhubwidetile.scale-100_contrast-white.png",
+    "sha256": "b535b1612f0e15bce0b0eab50c70173026597eb6a5c46c37a3b8c54fdf634ed0"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/Microsoft.XboxApp_48.54.25001.0_arm__8wekyb3d8bbwe/Assets/GamesXboxHubWideTile.scale-200.png",
+    "sha256": "b15cb88eb3c5d07b0e0370f94ab09f9c255af35093787ce3e4c853ce110b8711"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/Microsoft.XboxApp_48.54.25001.0_arm__8wekyb3d8bbwe/Assets/GamesXboxHubWideTile.scale-200_contrast-high.png",
+    "sha256": "b15cb88eb3c5d07b0e0370f94ab09f9c255af35093787ce3e4c853ce110b8711"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/Microsoft.XboxApp_48.54.25001.0_arm__8wekyb3d8bbwe/Assets/GamesXboxHubWideTile.scale-200_contrast-white.png",
+    "sha256": "b15cb88eb3c5d07b0e0370f94ab09f9c255af35093787ce3e4c853ce110b8711"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/Microsoft.XboxApp_48.54.25001.0_arm__8wekyb3d8bbwe/Assets/GamesXboxHubWideTile.scale-240.png",
+    "sha256": "4ed8c8ad3bd039fddea68cef243d4fe7753302c529f327554cb2aa5bf387eff1"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/Microsoft.XboxApp_48.54.25001.0_arm__8wekyb3d8bbwe/Assets/GamesXboxHubWideTile.scale-240_contrast-high.png",
+    "sha256": "4ed8c8ad3bd039fddea68cef243d4fe7753302c529f327554cb2aa5bf387eff1"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/Microsoft.XboxApp_48.54.25001.0_arm__8wekyb3d8bbwe/Assets/GamesXboxHubWideTile.scale-240_contrast-white.png",
+    "sha256": "4ed8c8ad3bd039fddea68cef243d4fe7753302c529f327554cb2aa5bf387eff1"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/Microsoft.XboxApp_48.54.25001.0_arm__8wekyb3d8bbwe/Assets/GamesXboxHubWideTile.scale-300.png",
+    "sha256": "500138ac68033e3419c5eb824b9668b6fd451e4414dd230728c5ad5fc8ffad3e"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/Microsoft.XboxApp_48.54.25001.0_arm__8wekyb3d8bbwe/Assets/GamesXboxHubWideTile.scale-300_contrast-high.png",
+    "sha256": "500138ac68033e3419c5eb824b9668b6fd451e4414dd230728c5ad5fc8ffad3e"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/Microsoft.XboxApp_48.54.25001.0_arm__8wekyb3d8bbwe/Assets/GamesXboxHubWideTile.scale-300_contrast-white.png",
+    "sha256": "500138ac68033e3419c5eb824b9668b6fd451e4414dd230728c5ad5fc8ffad3e"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/Microsoft.XboxApp_48.54.25001.0_arm__8wekyb3d8bbwe/Assets/GamesXboxHubWideTile.scale-400.png",
+    "sha256": "318959046232e2114d65e7888977ed41e20724a42bedf039349bb614d598b6ba"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/Microsoft.XboxApp_48.54.25001.0_arm__8wekyb3d8bbwe/Assets/GamesXboxHubWideTile.scale-400_contrast-high.png",
+    "sha256": "318959046232e2114d65e7888977ed41e20724a42bedf039349bb614d598b6ba"
+  },
+  {
+    "path": "Data/Programs/WindowsApps/Microsoft.XboxApp_48.54.25001.0_arm__8wekyb3d8bbwe/Assets/GamesXboxHubWideTile.scale-400_contrast-white.png",
+    "sha256": "318959046232e2114d65e7888977ed41e20724a42bedf039349bb614d598b6ba"
   },
   {
     "path": "Data/Programs/WindowsApps/Microsoft.ZuneMusic_10.18052.11112.0_arm__8wekyb3d8bbwe/Assets/contrast-black/AppList.scale-200_contrast-black.png",

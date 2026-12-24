@@ -82,9 +82,11 @@ makepri dump /if (Join-Path $work 'resources.pri') /of (Join-Path $work 'resourc
 
 Run **fsutil hardlink list** on each target PNG before replacing it. For files with multiple paths, follow the optional shared icon procedure below. In the original Lumia backup, MiracastView, PrintDialog, and RingtoneApp shared the package **StoreLogo.png**. The three apps also shared a separate **Logo.png** group. RingtoneApp has an independent **SmallLogo.png**, whose bell artwork can appear in Apps & features. Use the results for your own device.
 
-### Use the shared Fluent icon (optional)
+### Independent MiracastView and PrintDialog icons
 
-`assets/shared-icons/` provides the same generic artwork at each original file size. List all paths with **fsutil hardlink list** and confirm that every path can use the same artwork. Skip the group if any path is unfamiliar or needs distinct artwork. Back up the shared file and record every path. Write the PNG in place through one path to preserve the links. To roll back, write the original back through one path.
+The final primary **assets/icons/** collection provides separate Logo, SmallLogo and StoreLogo PNGs for each app. Back up every original hard-link name and its permissions. Detach only the two apps' target names, then install independent files with the original permissions. Preserve RingtoneApp's existing bytes and separate bell icon. Do not overwrite a shared file in place with different artwork. Rollback restores both original bytes and link relationships.
+
+**assets/shared-icons/** now contains only the two retained RingtoneApp logo files; it is no longer the common image source for MiracastView and PrintDialog. Both independent designs were verified on the phone; RingtoneApp was unchanged.
 
 ### Separate monochrome notification badges
 
@@ -108,6 +110,23 @@ These corrections were written, read back, and confirmed after reboot.
 
 Calendar and Weather increased from about 75% to about 96% of the canvas along the longest visible edge, using Phone, MessagingLite, and Outlook Mail as size references while retaining a small margin. Each variant keeps its original canvas and monochrome color, rendered down from SVG or high-resolution artwork. The Phone, MessagingLite, and Mail reference files retain their contents. Microsoft Store had been omitted from the earlier write lists and is now included.
 
+### Verified contrast, source quality and final resource selection
+
+| Scope | Final scheme and device result |
+| --- | --- |
+| Excel, OneNote, Word, Microsoft News, Microsoft Store | Main-entry and tile contrast variants use the corresponding Fluent artwork. OneNote notebook, section and page graphics retain their separate roles. |
+| Messaging / MessagingLite | Isolated pixel specks were removed from static artwork. MessagingLite's 13 contrast images match their corrected ordinary white images, including cutout expressions, canvas, size and SIM indicators. Skip classic Messaging when absent; do not invent undeclared contrast paths. Private fonts and embedded XBF artwork are outside this change. |
+| Microsoft Solitaire Collection | Artwork uses the maximum native 256 px ICO frame, with the required scale candidates registered in PRI. Large-tile/splash images at 300/400% can exceed source detail. Clarity was confirmed on the reference phone after correcting resource selection. |
+| Xbox Console Companion | White SVG artwork uses the **#107C10** brand background. App icons, tiles, package logos, splash and contrast variants share this style; the dedicated small-tile artwork is centered. |
+
+**A high-resolution PNG does not prove that an existing tile selected it.** Read-only inspection found **Tile.CACHEDPROPS** pointing to **scale-200.png** for normal Calculator and Alarms entries, but still to **scale-100.png** for Xbox and Solitaire. In a fresh ESE working copy, update only the corresponding property blocks for these two APPREFs. Xbox's small tile now uses SmallTile instead of MedTile, with #107C10 in VISUALPROPS. Preserve logical resource URIs and let PRI handle scale/contrast selection; do not hard-code every manifest URI to a physical filename.
+
+Declare Xbox's dedicated small tile consistently in its package manifest, registered manifest copy, **Application.Square71x71Logo**, and **MrtApplication.Square71x71LogoReference**. The ordinary/contrast resource sets include registered **100/200/240/300/400%** candidates. Added PNGs require corresponding PRI candidates while preserving original strings, qualifier priorities and embedded data. Keep the manifest Resources scale union consistent as well.
+
+The reference edit retained 98 Tile and 11 TileView rows. Only the intended columns of two tile rows and two Xbox small-tile registration fields changed. No cache directory was wiped, and no component was removed or hidden. Files, hard links, permissions and rollback were checked. After reboot, the user confirmed normal Xbox/Solitaire clarity and a centered Xbox small tile. **The density/cache correction leaves both apps' monochrome notification badges unchanged.** Compare a normal app on another phone before choosing its scale; never reuse the reference device's record IDs or cached absolute paths.
+
+See the [final installation plan](final-installation-plan.md) and [assets/installation-plan.json](../assets/installation-plan.json) for ordering, property keys and backup scope. Personal databases and backups stay local. File Explorer's internal file-type icons and Messaging private-font artwork remain excluded.
+
 ### Maps and Field Test splash corrections
 
 Both corrections were written, read back, and confirmed after reboot.
@@ -125,7 +144,7 @@ The final resources include the confirmed OneDrive, Tips, Lumia Highlights, and 
 
 OneDrive is larger, Calculator slightly larger, and Podcasts smaller. Startup contrast-black/contrast-white variants now use the corresponding colored Fluent artwork for Money, Microsoft News, Weather, Edge, Alarms & Clock, Calculator, Outlook Mail and Calendar, Voice Recorder, Microsoft Store, and Xbox Console Companion. Tips and Voice Recorder also require their registered scale resource packages. Select exact paths from the asset index.
 
-Word, Excel, PowerPoint, OneNote, Microsoft Solitaire Collection, Paint 3D, the unmodified legacy Microsoft.Wallet_1.0.16328.0 package, and transparent startup resources retain their existing artwork. The newer Microsoft.MicrosoftWallet_2.3.17311.0 entry already uses the confirmed colored Microsoft Wallet logo. Continuum retains its nonstandard square startup canvas. Existing background settings remain unchanged.
+Word, Excel, PowerPoint, OneNote, Paint 3D, the unmodified legacy Microsoft.Wallet_1.0.16328.0 package, and transparent startup resources retain their existing artwork. The newer Microsoft.MicrosoftWallet_2.3.17311.0 entry already uses the confirmed colored Microsoft Wallet logo. Continuum retains its nonstandard square startup canvas. Existing background settings remain unchanged.
 
 Before writing, back up every member of each actual hard-link group. Startup aliases sharing app-list, tile, or notification resources must be separated only where their required artwork differs, retaining the other aliases and original permissions. This verified startup batch backed up 62 paths and checked 231 protected files; the single-color notification badges remain intact. Read back image hashes and verify link groups. Restore batches in reverse order when rolling back.
 
@@ -206,7 +225,7 @@ Background adjustments are independent of uninstalling apps, hiding apps, and re
 - **Startup background.** For Podcasts, MSN News, Edge, Outlook Mail, Outlook Calendar and Voice Recorder, remove the fixed **BackgroundColor** attribute from the relevant **SplashScreen** element in the backed-up manifest copy. In a fresh local SQLite working copy, set only the matching **Application.SplashScreenBackgroundColor** values to **0**, following the same convention as Calculator on the reference phone. Keep each startup PNG transparent around the artwork. Windows decides the fallback color.
 - **Edge background.** ContentProcess and BCHost can retain blue declarations after the main entry is transparent. Set their **VisualElements.BackgroundColor** to **transparent** and, in the database working copy, set **Application.BackgroundColor** to **16777215 (0x00FFFFFF)** by full AUMID. The final device result confirms that this removes the blue background in Apps & features.
 - **App-list background.** Connect, MiracastView, PrintDialog and RingtoneApp use the transparent **Application.BackgroundColor** value from the same phone. The two Microsoft account providers use **#FF464646** in that field. Identify the account entries as **Microsoft.CloudExperienceHost** and **Microsoft.AAD.BrokerPlugin**. The field for startup backgrounds is independent.
-- **Validate and roll back.** Save the current database together with any WAL and SHM files. Take a consistent SQLite backup and edit the copy by matching the full package identity and AUMID. Run **PRAGMA integrity_check** and verify the intended rows. Before installing, compare the mounted files with the original backup, including any sidecars. Stage the candidate with the original permissions, rename the original database and sidecars as a set, and install the candidate. Restore the original matching set and manifests together if rollback is needed. Keep the phone offline during the operation. Xbox Console Companion retains the selected black tile and splash backgrounds.
+- **Validate and roll back.** Save the current database together with any WAL and SHM files. Take a consistent SQLite backup and edit the copy by matching the full package identity and AUMID. Run **PRAGMA integrity_check** and verify the intended rows. Before installing, compare the mounted files with the original backup, including any sidecars. Stage the candidate with the original permissions, rename the original database and sidecars as a set, and install the candidate. Restore the original matching set and manifests together if rollback is needed. Keep the phone offline during the operation. Xbox Console Companion uses white artwork on **#107C10**. Its application and splash background fields use signed ARGB **-15696880 (0xFF107C10)**, matching the pinned tile VISUALPROPS background.
 ## 5. Remove broken or unused apps
 
 ### Uninstall apps (optional)

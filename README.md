@@ -58,7 +58,7 @@ Once the compatible Store is installed, you can try updating some installed UWP 
 
 ### Replace an app's icons
 
-[Icon comparison](docs/package-logo-comparison.md)
+[Icon comparison](docs/package-logo-comparison.md) · [Final installation plan](docs/final-installation-plan.md)
 
 1. Locate the app by its full package name, version, and **InstalledLocation**. Back up every PNG you plan to overwrite, preserving relative paths. Back up the relevant manifest and tile database if you are also changing background colors.
 2. Find the resources for each surface. Cover each surface used by the installed app.
@@ -72,7 +72,7 @@ Once the compatible Store is installed, you can try updating some installed UWP 
 
 3. Use the indexed PNG for the exact package version and relative path. When making your own replacements, downscale from high-resolution artwork for each target size. Preserve each filename, canvas size, and location, including `scale-*` and `targetsize-*` variants and split packages. App updates or reinstalls can restore the original images.
 
-Check hard links before replacing files. Shared generic logos retain their original links. Where a badge shares a file with a colored app icon, back up the complete group and separate only the required paths, as described in the [manual guide](docs/manual.en.md). The [shared Fluent artwork](assets/shared-icons/) is available for compatible shared groups.
+Check hard links before replacing files. MiracastView and PrintDialog use detached, independent icon paths; RingtoneApp stays unchanged. Other compatible shared generic logos retain their original links. Where a badge shares a file with a colored app icon, back up the complete group and separate only the required paths, as described in the [manual guide](docs/manual.en.md). The two retained RingtoneApp logos are in [assets/shared-icons/](assets/shared-icons/).
 
 Storage uses six DLL images covering on/off states for All apps, small tiles, and medium tiles. Match the device's resolution-specific UIXMobileAssets DLL and back it up before editing its resources. The project supplies PNG assets, with additional optional resources in **assets/optional-icons/**. Adapt the installed DLL locally using the procedure in the manual guide.
 
@@ -86,7 +86,7 @@ Transfer my Data retains its original icons and splash background. Its Windows P
 
 Background adjustments are independent of uninstalling apps, hiding apps, and replacing icons. Back up the relevant manifests and databases before changing backgrounds.
 
-Remove app-defined tile backgrounds where they clash with colored Fluent icons. Let Windows choose the splash background for a consistent appearance. Update the relevant manifest, application registration, and pinned tile record together. Edge's Apps & features background also requires its ContentProcess and BCHost entries. Xbox Console Companion uses the selected black tile and splash backgrounds. See the [manual guide](docs/manual.en.md) for the procedure.
+Remove app-defined tile backgrounds where they clash with colored Fluent icons. Let Windows choose the splash background for a consistent appearance. Update the relevant manifest, application registration, and pinned tile record together. Edge's Apps & features background also requires its ContentProcess and BCHost entries. Xbox Console Companion uses white SVG artwork with **#107C10** green tile and splash backgrounds. See the [manual guide](docs/manual.en.md) for the procedure.
 
 ## 5. Remove broken or unused apps (optional)
 

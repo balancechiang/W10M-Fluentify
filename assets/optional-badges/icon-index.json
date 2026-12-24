@@ -606,9 +606,9 @@
   },
   {
     "path": "Data/Programs/WindowsApps/microsoft.xboxapp_48.54.25001.0_arm__8wekyb3d8bbwe/Assets/gamesxboxhubbadgelogo.png",
-    "sha256": "ac7ecf773da18ed39e30506424d9629ebac41e289d9a9005ec03570ff117b11b",
+    "sha256": "f832b5854ecbc118185fbcabfd1387a1e62cd516a596fceff1a15b8ff7422732",
     "app": "Xbox Console Companion",
-    "source": "Xbox_Logo.svg.webp",
+    "source": "user-supplied Xbox_app_logo.svg; verified white badge",
     "size": [
       24,
       24
@@ -617,9 +617,9 @@
   },
   {
     "path": "Data/Programs/WindowsApps/microsoft.xboxapp_48.54.25001.0_arm__8wekyb3d8bbwe/Assets/gamesxboxhubbadgelogo.scale-100.png",
-    "sha256": "ac7ecf773da18ed39e30506424d9629ebac41e289d9a9005ec03570ff117b11b",
+    "sha256": "f832b5854ecbc118185fbcabfd1387a1e62cd516a596fceff1a15b8ff7422732",
     "app": "Xbox Console Companion",
-    "source": "Xbox_Logo.svg.webp",
+    "source": "user-supplied Xbox_app_logo.svg; verified white badge",
     "size": [
       24,
       24
@@ -628,9 +628,9 @@
   },
   {
     "path": "Data/Programs/WindowsApps/microsoft.xboxapp_48.54.25001.0_arm__8wekyb3d8bbwe/Assets/gamesxboxhubbadgelogo.scale-100_contrast-high.png",
-    "sha256": "ac7ecf773da18ed39e30506424d9629ebac41e289d9a9005ec03570ff117b11b",
+    "sha256": "f832b5854ecbc118185fbcabfd1387a1e62cd516a596fceff1a15b8ff7422732",
     "app": "Xbox Console Companion",
-    "source": "Xbox_Logo.svg.webp",
+    "source": "user-supplied Xbox_app_logo.svg; verified white badge",
     "size": [
       24,
       24
@@ -639,13 +639,13 @@
   },
   {
     "path": "Data/Programs/WindowsApps/microsoft.xboxapp_48.54.25001.0_arm__8wekyb3d8bbwe/Assets/gamesxboxhubbadgelogo.scale-100_contrast-white.png",
-    "sha256": "10f6aa5f00120c5cab84ca228626033d22a0da4c0acdb63889df96c35f1df75f",
+    "sha256": "f832b5854ecbc118185fbcabfd1387a1e62cd516a596fceff1a15b8ff7422732",
     "app": "Xbox Console Companion",
-    "source": "Xbox_Logo.svg.webp",
+    "source": "user-supplied Xbox_app_logo.svg; verified white badge",
     "size": [
       24,
       24
     ],
-    "rgb": "#000000"
+    "rgb": "#FFFFFF"
   }
 ]

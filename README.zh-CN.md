@@ -58,7 +58,7 @@ SQLite 的 WAL 可能含有已提交的写入。保留完整的 TileDataLayer �
 
 ### 替换一个应用的图标
 
-[图标对比](docs/package-logo-comparison.md)
+[图标对比](docs/package-logo-comparison.md) · [最终整合方案](docs/final-installation-plan.md)
 
 1. 按完整包名、版本和 **InstalledLocation** 定位安装目录。在改动前备份将覆盖的 PNG。若要调整底色，再备份涉及的清单和磁贴数据库。备份应保留原有相对路径。
 2. 按显示位置找到对应资源。覆盖当前应用实际使用的各个显示位置。
@@ -72,7 +72,7 @@ SQLite 的 WAL 可能含有已提交的写入。保留完整的 TileDataLayer �
 
 3. 使用索引中对应包版本和相对路径的 PNG。自行制作时，从高清原图缩小到各个目标尺寸，避免把小图放大。保留原文件名、画布尺寸和目录，分别适配 `scale-*`、`targetsize-*` 和资源子包。应用更新或重装可能恢复原图。
 
-替换前检查硬链接。共用通用图标的资源保留原链接。如果通知徽标与彩色应用小图共用文件，先备份整个链接组，再仅拆分需要独立图稿的路径，方法见[手动指南](docs/手动操作.md)。适合共用的资源可选用[通用 Fluent 图稿](assets/shared-icons/)。
+替换前检查硬链接。MiracastView 与 PrintDialog 使用已分离的独立图标路径，RingtoneApp 保持原样；其他适合共用的资源保留原链接。如果通知徽标与彩色应用小图共用文件，先备份整个链接组，再仅拆分需要独立图稿的路径，方法见[手动指南](docs/手动操作.md)。两张保留的 RingtoneApp Logo 见 [assets/shared-icons/](assets/shared-icons/)。
 
 Storage 使用 DLL 中的六张图，分别对应所有应用、小磁贴和中磁贴的 on/off 状态。先备份与本机分辨率匹配的 UIXMobileAssets DLL，再按资源名称替换。项目提供 PNG 素材，其他可选资源在 **assets/optional-icons/**，实际安装的 DLL 按手动指南在本地适配。
 
@@ -86,7 +86,7 @@ Transfer my Data 保留原版图标和启动底色。它使用 Windows Phone Sil
 
 底色调整与卸载应用、隐藏应用及图标替换相互独立。调整前备份涉及的清单和数据库。
 
-可移除应用指定的磁贴底色，避免与彩色 Fluent 图标冲突。启动页也可去掉单独的底色声明，由系统决定背景，让启动页风格统一。清单、应用注册记录及已固定磁贴记录需同步处理。Edge 在「应用和功能」中的背景还涉及 ContentProcess 和 BCHost 两个入口。Xbox Console Companion 使用所选的黑色磁贴和启动背景。具体操作见[手动指南](docs/手动操作.md)。
+可移除应用指定的磁贴底色，避免与彩色 Fluent 图标冲突。启动页也可去掉单独的底色声明，由系统决定背景，让启动页风格统一。清单、应用注册记录及已固定磁贴记录需同步处理。Edge 在「应用和功能」中的背景还涉及 ContentProcess 和 BCHost 两个入口。Xbox Console Companion 使用 SVG 白标和 **#107C10** 绿色磁贴及启动背景。具体操作见[手动指南](docs/手动操作.md)。
 
 ## 5. 精简失效或不再使用的应用（可选）
 

@@ -1,29 +1,5 @@
 [
   {
-    "path": "Data/Programs/WindowsApps/906BEEDA-B7E6-4DDC-BA8D-AD5031223EF9_1.0.13169.318_arm__8wekyb3d8bbwe/Assets/Logo.png",
-    "sha256": "f4cf55be5a4d2ea3d360c5a06f99ce8ccc79acb4f509f22f0529caeee9a36345"
-  },
-  {
-    "path": "Data/Programs/WindowsApps/906BEEDA-B7E6-4DDC-BA8D-AD5031223EF9_1.0.13169.318_arm__8wekyb3d8bbwe/Assets/SmallLogo.png",
-    "sha256": "9cb19f7d5ab7bb9b43494608eb34ffdda8a7b9aa5d88abfa640191dbe0695936"
-  },
-  {
-    "path": "Data/Programs/WindowsApps/906BEEDA-B7E6-4DDC-BA8D-AD5031223EF9_1.0.13169.318_arm__8wekyb3d8bbwe/Assets/StoreLogo.png",
-    "sha256": "b18057367781fd9c0b5695dc26b8aa6475027afa778f26b0ae634fb254833c31"
-  },
-  {
-    "path": "Data/Programs/WindowsApps/Microsoft.PrintDialog_1.0.13169.318_arm__8wekyb3d8bbwe/Assets/Logo.png",
-    "sha256": "f4cf55be5a4d2ea3d360c5a06f99ce8ccc79acb4f509f22f0529caeee9a36345"
-  },
-  {
-    "path": "Data/Programs/WindowsApps/Microsoft.PrintDialog_1.0.13169.318_arm__8wekyb3d8bbwe/Assets/SmallLogo.png",
-    "sha256": "9cb19f7d5ab7bb9b43494608eb34ffdda8a7b9aa5d88abfa640191dbe0695936"
-  },
-  {
-    "path": "Data/Programs/WindowsApps/Microsoft.PrintDialog_1.0.13169.318_arm__8wekyb3d8bbwe/Assets/StoreLogo.png",
-    "sha256": "b18057367781fd9c0b5695dc26b8aa6475027afa778f26b0ae634fb254833c31"
-  },
-  {
     "path": "Data/Programs/WindowsApps/Microsoft.Tonepicker_1.0.13169.318_arm__8wekyb3d8bbwe/Assets/Logo.png",
     "sha256": "f4cf55be5a4d2ea3d360c5a06f99ce8ccc79acb4f509f22f0529caeee9a36345"
   },
