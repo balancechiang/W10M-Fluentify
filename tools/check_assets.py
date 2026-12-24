@@ -6,6 +6,8 @@ from pathlib import Path
 
 def verify_collection(source, index):
     rows = json.loads(index.read_text(encoding="utf-8"))
+    if isinstance(rows, dict):
+        rows = [{"path": row["file"], "sha256": row["sha256"]} for row in rows["resources"]]
     paths = set()
     failures = []
     for row in rows:
@@ -35,6 +37,7 @@ def main():
     for name in ("optional-icons", "optional-badges", "shared-icons"):
         source = assets / name
         verify_collection(source, source / "icon-index.json")
+    verify_collection(assets / "enterprise-file-icons", assets / "enterprise-file-icons/index.json")
 
 
 if __name__ == "__main__":

@@ -127,7 +127,7 @@ Declare Xbox's dedicated small tile consistently in its package manifest, regist
 
 The reference edit retained 98 Tile and 11 TileView rows. Only the intended columns of two tile rows and two Xbox small-tile registration fields changed. No cache directory was wiped, and no component was removed or hidden. Files, hard links, permissions and rollback were checked. After reboot, the user confirmed normal Xbox/Solitaire clarity and a centered Xbox small tile. **The density/cache correction leaves both apps' monochrome notification badges unchanged.** Compare a normal app on another phone before choosing its scale; never reuse the reference device's record IDs or cached absolute paths.
 
-See the [final installation plan](final-installation-plan.md) and [assets/installation-plan.json](../assets/installation-plan.json) for ordering, property keys and backup scope. Personal databases and backups stay local. File Explorer's internal file-type icons and Messaging private-font artwork remain excluded.
+See the [final installation plan](final-installation-plan.md) and [assets/installation-plan.json](../assets/installation-plan.json) for ordering, property keys and backup scope. Personal databases and backups stay local. Messaging private-font artwork remains excluded. File Explorer package/certificate file icons are now included as described below.
 
 ### Maps and Field Test splash corrections
 
@@ -155,6 +155,14 @@ Before writing, back up every member of each actual hard-link group. Startup ali
 The six files under **Windows/SystemApps/Microsoft.Windows.FileExplorer_cw5n1h2txyewy/Assets/** are **Folder_Large.scale-100.png**, **Folder_Large.scale-200.png**, **Folder_Large.scale-400.png**, and the matching three **Folder_Small** variants. They use the supplied Fluent folder artwork, preserving the original transparent canvases and centering the aspect-correct image within the stock bounds.
 
 The ICO source is 256 × 256, with a visible 224 × 176 image. The Large 400% candidate keeps that native resolution instead of upscaling, so it has additional padding on its 384 × 384 canvas. The other five variants fit at native resolution or smaller. All six device paths were independent files. Back up each original, write the matching indexed PNG, and verify hashes and links. The six replacements and 27 unchanged app files were checked; the owner confirmed the folder display after reboot. This change leaves File Explorer's app icon, tiles, startup image, executable, font, and PRI unchanged.
+
+### File Explorer internal file-type icons
+
+Package and enterprise-certificate file icons come from PNG resources in **Windows/System32/EnterpriseIconsAssets<resolution>.dll**, independently of folder artwork and system fonts. Use the [PNG index](../assets/enterprise-file-icons/index.json) and [packing method](enterprise-file-icons-packing.md) to replace six named RT_RCDATA (type 10), language 1033 resources in a local copy of the device's original DLL: **XAPFILEICON_LARGE/MEDIUM/SMALL** and **AETXFILEICON_LARGE/MEDIUM/SMALL**.
+
+The reference Lumia 950 XL had only **EnterpriseIconsAssets1440x2560.dll**, so only that existing file was written. The supplied emulator DLL was x86 and was not deployed. The phone's original ARM DLL retained its machine type, non-resource sections, other resources, canvases and transparency. The backup hash and a local write/restore exercise were checked before deployment. Readback verified the written hash, file identity, hard link and permissions. After reboot, the owner confirmed normal file-icon display in both light and dark themes. No caches, databases or components were removed or changed.
+
+The repository supplies 36 PNGs across six resolutions and a local packing method, with no original or patched DLLs. Other resolutions were not tested on this reference phone. Rollback restores the complete device-specific backup DLL and verifies its hash, permissions and links; never substitute an emulator or another phone's DLL.
 
 ### Storage state artwork
 

@@ -1,0 +1,259 @@
+{
+  "status": "reference_1440x2560_reboot_verified_light_and_dark",
+  "reference_target": "Windows/System32/EnterpriseIconsAssets1440x2560.dll",
+  "other_resolutions": "supplied PNGs; not tested on reference phone",
+  "resources": [
+    {
+      "file": "png/1080x1920/AETXFILEICON_LARGE.png",
+      "sha256": "2c8c0504cf1cd23e8d2cde0d6d4397a16131a908f8451872792818aab7db38fd",
+      "resource_type": 10,
+      "resource_name": "AETXFILEICON_LARGE",
+      "language": 1033
+    },
+    {
+      "file": "png/1080x1920/AETXFILEICON_MEDIUM.png",
+      "sha256": "1a47d2969c47544cc70072e2da1134e40468833fb4e4478b7de1c9ee9a5642ce",
+      "resource_type": 10,
+      "resource_name": "AETXFILEICON_MEDIUM",
+      "language": 1033
+    },
+    {
+      "file": "png/1080x1920/AETXFILEICON_SMALL.png",
+      "sha256": "b97f63080c3328440fc986d4304b2e62ccd965b5c4a022d8e629eb982b3d51f2",
+      "resource_type": 10,
+      "resource_name": "AETXFILEICON_SMALL",
+      "language": 1033
+    },
+    {
+      "file": "png/1080x1920/XAPFILEICON_LARGE.png",
+      "sha256": "82430a568331df4857d3cd6c150c7eeada695c80674cf3a8ab6bcb96cb31c9fb",
+      "resource_type": 10,
+      "resource_name": "XAPFILEICON_LARGE",
+      "language": 1033
+    },
+    {
+      "file": "png/1080x1920/XAPFILEICON_MEDIUM.png",
+      "sha256": "2bd162c8f1ecd3cb53463a7df3394e27415bdb23f84a4a2264a23367d7ea1e3e",
+      "resource_type": 10,
+      "resource_name": "XAPFILEICON_MEDIUM",
+      "language": 1033
+    },
+    {
+      "file": "png/1080x1920/XAPFILEICON_SMALL.png",
+      "sha256": "79a95daff87478e094d960ed058ca98f56246990c601f0429618965a7a52675e",
+      "resource_type": 10,
+      "resource_name": "XAPFILEICON_SMALL",
+      "language": 1033
+    },
+    {
+      "file": "png/1440x2560/AETXFILEICON_LARGE.png",
+      "sha256": "480bf660470df5322910c7ca1d0abff91863616b5a4b4cf8a6d5e241fa95a4ae",
+      "resource_type": 10,
+      "resource_name": "AETXFILEICON_LARGE",
+      "language": 1033
+    },
+    {
+      "file": "png/1440x2560/AETXFILEICON_MEDIUM.png",
+      "sha256": "b63e2d50a491e1b938186e63ab4b4356aa4d71914d3f155764238d0cd518b1a1",
+      "resource_type": 10,
+      "resource_name": "AETXFILEICON_MEDIUM",
+      "language": 1033
+    },
+    {
+      "file": "png/1440x2560/AETXFILEICON_SMALL.png",
+      "sha256": "f98e41a7bee64554891f9921b1984924aef40cf4cf0139fae1a2cf29ed4807dc",
+      "resource_type": 10,
+      "resource_name": "AETXFILEICON_SMALL",
+      "language": 1033
+    },
+    {
+      "file": "png/1440x2560/XAPFILEICON_LARGE.png",
+      "sha256": "44a85c0d3d5be97c7ad8f203a854afc494ceec3fddc6140df221c405970cc56c",
+      "resource_type": 10,
+      "resource_name": "XAPFILEICON_LARGE",
+      "language": 1033
+    },
+    {
+      "file": "png/1440x2560/XAPFILEICON_MEDIUM.png",
+      "sha256": "f24ae60be13db44f6cc3a9dc32103d114b8b58df5368b005fc267a8ddb185597",
+      "resource_type": 10,
+      "resource_name": "XAPFILEICON_MEDIUM",
+      "language": 1033
+    },
+    {
+      "file": "png/1440x2560/XAPFILEICON_SMALL.png",
+      "sha256": "7efcd1bab2cd119acfaa27d0212fe16ae8991ea78988eb5eb73f0848148d062c",
+      "resource_type": 10,
+      "resource_name": "XAPFILEICON_SMALL",
+      "language": 1033
+    },
+    {
+      "file": "png/480x800/AETXFILEICON_LARGE.png",
+      "sha256": "be84500754f207c1611be374cba4380906db489b1a25f0b5dee0e31166a13ef8",
+      "resource_type": 10,
+      "resource_name": "AETXFILEICON_LARGE",
+      "language": 1033
+    },
+    {
+      "file": "png/480x800/AETXFILEICON_MEDIUM.png",
+      "sha256": "12cca599fe631788a58c9a0d5b25a36f0aef2a624a043036f76b01ae82f68a46",
+      "resource_type": 10,
+      "resource_name": "AETXFILEICON_MEDIUM",
+      "language": 1033
+    },
+    {
+      "file": "png/480x800/AETXFILEICON_SMALL.png",
+      "sha256": "aa916413ac6e8c3c5d4a8fad80fb1721dfcb48ff1610e2b1350fc89b4487a78f",
+      "resource_type": 10,
+      "resource_name": "AETXFILEICON_SMALL",
+      "language": 1033
+    },
+    {
+      "file": "png/480x800/XAPFILEICON_LARGE.png",
+      "sha256": "acdee5dd74765f59d363e2755fe0e19269f63e150b1c547bcdaca47091457b59",
+      "resource_type": 10,
+      "resource_name": "XAPFILEICON_LARGE",
+      "language": 1033
+    },
+    {
+      "file": "png/480x800/XAPFILEICON_MEDIUM.png",
+      "sha256": "49631553823396a7b127d476bb3b2f9776120c564816f2a06f956a36e64de395",
+      "resource_type": 10,
+      "resource_name": "XAPFILEICON_MEDIUM",
+      "language": 1033
+    },
+    {
+      "file": "png/480x800/XAPFILEICON_SMALL.png",
+      "sha256": "e29335101b22e4f7a179aa5ec56c55370858bf5831f4413733e3df2f99a5d86b",
+      "resource_type": 10,
+      "resource_name": "XAPFILEICON_SMALL",
+      "language": 1033
+    },
+    {
+      "file": "png/540x960/AETXFILEICON_LARGE.png",
+      "sha256": "be84500754f207c1611be374cba4380906db489b1a25f0b5dee0e31166a13ef8",
+      "resource_type": 10,
+      "resource_name": "AETXFILEICON_LARGE",
+      "language": 1033
+    },
+    {
+      "file": "png/540x960/AETXFILEICON_MEDIUM.png",
+      "sha256": "12cca599fe631788a58c9a0d5b25a36f0aef2a624a043036f76b01ae82f68a46",
+      "resource_type": 10,
+      "resource_name": "AETXFILEICON_MEDIUM",
+      "language": 1033
+    },
+    {
+      "file": "png/540x960/AETXFILEICON_SMALL.png",
+      "sha256": "aa916413ac6e8c3c5d4a8fad80fb1721dfcb48ff1610e2b1350fc89b4487a78f",
+      "resource_type": 10,
+      "resource_name": "AETXFILEICON_SMALL",
+      "language": 1033
+    },
+    {
+      "file": "png/540x960/XAPFILEICON_LARGE.png",
+      "sha256": "acdee5dd74765f59d363e2755fe0e19269f63e150b1c547bcdaca47091457b59",
+      "resource_type": 10,
+      "resource_name": "XAPFILEICON_LARGE",
+      "language": 1033
+    },
+    {
+      "file": "png/540x960/XAPFILEICON_MEDIUM.png",
+      "sha256": "49631553823396a7b127d476bb3b2f9776120c564816f2a06f956a36e64de395",
+      "resource_type": 10,
+      "resource_name": "XAPFILEICON_MEDIUM",
+      "language": 1033
+    },
+    {
+      "file": "png/540x960/XAPFILEICON_SMALL.png",
+      "sha256": "e29335101b22e4f7a179aa5ec56c55370858bf5831f4413733e3df2f99a5d86b",
+      "resource_type": 10,
+      "resource_name": "XAPFILEICON_SMALL",
+      "language": 1033
+    },
+    {
+      "file": "png/720x1280/AETXFILEICON_LARGE.png",
+      "sha256": "480bf660470df5322910c7ca1d0abff91863616b5a4b4cf8a6d5e241fa95a4ae",
+      "resource_type": 10,
+      "resource_name": "AETXFILEICON_LARGE",
+      "language": 1033
+    },
+    {
+      "file": "png/720x1280/AETXFILEICON_MEDIUM.png",
+      "sha256": "b63e2d50a491e1b938186e63ab4b4356aa4d71914d3f155764238d0cd518b1a1",
+      "resource_type": 10,
+      "resource_name": "AETXFILEICON_MEDIUM",
+      "language": 1033
+    },
+    {
+      "file": "png/720x1280/AETXFILEICON_SMALL.png",
+      "sha256": "f98e41a7bee64554891f9921b1984924aef40cf4cf0139fae1a2cf29ed4807dc",
+      "resource_type": 10,
+      "resource_name": "AETXFILEICON_SMALL",
+      "language": 1033
+    },
+    {
+      "file": "png/720x1280/XAPFILEICON_LARGE.png",
+      "sha256": "44a85c0d3d5be97c7ad8f203a854afc494ceec3fddc6140df221c405970cc56c",
+      "resource_type": 10,
+      "resource_name": "XAPFILEICON_LARGE",
+      "language": 1033
+    },
+    {
+      "file": "png/720x1280/XAPFILEICON_MEDIUM.png",
+      "sha256": "f24ae60be13db44f6cc3a9dc32103d114b8b58df5368b005fc267a8ddb185597",
+      "resource_type": 10,
+      "resource_name": "XAPFILEICON_MEDIUM",
+      "language": 1033
+    },
+    {
+      "file": "png/720x1280/XAPFILEICON_SMALL.png",
+      "sha256": "7efcd1bab2cd119acfaa27d0212fe16ae8991ea78988eb5eb73f0848148d062c",
+      "resource_type": 10,
+      "resource_name": "XAPFILEICON_SMALL",
+      "language": 1033
+    },
+    {
+      "file": "png/768x1280/AETXFILEICON_LARGE.png",
+      "sha256": "2c8c0504cf1cd23e8d2cde0d6d4397a16131a908f8451872792818aab7db38fd",
+      "resource_type": 10,
+      "resource_name": "AETXFILEICON_LARGE",
+      "language": 1033
+    },
+    {
+      "file": "png/768x1280/AETXFILEICON_MEDIUM.png",
+      "sha256": "1a47d2969c47544cc70072e2da1134e40468833fb4e4478b7de1c9ee9a5642ce",
+      "resource_type": 10,
+      "resource_name": "AETXFILEICON_MEDIUM",
+      "language": 1033
+    },
+    {
+      "file": "png/768x1280/AETXFILEICON_SMALL.png",
+      "sha256": "b97f63080c3328440fc986d4304b2e62ccd965b5c4a022d8e629eb982b3d51f2",
+      "resource_type": 10,
+      "resource_name": "AETXFILEICON_SMALL",
+      "language": 1033
+    },
+    {
+      "file": "png/768x1280/XAPFILEICON_LARGE.png",
+      "sha256": "82430a568331df4857d3cd6c150c7eeada695c80674cf3a8ab6bcb96cb31c9fb",
+      "resource_type": 10,
+      "resource_name": "XAPFILEICON_LARGE",
+      "language": 1033
+    },
+    {
+      "file": "png/768x1280/XAPFILEICON_MEDIUM.png",
+      "sha256": "2bd162c8f1ecd3cb53463a7df3394e27415bdb23f84a4a2264a23367d7ea1e3e",
+      "resource_type": 10,
+      "resource_name": "XAPFILEICON_MEDIUM",
+      "language": 1033
+    },
+    {
+      "file": "png/768x1280/XAPFILEICON_SMALL.png",
+      "sha256": "79a95daff87478e094d960ed058ca98f56246990c601f0429618965a7a52675e",
+      "resource_type": 10,
+      "resource_name": "XAPFILEICON_SMALL",
+      "language": 1033
+    }
+  ]
+}

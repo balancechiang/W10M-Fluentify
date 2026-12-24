@@ -10,9 +10,10 @@ This is the consolidated, reboot-verified scheme for the reference Lumia 950 XL 
 | Additional artwork | [optional-icons index](../assets/optional-icons/icon-index.json) | Resolution-specific optional resources, including Storage states and File Explorer folder artwork |
 | Notification badges | [optional-badges index](../assets/optional-badges/icon-index.json) | Separate monochrome resources and aliases |
 | Retained logos | [shared-icons index](../assets/shared-icons/icon-index.json) | Only the two retained RingtoneApp logo files; do not reuse them for the independent component designs |
+| Explorer file types | [PNG index](../assets/enterprise-file-icons/index.json) | Six named package/certificate PNG resources per resolution; pack into the device original DLL locally |
 | Xbox source | [White SVG](../assets/source-artwork/xbox-white.svg) | White mark for the #107C10 brand style |
 
-Keep Phone and Transfer my Data stock. RingtoneApp's existing bell and logo bytes remain unchanged. Messaging's private font/XBF artwork and File Explorer's internal file-type thumbnails are excluded. No app or component is removed or hidden by this icon scheme. Fonts and the abandoned filled-font experiment are not part of this update.
+Keep Phone and Transfer my Data stock. RingtoneApp's existing bell and logo bytes remain unchanged. Messaging's private font/XBF artwork remains excluded. File Explorer package/certificate file icons are included through the device-specific resource packing step below. No app or component is removed or hidden by this icon scheme. Fonts and the abandoned filled-font experiment are not part of this update.
 
 ## 1. Freeze the device-specific backup
 
@@ -84,3 +85,11 @@ Read back every written file and verify its hash, hard-link identity and permiss
 - Both apps' monochrome notification badges remained unchanged during the density/cache repair.
 
 These are reference-device results, not a guarantee of identical resource selection on another model, build or package version.
+
+## File Explorer file-type resource packing
+
+Follow the [packing method](enterprise-file-icons-packing.md) using the original device DLL and matching PNG resolution. Replace only the six named type-10, language-1033 PNG payloads. Preserve the machine type, non-resource sections, resource inventory and all unrelated content. Never deploy an x86 emulator DLL to an ARM phone.
+
+For the reference Lumia 950 XL, only Windows/System32/EnterpriseIconsAssets1440x2560.dll was present and replaced. Backup and local write/restore checks passed before writing. Readback confirmed matching file hash, unchanged identity, single hard link and security descriptor. The user confirmed correct light/dark file-icon display after reboot. No cache or database changes were needed. Other supplied resolutions remain untested on this phone.
+
+Keep original/patched DLLs, backups and device transaction logs local. Publish only the 36 PNGs, their index and packing instructions/helper. Rollback restores the verified device original in place and checks file hash, permissions and hard links.

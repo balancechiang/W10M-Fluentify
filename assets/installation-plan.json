@@ -44,8 +44,7 @@
     "Phone stock artwork",
     "Transfer my Data stock artwork and WM Iconic implementation",
     "RingtoneApp existing bell and retained logo bytes",
-    "Messaging private font/XBF",
-    "File Explorer internal file-type thumbnails"
+    "Messaging private font/XBF"
   ],
   "xbox": {
     "aumid": "Microsoft.XboxApp_8wekyb3d8bbwe!Microsoft.XboxApp",
@@ -409,5 +408,16 @@
       "BackgroundColor": 16777215,
       "SplashScreenBackgroundColor": 0
     }
-  ]
+  ],
+  "enterprise_file_icons": {
+    "index": "enterprise-file-icons/index.json",
+    "method": "../docs/enterprise-file-icons-packing.md",
+    "resource_type": 10,
+    "language": 1033,
+    "reference_target": "Windows/System32/EnterpriseIconsAssets1440x2560.dll",
+    "reference_status": "reboot_verified_light_and_dark",
+    "deployment": "pack into device original ARM DLL; preserve non-resource sections, other resources, permissions and links",
+    "rollback": "restore verified original device DLL",
+    "distribution": "PNG and packing method only; no DLL"
+  }
 }
