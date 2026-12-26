@@ -56,9 +56,29 @@ esentutl /mh (Join-Path $tiles 'vedatamodel.edb')
 
 ## 1. Replace interface symbols with Fluent glyphs
 
-For both font replacements, use the backup, verification, write, and rollback commands under “Replace one file and roll it back” in step 3. Set `$relative` and `$replacement` for the font, then recompute `$target` and `$backup`. Replace one font at a time. Store your own fonts in `assets/local/fonts/`.
+For font replacements, use the backup, verification, write, and rollback commands under “Replace one file and roll it back” in step 3. Set `$relative` and `$replacement` for the font, then recompute `$target` and `$backup`. Replace one font at a time. Store your own fonts in `assets/local/fonts/`.
 
 Set `$relative` to `Windows\Fonts\segmdl2.ttf` and `$replacement` to the full path of your adapted Segoe Fluent Icons TTF.
+
+### App-private icon fonts: final device verification
+
+In addition to the system `segmdl2.ttf`, the scheme replaces the app-private icon fonts below: **7 TTF files, 8 application paths, and 542 updated codepoints**. The user confirmed successful glyph display in all affected apps. Backup, written-file hashes, file identities, permissions, and hard links passed readback checks. These are icon glyphs; they do not replace body-text fonts or Phone's stock shell artwork.
+
+| App | Candidate folder / font | Version | Package name / version (ARM) | Path inside package | Updated codepoints |
+| --- | --- | --- | --- | --- | ---: |
+| Alarms & Clock | `Alarms/AlarmMDL2.ttf` | 1.37 | `Microsoft.WindowsAlarms_10.1702.333.0` | `Assets/AlarmMDL2.ttf` | 7 |
+| Camera | `Camera/CamMDL2.ttf` | 1.92 | `Microsoft.WindowsCamera_2017.125.41.0` | `Assets/Icons/CamMDL2.ttf` | 51 |
+| MessagingLite | `MessagingLite/MsgMDL2.ttf` | 2.07 | `Microsoft.MessagingLite_3.26.24002.0` | `Assets/Fonts/MsgMDL2.ttf` | 56 |
+| Phone | `Phone/CallMDL2.ttf` | 2.07 | `Microsoft.CommsPhone_3.43.20002.1000` | `Assets/CallMDL2.ttf` | 68 |
+| Photos | `Photos/PhtoMDL2.2.08.ttf` | 2.08 | `Microsoft.Windows.Photos_17.531.10022.2000` | `AppCS/Assets/PhtoMDL2.2.08.ttf` | 116 |
+| Groove Music / Movies & TV | `Zune/SegMVR2.ttf` | 2.57 | `Microsoft.ZuneMusic_10.18052.11112.0 / Microsoft.ZuneVideo_10.18052.10712.0` | `Resources/Fonts/SegMVR2.ttf` | 190 |
+| Block and Filter | `BlockAndFilter/CallMDL2.ttf` | 1.35 | `Microsoft.BlockandFilter_10.1505.21601.0` | `Assets/CallMDL2.ttf` | 54 |
+
+Package names omit the common `_arm__8wekyb3d8bbwe` suffix. Match the full installed identity rather than overwriting every file with the same name. **Phone/CallMDL2.ttf 2.07 and BlockAndFilter/CallMDL2.ttf 1.35 are different fonts and must not be interchanged.** On the reference phone, Groove Music and Movies & TV share a hard-linked SegMVR2.ttf: write it in place once, read back both aliases, and preserve the link. If another device has independent files, back up, replace, and verify both separately.
+
+Check the supplied manifest's targets, versions, and old/new hashes. Verify that font names, cmap, glyph order, advance widths, and all undeclared glyphs remain unchanged before using the single-file backup and rollback workflow. Retain the per-app candidate folders. The six regenerated earlier candidates differed from the installed fonts only in their head tables, with identical glyphs and metrics; they were not rewritten when Block and Filter was added. The consolidated manifest records the actual installed hashes.
+
+The system Fluent and Emoji fonts remained unchanged during both batches. This update is independent of the abandoned Filled-font experiment. Rollback restores each app's own original TTF while preserving both Zune aliases. See the [consolidated plan](final-installation-plan.md#app-private-fluent-glyph-fonts).
 
 ## 2. Replace Emoji artwork with Fluent Emoji
 
@@ -236,6 +256,14 @@ Background adjustments are independent of uninstalling apps, hiding apps, and re
 - **Edge background.** ContentProcess and BCHost can retain blue declarations after the main entry is transparent. Set their **VisualElements.BackgroundColor** to **transparent** and, in the database working copy, set **Application.BackgroundColor** to **16777215 (0x00FFFFFF)** by full AUMID. The final device result confirms that this removes the blue background in Apps & features.
 - **App-list background.** Connect, MiracastView, PrintDialog and RingtoneApp use the transparent **Application.BackgroundColor** value from the same phone. The two Microsoft account providers use **#FF464646** in that field. Identify the account entries as **Microsoft.CloudExperienceHost** and **Microsoft.AAD.BrokerPlugin**. The field for startup backgrounds is independent.
 - **Validate and roll back.** Save the current database together with any WAL and SHM files. Take a consistent SQLite backup and edit the copy by matching the full package identity and AUMID. Run **PRAGMA integrity_check** and verify the intended rows. Before installing, compare the mounted files with the original backup, including any sidecars. Stage the candidate with the original permissions, rename the original database and sidecars as a set, and install the candidate. Restore the original matching set and manifests together if rollback is needed. Keep the phone offline during the operation. Xbox Console Companion uses white artwork on **#107C10**. Its application and splash background fields use signed ARGB **-15696880 (0xFF107C10)**, matching the pinned tile VISUALPROPS background.
+## Hide the Groove Music sidebar Spotify promotion (optional)
+
+Verified on the reference phone with `Microsoft.ZuneMusic_10.18052.11112.0_arm__8wekyb3d8bbwe`: `Files/PrimaryPivots.xbf`, embedded in `resources.pri`, contains an unnamed Grid in row 8 whose only child is the Spotify `SecondaryPivotButton`. The final change sets the parent to `Visibility=Collapsed` and `IsHitTestVisible=False`, retaining the button's original properties and command connections. The first attempt, which collapsed only the button, failed on the phone and is superseded.
+
+Back up the entire PRI, hash, permissions, and all hard links. Prepare a candidate from the matching device file on the PC. Change only this embedded layout, preserve PRI/XBF lengths, and reparse both files to verify that all other resources, qualifiers, and values remain identical. Then follow the single-file write and rollback procedure. Do not reuse fixed offsets on another build or substitute blank text/background artwork for removing the entry. This change does not modify EXE/DLL files, the music library, migration commands, or databases.
+
+After reboot, the user confirmed that **the sidebar Spotify promotion disappeared, no empty space remained, and playback worked normally**. Readback hash, file identity, permissions, and hard links passed verification. To undo the change, restore the complete PRI from before either experiment, rather than the ineffective first candidate. See the [consolidated plan](final-installation-plan.md#groove-music-sidebar-spotify-promotion-optional) for scope and applicability.
+
 ## 5. Remove broken or unused apps
 
 ### Uninstall apps (optional)

@@ -419,5 +419,99 @@
     "deployment": "pack into device original ARM DLL; preserve non-resource sections, other resources, permissions and links",
     "rollback": "restore verified original device DLL",
     "distribution": "PNG and packing method only; no DLL"
+  },
+  "app_private_glyph_fonts": {
+    "status": "reboot_display_verified_by_user",
+    "font_count": 7,
+    "application_path_count": 8,
+    "updated_codepoints": 542,
+    "scope": "App-private monochrome icon glyph fonts; body-text fonts unchanged",
+    "fonts": [
+      {
+        "app": "Alarms & Clock",
+        "candidate_relative_path": "Alarms/AlarmMDL2.ttf",
+        "version": "1.37",
+        "destinations": [
+          "Data/PROGRAMS/WINDOWSAPPS/Microsoft.WindowsAlarms_10.1702.333.0_arm__8wekyb3d8bbwe/Assets/AlarmMDL2.ttf"
+        ],
+        "original_sha256": "f173b585523cfe20678d4589eeb3bba963c108ee2189707c16ac1eef04a9bc80",
+        "installed_sha256": "bae7b1cecdabc5d792bc6441694aa046c56716c87301195d4a8d022c180b1643",
+        "updated_codepoints": 7,
+        "hardlink_policy": "preserve independent file identity and permissions"
+      },
+      {
+        "app": "Camera",
+        "candidate_relative_path": "Camera/CamMDL2.ttf",
+        "version": "1.92",
+        "destinations": [
+          "Data/PROGRAMS/WINDOWSAPPS/Microsoft.WindowsCamera_2017.125.41.0_arm__8wekyb3d8bbwe/Assets/Icons/CamMDL2.ttf"
+        ],
+        "original_sha256": "cb8c2a630e451be0dabc4f3d5741386e92c444133a1434dcf4ae18f3c236e6de",
+        "installed_sha256": "583971cd7e83f25eb36ca524907070fa67ab7a8cf2bb82c01beeb9f4f4332278",
+        "updated_codepoints": 51,
+        "hardlink_policy": "preserve independent file identity and permissions"
+      },
+      {
+        "app": "MessagingLite",
+        "candidate_relative_path": "MessagingLite/MsgMDL2.ttf",
+        "version": "2.07",
+        "destinations": [
+          "Data/PROGRAMS/WINDOWSAPPS/Microsoft.MessagingLite_3.26.24002.0_arm__8wekyb3d8bbwe/Assets/Fonts/MsgMDL2.ttf"
+        ],
+        "original_sha256": "55286378455993f1023e046c007dd771a543fc0e3317ec2d4239e1607cd8993d",
+        "installed_sha256": "398fa334a5deebabef604e76ed031f82c32953e477e073409cab054125ab1273",
+        "updated_codepoints": 56,
+        "hardlink_policy": "preserve independent file identity and permissions"
+      },
+      {
+        "app": "Phone",
+        "candidate_relative_path": "Phone/CallMDL2.ttf",
+        "version": "2.07",
+        "destinations": [
+          "Data/PROGRAMS/WINDOWSAPPS/Microsoft.CommsPhone_3.43.20002.1000_arm__8wekyb3d8bbwe/Assets/CallMDL2.ttf"
+        ],
+        "original_sha256": "d3a41e78f4b5ee4176b652bff68c50510742e49e06ef9349e271d0c155fe1d5e",
+        "installed_sha256": "091b70b9e681fca9c39b6aab0f9c667f94c992d6adb9bef70f6d24741036bca0",
+        "updated_codepoints": 68,
+        "hardlink_policy": "preserve independent file identity and permissions"
+      },
+      {
+        "app": "Photos",
+        "candidate_relative_path": "Photos/PhtoMDL2.2.08.ttf",
+        "version": "2.08",
+        "destinations": [
+          "Data/PROGRAMS/WINDOWSAPPS/Microsoft.Windows.Photos_17.531.10022.2000_arm__8wekyb3d8bbwe/AppCS/Assets/PhtoMDL2.2.08.ttf"
+        ],
+        "original_sha256": "bd83288b794a2193f2c77fba5e7c2bdf2f3c816a6089ab7584ee800fa7afdaab",
+        "installed_sha256": "a496fada37575ebc8f6b8fe12eec09498b94b6ef74018cf9cd3a1e9b56c050f6",
+        "updated_codepoints": 116,
+        "hardlink_policy": "preserve independent file identity and permissions"
+      },
+      {
+        "app": "Groove Music / Movies & TV",
+        "candidate_relative_path": "Zune/SegMVR2.ttf",
+        "version": "2.57",
+        "destinations": [
+          "Data/PROGRAMS/WINDOWSAPPS/Microsoft.ZuneMusic_10.18052.11112.0_arm__8wekyb3d8bbwe/Resources/Fonts/SegMVR2.ttf",
+          "Data/PROGRAMS/WINDOWSAPPS/Microsoft.ZuneVideo_10.18052.10712.0_arm__8wekyb3d8bbwe/Resources/Fonts/SegMVR2.ttf"
+        ],
+        "original_sha256": "69b80bec30ca7f8a9f6f0f1adff214c23b04f5ec41c382a46a70e4335489737c",
+        "installed_sha256": "9f9639a56e345e2cd3d4c87263a2d8391740ab71774b5ed84858b0eedce27337",
+        "updated_codepoints": 190,
+        "hardlink_policy": "preserve shared aliases; write once and verify both"
+      },
+      {
+        "app": "Block and Filter",
+        "candidate_relative_path": "BlockAndFilter/CallMDL2.ttf",
+        "version": "1.35",
+        "destinations": [
+          "Data/PROGRAMS/WINDOWSAPPS/Microsoft.BlockandFilter_10.1505.21601.0_arm__8wekyb3d8bbwe/Assets/CallMDL2.ttf"
+        ],
+        "original_sha256": "817db0f7154efa0183eb85a195fb57cfdc4791730205210b6cc8161f6c04afe6",
+        "installed_sha256": "38018c6de0f0a77483643af72854bcc4039a53ee3e5cfab16a894e649e95de52",
+        "updated_codepoints": 54,
+        "hardlink_policy": "preserve independent file identity and permissions"
+      }
+    ]
   }
 }

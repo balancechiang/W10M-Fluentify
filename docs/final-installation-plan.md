@@ -13,7 +13,7 @@ This is the consolidated, reboot-verified scheme for the reference Lumia 950 XL 
 | Explorer file types | [PNG index](../assets/enterprise-file-icons/index.json) | Six named package/certificate PNG resources per resolution; pack into the device original DLL locally |
 | Xbox source | [White SVG](../assets/source-artwork/xbox-white.svg) | White mark for the #107C10 brand style |
 
-Keep Phone and Transfer my Data stock. RingtoneApp's existing bell and logo bytes remain unchanged. Messaging's private font/XBF artwork remains excluded. File Explorer package/certificate file icons are included through the device-specific resource packing step below. No app or component is removed or hidden by this icon scheme. Fonts and the abandoned filled-font experiment are not part of this update.
+Keep Phone's shell artwork and Transfer my Data's artwork stock. RingtoneApp's existing bell and logo bytes remain unchanged. MessagingLite's app-private font is included in the separate glyph-font section below; unrelated private XBF changes remain outside the icon scheme. File Explorer package/certificate file icons are included through the device-specific resource packing step below. No app or component is removed or hidden by this icon scheme. The separate optional Groove adjustment below hides only a promotional UI container. App-private glyph fonts are documented separately below. The abandoned Filled-font experiment remains excluded.
 
 ## 1. Freeze the device-specific backup
 
@@ -93,3 +93,48 @@ Follow the [packing method](enterprise-file-icons-packing.md) using the original
 For the reference Lumia 950 XL, only Windows/System32/EnterpriseIconsAssets1440x2560.dll was present and replaced. Backup and local write/restore checks passed before writing. Readback confirmed matching file hash, unchanged identity, single hard link and security descriptor. The user confirmed correct light/dark file-icon display after reboot. No cache or database changes were needed. Other supplied resolutions remain untested on this phone.
 
 Keep original/patched DLLs, backups and device transaction logs local. Publish only the 36 PNGs, their index and packing instructions/helper. Rollback restores the verified device original in place and checks file hash, permissions and hard links.
+
+## Groove Music sidebar Spotify promotion (optional)
+
+This separate UI adjustment was reboot-verified on the reference phone with Groove Music **10.18052.11112.0 ARM** (`Microsoft.ZuneMusic_10.18052.11112.0_arm__8wekyb3d8bbwe`). It does not remove an application or change the icon collections.
+
+- Destination: the package's `resources.pri`, embedded resource `Files/PrimaryPivots.xbf`.
+- Final target: the unnamed parent Grid in MainGrid row 8, containing only `SecondaryPivotButton` (`PrimaryPivotsSecondaryPivotLink`). Set the parent to `Visibility=Collapsed` and `IsHitTestVisible=False`. The button retains its original properties, names, and command connections.
+- The parent property sequence retains Grid.Row=8; its ColumnSpan and themed Background properties are replaced by the two hiding properties in an equal-length node span. Restore the button property changed by the first attempt. No XBF/PRI length or section offsets change.
+- Reparse the candidate PRI and XBF. Against the original, only this embedded XBF changes; every other node, attribute, qualifier, resource value, and embedded payload remains identical. The failed first attempt that collapsed only the button is not part of the final scheme.
+- Write only the matched PRI after backing up the full current file and the original from before the experiments. Verify the written hash, file identity, permissions, and hard links. Groove's executable, shared components, manifest, installed glyph font, system/Emoji fonts, and the Movies & TV PRI remained unchanged.
+
+The user confirmed after reboot: **the Spotify promotion disappeared from the sidebar, no blank space remained, and playback was normal**. This confirms the reference-device result; other UI states or package versions require their own checks. No application data, database, migration command, or EXE/DLL was modified.
+
+### Reference PRI hashes
+
+| File | SHA-256 |
+| --- | --- |
+| Original before both experiments | `29bb13c7b8acdcb386834dfcc1a0af0fa0f59cda4e3a811765042ecd107e1bdc` |
+| Final parent-container candidate | `88e905e392e55acf2ca38a89fc9f1517f599d37cf7030fceed83583767d4e190` |
+
+Use these hashes only to identify this exact reference pair. Do not patch another file solely because its package name matches. Preserve any independent modifications in a fresh local copy, validate the target layout, and recheck all unrelated PRI content. Keep complete device-specific PRIs and transaction backups local; no prebuilt replacement PRI is included in the public asset collections.
+
+Rollback restores the complete pre-experiment PRI in place, then checks its hash, identity, permissions, and link topology. Restoring only the previous experimental candidate would return the ineffective first attempt. See the [manual](manual.en.md#hide-the-groove-music-sidebar-spotify-promotion-optional) for the workflow.
+
+## App-private Fluent glyph fonts
+
+The reference phone has **7 adapted TTF files across 8 application paths, with 542 updated codepoints**. The user confirmed successful in-app glyph display across all affected apps. Both write batches passed byte-hash, identity, permissions, and hard-link verification. Installed file hashes and complete destination aliases are recorded under `app_private_glyph_fonts` in [assets/installation-plan.json](../assets/installation-plan.json).
+
+| App | Candidate folder / font | Version | Package name / version (ARM) | Path inside package | Updated codepoints |
+| --- | --- | --- | --- | --- | ---: |
+| Alarms & Clock | `Alarms/AlarmMDL2.ttf` | 1.37 | `Microsoft.WindowsAlarms_10.1702.333.0` | `Assets/AlarmMDL2.ttf` | 7 |
+| Camera | `Camera/CamMDL2.ttf` | 1.92 | `Microsoft.WindowsCamera_2017.125.41.0` | `Assets/Icons/CamMDL2.ttf` | 51 |
+| MessagingLite | `MessagingLite/MsgMDL2.ttf` | 2.07 | `Microsoft.MessagingLite_3.26.24002.0` | `Assets/Fonts/MsgMDL2.ttf` | 56 |
+| Phone | `Phone/CallMDL2.ttf` | 2.07 | `Microsoft.CommsPhone_3.43.20002.1000` | `Assets/CallMDL2.ttf` | 68 |
+| Photos | `Photos/PhtoMDL2.2.08.ttf` | 2.08 | `Microsoft.Windows.Photos_17.531.10022.2000` | `AppCS/Assets/PhtoMDL2.2.08.ttf` | 116 |
+| Groove Music / Movies & TV | `Zune/SegMVR2.ttf` | 2.57 | `Microsoft.ZuneMusic_10.18052.11112.0 / Microsoft.ZuneVideo_10.18052.10712.0` | `Resources/Fonts/SegMVR2.ttf` | 190 |
+| Block and Filter | `BlockAndFilter/CallMDL2.ttf` | 1.35 | `Microsoft.BlockandFilter_10.1505.21601.0` | `Assets/CallMDL2.ttf` | 54 |
+
+Use the full ARM package identity, including `_arm__8wekyb3d8bbwe`. Phone's 2.07 and Block and Filter's 1.35 CallMDL2.ttf are independent fonts; never select a candidate by basename alone. The reference ZuneMusic/ZuneVideo SegMVR2.ttf files share one hard link, preserved by the in-place write and verified through both aliases. All other six fonts have independent file identities.
+
+The originals matched the supplied baseline hashes. Fully parsed candidates preserved internal name/version records, cmap, glyph order, units per em, and advance widths. Glyph outlines and hmtx metrics outside the declared update set remained unchanged. The six earlier candidates changed 488 codepoints; the independent Block and Filter candidate added 54. When adding Block and Filter, regenerated copies of the other six had identical glyphs and metrics and differed only in head tables; retain the actual installed versions rather than treating regenerated hashes as the installed state.
+
+Keep candidates in app-specific folders, plus complete per-file original bytes, hashes, permissions, link inventories, and readbacks. Before adapting this procedure, compare the exact device baseline and candidate manifest; after writing, verify every destination alias. Do not replace other packages' similarly named fonts. Restore the original app-private TTFs in place for rollback, preserving shared Zune aliases. The system Fluent and Emoji fonts were unchanged by these batches; shell icons, application manifests, and databases were not part of the font writes.
+
+This is the regular Fluent in-app glyph update, not the abandoned Filled-font experiment. The font-display confirmation does not extend to unrelated UI changes. Candidate TTFs and device-specific transaction backups remain local; this documentation update does not upload them or change the README or artwork-comparison MD.
