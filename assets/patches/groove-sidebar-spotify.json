@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "package_full_name": "Microsoft.ZuneMusic_10.18052.11112.0_arm__8wekyb3d8bbwe",
+  "target_relative_path": "Data/Programs/WindowsApps/Microsoft.ZuneMusic_10.18052.11112.0_arm__8wekyb3d8bbwe/resources.pri",
+  "resource": "Files/PrimaryPivots.xbf",
+  "status": "reboot_verified_on_reference_device",
+  "effect": "Collapse the unnamed row-8 parent Grid of SecondaryPivotButton; disable parent hit testing; retain original button properties.",
+  "states": {
+    "original": {
+      "sha256": "29bb13c7b8acdcb386834dfcc1a0af0fa0f59cda4e3a811765042ecd107e1bdc",
+      "bytes": 1865840
+    },
+    "button_only_failed": {
+      "sha256": "d0514920f395e625fb31d9b0492f01483250cc906494dfffd1af23711a2e10e8",
+      "bytes": 1865840
+    },
+    "parent_collapsed": {
+      "sha256": "88e905e392e55acf2ca38a89fc9f1517f599d37cf7030fceed83583767d4e190",
+      "bytes": 1865840
+    }
+  },
+  "transforms": [
+    {
+      "from": "original",
+      "to": "parent_collapsed",
+      "hunks": [
+        {
+          "offset": 658587,
+          "before_hex": "5b8304020000",
+          "after_hex": "38810bb00201"
+        },
+        {
+          "offset": 658594,
+          "before_hex": "248782051200",
+          "after_hex": "00001a2a8101"
+        }
+      ]
+    },
+    {
+      "from": "button_only_failed",
+      "to": "parent_collapsed",
+      "hunks": [
+        {
+          "offset": 658587,
+          "before_hex": "5b8304020000",
+          "after_hex": "38810bb00201"
+        },
+        {
+          "offset": 658594,
+          "before_hex": "248782051200",
+          "after_hex": "00001a2a8101"
+        },
+        {
+          "offset": 658647,
+          "before_hex": "3881",
+          "after_hex": "2982"
+        },
+        {
+          "offset": 658650,
+          "before_hex": "b0",
+          "after_hex": "70"
+        },
+        {
+          "offset": 658652,
+          "before_hex": "01",
+          "after_hex": "00"
+        }
+      ]
+    },
+    {
+      "from": "parent_collapsed",
+      "to": "original",
+      "hunks": [
+        {
+          "offset": 658587,
+          "before_hex": "38810bb00201",
+          "after_hex": "5b8304020000"
+        },
+        {
+          "offset": 658594,
+          "before_hex": "00001a2a8101",
+          "after_hex": "248782051200"
+        }
+      ]
+    },
+    {
+      "from": "button_only_failed",
+      "to": "original",
+      "hunks": [
+        {
+          "offset": 658647,
+          "before_hex": "3881",
+          "after_hex": "2982"
+        },
+        {
+          "offset": 658650,
+          "before_hex": "b0",
+          "after_hex": "70"
+        },
+        {
+          "offset": 658652,
+          "before_hex": "01",
+          "after_hex": "00"
+        }
+      ]
+    }
+  ]
+}

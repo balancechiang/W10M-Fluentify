@@ -96,6 +96,8 @@ Keep original/patched DLLs, backups and device transaction logs local. Publish o
 
 ## Groove Music sidebar Spotify promotion (optional)
 
+The [patch procedure](groove-sidebar-spotify.md), [Python helper](../tools/prepare_groove_sidebar.py), and [recipe](../assets/patches/groove-sidebar-spotify.json) now supply reproducible local preparation and full stock rollback for the verified PRI hashes.
+
 This separate UI adjustment was reboot-verified on the reference phone with Groove Music **10.18052.11112.0 ARM** (`Microsoft.ZuneMusic_10.18052.11112.0_arm__8wekyb3d8bbwe`). It does not remove an application or change the icon collections.
 
 - Destination: the package's `resources.pri`, embedded resource `Files/PrimaryPivots.xbf`.

@@ -521,5 +521,19 @@
       }
     ],
     "asset_root": "fonts/app-glyphs"
+  },
+  "groove_sidebar_spotify": {
+    "status": "reboot_verified_on_reference_device",
+    "recipe": "patches/groove-sidebar-spotify.json",
+    "preparation_tool": "../tools/prepare_groove_sidebar.py",
+    "procedure": "../docs/groove-sidebar-spotify.md",
+    "procedure_zh_cn": "../docs/groove-sidebar-spotify.zh-CN.md",
+    "target_relative_path": "Data/Programs/WindowsApps/Microsoft.ZuneMusic_10.18052.11112.0_arm__8wekyb3d8bbwe/resources.pri",
+    "distribution": "small patch recipe and local preparation helper; full PRIs and backups remain local",
+    "verified_results": [
+      "sidebar promotion removed",
+      "no empty space",
+      "playback normal"
+    ]
   }
 }
