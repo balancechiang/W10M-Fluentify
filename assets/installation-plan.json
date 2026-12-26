@@ -437,7 +437,8 @@
         "original_sha256": "f173b585523cfe20678d4589eeb3bba963c108ee2189707c16ac1eef04a9bc80",
         "installed_sha256": "bae7b1cecdabc5d792bc6441694aa046c56716c87301195d4a8d022c180b1643",
         "updated_codepoints": 7,
-        "hardlink_policy": "preserve independent file identity and permissions"
+        "hardlink_policy": "preserve independent file identity and permissions",
+        "asset_path": "fonts/app-glyphs/Alarms/AlarmMDL2.ttf"
       },
       {
         "app": "Camera",
@@ -449,7 +450,8 @@
         "original_sha256": "cb8c2a630e451be0dabc4f3d5741386e92c444133a1434dcf4ae18f3c236e6de",
         "installed_sha256": "583971cd7e83f25eb36ca524907070fa67ab7a8cf2bb82c01beeb9f4f4332278",
         "updated_codepoints": 51,
-        "hardlink_policy": "preserve independent file identity and permissions"
+        "hardlink_policy": "preserve independent file identity and permissions",
+        "asset_path": "fonts/app-glyphs/Camera/CamMDL2.ttf"
       },
       {
         "app": "MessagingLite",
@@ -461,7 +463,8 @@
         "original_sha256": "55286378455993f1023e046c007dd771a543fc0e3317ec2d4239e1607cd8993d",
         "installed_sha256": "398fa334a5deebabef604e76ed031f82c32953e477e073409cab054125ab1273",
         "updated_codepoints": 56,
-        "hardlink_policy": "preserve independent file identity and permissions"
+        "hardlink_policy": "preserve independent file identity and permissions",
+        "asset_path": "fonts/app-glyphs/MessagingLite/MsgMDL2.ttf"
       },
       {
         "app": "Phone",
@@ -473,7 +476,8 @@
         "original_sha256": "d3a41e78f4b5ee4176b652bff68c50510742e49e06ef9349e271d0c155fe1d5e",
         "installed_sha256": "091b70b9e681fca9c39b6aab0f9c667f94c992d6adb9bef70f6d24741036bca0",
         "updated_codepoints": 68,
-        "hardlink_policy": "preserve independent file identity and permissions"
+        "hardlink_policy": "preserve independent file identity and permissions",
+        "asset_path": "fonts/app-glyphs/Phone/CallMDL2.ttf"
       },
       {
         "app": "Photos",
@@ -485,7 +489,8 @@
         "original_sha256": "bd83288b794a2193f2c77fba5e7c2bdf2f3c816a6089ab7584ee800fa7afdaab",
         "installed_sha256": "a496fada37575ebc8f6b8fe12eec09498b94b6ef74018cf9cd3a1e9b56c050f6",
         "updated_codepoints": 116,
-        "hardlink_policy": "preserve independent file identity and permissions"
+        "hardlink_policy": "preserve independent file identity and permissions",
+        "asset_path": "fonts/app-glyphs/Photos/PhtoMDL2.2.08.ttf"
       },
       {
         "app": "Groove Music / Movies & TV",
@@ -498,7 +503,8 @@
         "original_sha256": "69b80bec30ca7f8a9f6f0f1adff214c23b04f5ec41c382a46a70e4335489737c",
         "installed_sha256": "9f9639a56e345e2cd3d4c87263a2d8391740ab71774b5ed84858b0eedce27337",
         "updated_codepoints": 190,
-        "hardlink_policy": "preserve shared aliases; write once and verify both"
+        "hardlink_policy": "preserve shared aliases; write once and verify both",
+        "asset_path": "fonts/app-glyphs/Zune/SegMVR2.ttf"
       },
       {
         "app": "Block and Filter",
@@ -510,8 +516,10 @@
         "original_sha256": "817db0f7154efa0183eb85a195fb57cfdc4791730205210b6cc8161f6c04afe6",
         "installed_sha256": "38018c6de0f0a77483643af72854bcc4039a53ee3e5cfab16a894e649e95de52",
         "updated_codepoints": 54,
-        "hardlink_policy": "preserve independent file identity and permissions"
+        "hardlink_policy": "preserve independent file identity and permissions",
+        "asset_path": "fonts/app-glyphs/BlockAndFilter/CallMDL2.ttf"
       }
-    ]
+    ],
+    "asset_root": "fonts/app-glyphs"
   }
 }

@@ -62,6 +62,8 @@ Set `$relative` to `Windows\Fonts\segmdl2.ttf` and `$replacement` to the full pa
 
 ### App-private icon fonts: final device verification
 
+The seven verified [app-private icon fonts](../assets/fonts/app-glyphs/README.md) are supplied in per-app folders; use the installed versions recorded in the manifest.
+
 In addition to the system `segmdl2.ttf`, the scheme replaces the app-private icon fonts below: **7 TTF files, 8 application paths, and 542 updated codepoints**. The user confirmed successful glyph display in all affected apps. Backup, written-file hashes, file identities, permissions, and hard links passed readback checks. These are icon glyphs; they do not replace body-text fonts or Phone's stock shell artwork.
 
 | App | Candidate folder / font | Version | Package name / version (ARM) | Path inside package | Updated codepoints |

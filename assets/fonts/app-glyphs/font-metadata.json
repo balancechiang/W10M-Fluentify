@@ -1,0 +1,79 @@
+[
+  {
+    "app": "Alarms & Clock",
+    "file": "Alarms/AlarmMDL2.ttf",
+    "bytes": 6940,
+    "sha256": "bae7b1cecdabc5d792bc6441694aa046c56716c87301195d4a8d022c180b1643",
+    "family": "Alarms MDL2 Assets",
+    "version": "Version 1.37",
+    "copyright": "© 2014 Microsoft Corporation. All Rights Reserved.",
+    "license_description": "You may use this font as permitted by the EULA for the product in which this font is included to display and print content. You may only (i) embed this font in content as permitted by the embedding restrictions included in this font; and (ii) temporarily download this font to a printer or other output device to help print content.",
+    "license_url": "http://www.microsoft.com/typography/fonts/"
+  },
+  {
+    "app": "Camera",
+    "file": "Camera/CamMDL2.ttf",
+    "bytes": 24464,
+    "sha256": "583971cd7e83f25eb36ca524907070fa67ab7a8cf2bb82c01beeb9f4f4332278",
+    "family": "Camera MDL2 Assets",
+    "version": "Version 1.92",
+    "copyright": "© 2014 Microsoft Corporation. All Rights Reserved.",
+    "license_description": "You may use this font as permitted by the EULA for the product in which this font is included to display and print content. You may only (i) embed this font in content as permitted by the embedding restrictions included in this font; and (ii) temporarily download this font to a printer or other output device to help print content.",
+    "license_url": "http://www.microsoft.com/typography/fonts/"
+  },
+  {
+    "app": "MessagingLite",
+    "file": "MessagingLite/MsgMDL2.ttf",
+    "bytes": 17844,
+    "sha256": "398fa334a5deebabef604e76ed031f82c32953e477e073409cab054125ab1273",
+    "family": "Messaging MDL2 Assets",
+    "version": "Version 2.07",
+    "copyright": "© 2014 Microsoft Corporation. All Rights Reserved.",
+    "license_description": "You may use this font as permitted by the EULA for the product in which this font is included to display and print content. You may only (i) embed this font in content as permitted by the embedding restrictions included in this font; and (ii) temporarily download this font to a printer or other output device to help print content.",
+    "license_url": "http://www.microsoft.com/typography/fonts/"
+  },
+  {
+    "app": "Phone",
+    "file": "Phone/CallMDL2.ttf",
+    "bytes": 25200,
+    "sha256": "091b70b9e681fca9c39b6aab0f9c667f94c992d6adb9bef70f6d24741036bca0",
+    "family": "Calling MDL2 Assets",
+    "version": "Version 2.07",
+    "copyright": "© 2014 Microsoft Corporation. All Rights Reserved.",
+    "license_description": "You may use this font as permitted by the EULA for the product in which this font is included to display and print content. You may only (i) embed this font in content as permitted by the embedding restrictions included in this font; and (ii) temporarily download this font to a printer or other output device to help print content.",
+    "license_url": "http://www.microsoft.com/typography/fonts/"
+  },
+  {
+    "app": "Photos",
+    "file": "Photos/PhtoMDL2.2.08.ttf",
+    "bytes": 38284,
+    "sha256": "a496fada37575ebc8f6b8fe12eec09498b94b6ef74018cf9cd3a1e9b56c050f6",
+    "family": "Photos MDL2 Assets",
+    "version": "Version 2.08",
+    "copyright": "© 2014 Microsoft Corporation. All Rights Reserved.",
+    "license_description": "You may use this font as permitted by the EULA for the product in which this font is included to display and print content. You may only (i) embed this font in content as permitted by the embedding restrictions included in this font; and (ii) temporarily download this font to a printer or other output device to help print content.",
+    "license_url": "http://www.microsoft.com/typography/fonts/"
+  },
+  {
+    "app": "Groove Music / Movies & TV",
+    "file": "Zune/SegMVR2.ttf",
+    "bytes": 84628,
+    "sha256": "9f9639a56e345e2cd3d4c87263a2d8391740ab71774b5ed84858b0eedce27337",
+    "family": "Segoe MVR MDL2 Assets",
+    "version": "Version 2.57",
+    "copyright": "© 2017 Microsoft Corporation. All Rights Reserved.",
+    "license_description": "Microsoft supplied font. You may use this font to create, display, and print content as permitted by the license terms or terms of use, of the Microsoft product, service, or content in which this font was included. You may only (i) embed this font in content as permitted by the embedding restrictions included in this font; and (ii) temporarily download this font to a printer or other output device to help print content. Any other use is prohibited.",
+    "license_url": "http://www.microsoft.com/typography/fonts/"
+  },
+  {
+    "app": "Block and Filter",
+    "file": "BlockAndFilter/CallMDL2.ttf",
+    "bytes": 21932,
+    "sha256": "38018c6de0f0a77483643af72854bcc4039a53ee3e5cfab16a894e649e95de52",
+    "family": "Calling MDL2 Assets",
+    "version": "Version 1.35",
+    "copyright": "© 2014 Microsoft Corporation. All Rights Reserved.",
+    "license_description": "You may use this font as permitted by the EULA for the product in which this font is included to display and print content. You may only (i) embed this font in content as permitted by the embedding restrictions included in this font; and (ii) temporarily download this font to a printer or other output device to help print content.",
+    "license_url": "http://www.microsoft.com/typography/fonts/"
+  }
+]
